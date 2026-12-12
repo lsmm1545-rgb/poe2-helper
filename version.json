@@ -21,7 +21,7 @@
   "launcher.py": "aec5fa190463c28662460d1ee3fae327cab9e1898e963eace061120cead3a2ac",
   "mapclean.py": "0924ce09aae9e8dc3c93995cb658a1a60cb18dd3bb92c4b3cd641c1db2193f7f",
   "overlay_win.py": "511219f2ceef068c90c4ceedc458773b28e4b55144acc12e91c39ce71879eb3b",
-  "starter_builds.json": "d7a05a65b99b1cfcf5dd9cdb90f6db3711976a12dfee2ffd1d811b830ae152f5",
+  "starter_builds.json": "a7056be4ea4dc9ec8f65a8050c64d8cb874d1b0fe9aadcf04fcf8a9b05eaad42",
   "starters/druid_bear_shaman.plan.json": "5123f62608c7cc9d244abf0d23f3a8d31b1d620c0a496aeeb20a12fceca18e63",
   "starters/druid_bear_shaman.stages.json": "53c22f21a1602a52c3071726248c69cc590ca28b226c284fa3f173ed64c163a9",
   "starters/druid_bear_shaman.txt": "1733c88d3baf0b92f5e3eb658541bf007e30224713a247f52eb3c272ad698e7f",
@@ -79,8 +79,8 @@
   "starters/shadow_eclipse_assassin.plan.json": "678b2586ddc144f98ed03e4a98af69c03fc90aa45a08a5a4535c9fc4e668051a",
   "starters/shadow_eclipse_assassin.stages.json": "358f8a9b9fb9f213334c13f9870da85e4fcbe7dd31d5d1fb1d1c8f7e7cfe6280",
   "starters/shadow_eclipse_assassin.txt": "0e38d9484204795a1f8d60f3052deaba151c5cafd247934fa4ac7cbda11e39fc",
-  "starters/shadow_trap_infiltrator.plan.json": "ad04d251536457cb7f295730203020641c06c37159be36103a3e2f1f91e5a419",
-  "starters/shadow_trap_infiltrator.stages.json": "690ff378ff167ef268ffebd8eef8a82d062e3a3b7393aaec32c9f1e6ed17995f",
+  "starters/shadow_trap_infiltrator.plan.json": "e655d16193c8d9f450d935b7a41d4c642b00060149e3ff6ac4b1fa4231afb66f",
+  "starters/shadow_trap_infiltrator.stages.json": "0bab4d694f2af83674bb5ad9af65bcdb7a1e2186985075517b3f51bad3ef7382",
   "starters/shadow_trap_infiltrator.txt": "17f4207af0f032764674e11feaaba5f830d53e4e2a74b1ad82bb54cf6660a79d",
   "starters/sorc_djinn_varashta.plan.json": "0bba171946ff1ab5f250540416d60a5a41df5ac8bfe668a6afa5105baa9e6321",
   "starters/sorc_djinn_varashta.stages.json": "785a0cf0de526bf3ab03aa217ed910bc8b8a35fa77974cc322f4956f54736eeb",
@@ -119,6 +119,6 @@
   "web/overlay.html": "9397a1bc2d52d6526937db1bd80d770df96f22a019e0140c6fdfd22d95d8b849",
   "zonewatch.py": "29460c089f8010d6cd81c4d4bc4621db1869e6394cf2efaf6029de4e593d52b3"
  },
- "version": 5,
- "note": "새 추천 빌드: 회오리바람 나이트(듀얼리스트) · 파티원 레벨업을 내 캐릭터로 착각하던 문제 수정"
+ "version": 6,
+ "note": "함정 인필트레이터: 잘못 표기된 Ruzhan's Trap을 파편 덫으로 수정"
 }

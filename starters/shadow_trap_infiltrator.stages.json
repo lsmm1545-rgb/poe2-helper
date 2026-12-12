@@ -7,8 +7,8 @@
    "final": false,
    "gems": [
     {
-     "skill": "Ruzhan's Trap",
-     "slug": "ruzhans-trap",
+     "skill": "Shrapnel Trap",
+     "slug": "shrapnel-trap",
      "supports": []
     },
     {
@@ -48,8 +48,8 @@
    "final": false,
    "gems": [
     {
-     "skill": "Ruzhan's Trap",
-     "slug": "ruzhans-trap",
+     "skill": "Shrapnel Trap",
+     "slug": "shrapnel-trap",
      "supports": [
       "Brutality I",
       "Rearm I"
@@ -104,8 +104,8 @@
    "final": false,
    "gems": [
     {
-     "skill": "Ruzhan's Trap",
-     "slug": "ruzhans-trap",
+     "skill": "Shrapnel Trap",
+     "slug": "shrapnel-trap",
      "supports": [
       "Brutality I",
       "Rearm I"
@@ -173,8 +173,8 @@
    "final": false,
    "gems": [
     {
-     "skill": "Ruzhan's Trap",
-     "slug": "ruzhans-trap",
+     "skill": "Shrapnel Trap",
+     "slug": "shrapnel-trap",
      "supports": [
       "Brutality II",
       "Rearm I",
@@ -257,8 +257,8 @@
    "final": true,
    "gems": [
     {
-     "skill": "Ruzhan's Trap",
-     "slug": "ruzhans-trap",
+     "skill": "Shrapnel Trap",
+     "slug": "shrapnel-trap",
      "supports": [
       "Brutality II",
       "Concentrated Area",
