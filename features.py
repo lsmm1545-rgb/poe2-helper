@@ -1342,6 +1342,103 @@ def _guide_stages(plan):
     return out
 
 
+# ---- the player's registered gear beside the guide's picks, with what each piece is missing
+WORN_SLOT = {"Weapon 1": "set1", "Weapon 2": "offHand", "Helmet": "helmet", "Body Armour": "body", "Gloves": "gloves",
+             "Boots": "boots", "Amulet": "amulet", "Ring 1": "leftRing", "Ring 2": "rightRing", "Belt": "belt",
+             "Flask 1": "flask1", "Flask 2": "flask2"}
+RES_KO = {"Fire": "화염", "Cold": "냉기", "Lightning": "번개", "Chaos": "카오스"}
+DEF_SLOTS = ("helmet", "body", "gloves", "boots", "belt", "amulet", "leftRing", "rightRing")
+
+
+def _item_stats(lines):
+    """Numbers that matter for advice, read from an item's English mod lines."""
+    s = {"life": 0, "mana": 0, "es": 0, "move": 0, "res": {}, "attr": 0, "skill": [], "dmg": 0, "def": 0}
+    for l in lines:
+        m = re.match(r"\+(\d+) to maximum (Life|Mana|Energy Shield)", l)
+        if m:
+            s[{"Life": "life", "Mana": "mana", "Energy Shield": "es"}[m.group(2)]] += int(m.group(1))
+        m = re.search(r"(\d+)% increased Movement Speed", l)
+        if m:
+            s["move"] += int(m.group(1))
+        m = re.match(r"\+(\d+)% to (.+?) Resistances?$", l)
+        if m:
+            v, what = int(m.group(1)), m.group(2)
+            kinds = ["Fire", "Cold", "Lightning"] if "all Elemental" in what else [k for k in RES_KO if k in what]
+            for k in kinds:
+                s["res"][k] = s["res"].get(k, 0) + v
+        if re.match(r"\+\d+ to (Strength|Dexterity|Intelligence|all Attributes)", l):
+            s["attr"] += 1
+        m = re.match(r"\+(\d+) to Level of all (.+?) Skills", l)
+        if m:
+            s["skill"].append(m.group(2))
+        if re.search(r"increased (Physical |Spell |Elemental |Trap |Attack |Projectile )?Damage|^Adds \d+ to \d+|increased (Attack|Cast) Speed|Critical", l):
+            s["dmg"] += 1
+        if re.search(r"(to|increased) (Armour|Evasion Rating|Energy Shield)", l):
+            s["def"] += 1
+    return s
+
+
+def _worn_view(kind):
+    """{guide slot: the player's item there, translated, with 'good' and 'miss' comments} and overall notes."""
+    e = _engine()
+    try:
+        items = e.call("worn_items")
+    except Exception:
+        return {}, []
+    try:
+        cs = (CTX["char_stats"]() or {}).get("stats") or {}
+    except Exception:
+        cs = {}
+    lvl = CTX["char"].get("level") or cs.get("level") or 1
+    low_res = [k for k in ("Fire", "Cold", "Lightning") if cs and cs.get(k + "Resist", 75) < 75]
+    notes = []
+    for k in low_res:
+        notes.append("%s 저항 %d%% · 75%%까지 %d%% 부족" % (RES_KO[k], cs[k + "Resist"], 75 - cs[k + "Resist"]))
+    out = {}
+    for it in items:
+        key = WORN_SLOT.get(it["slot"])
+        if not key:
+            continue
+        st = _item_stats(it["lines"])
+        good, miss = [], []
+        if st["life"]:
+            good.append("생명력 +%d" % st["life"])
+        for k, v in st["res"].items():
+            good.append("%s 저항 +%d%%" % (RES_KO[k], v))
+        if st["move"]:
+            good.append("이동 속도 %d%%" % st["move"])
+        if st["skill"]:
+            good.append("스킬 레벨 +")
+        if it["rarity"] == "NORMAL":
+            miss.append("일반(흰색) 아이템이라 옵션이 하나도 없어요")
+        elif it["rarity"] == "MAGIC" and lvl >= 20:
+            miss.append("마법(파란색) 아이템이라 옵션이 최대 2개예요. 희귀(노란색)로 바꾸면 좋아요")
+        if key in DEF_SLOTS and not st["life"]:
+            miss.append("최대 생명력이 없어요")
+        if key == "boots":
+            if not st["move"]:
+                miss.append("이동 속도가 없어요 (장화에서 제일 중요한 옵션)")
+            elif st["move"] < 20:
+                miss.append("이동 속도가 낮은 편이에요 (%d%%)" % st["move"])
+        if key in DEF_SLOTS and low_res and not any(k in st["res"] for k in low_res):
+            miss.append("%s 저항이 부족한데 이 칸에 그 저항이 없어요" % "·".join(RES_KO[k] for k in low_res))
+        if key == "set1":
+            trap = (it.get("type") or "") == "TrapTool"
+            if trap and not any("Trap" in x for x in st["skill"]):
+                miss.append("덫 스킬 레벨 +1 옵션이 없어요 (덫 도구에서 제일 중요)")
+            elif kind == "spell" and not trap and not st["skill"] and not st["dmg"]:
+                miss.append("스킬 레벨·주문 피해 옵션이 없어요")
+            elif kind in ("attack", None) and not trap and not st["dmg"]:
+                miss.append("피해 옵션(물리 피해 %·추가 피해·공격 속도)이 없어요")
+        if it.get("req") and lvl - it["req"] >= 15 and key not in ("flask1", "flask2"):
+            miss.append("요구 레벨 %d 아이템이에요. 지금(Lv %d)에 비해 낮아서 바꿀 때가 됐어요" % (it["req"], lvl))
+        title = it["title"] if it["title"] not in ("New Item", it["base"]) else None   # Korean copies keep no rare name
+        out[key] = {"title": title, "base": it["base"], "baseKo": gamedata.name_ko(it["base"]) or it["base"],
+                    "rarity": it["rarity"], "req": it.get("req"),
+                    "lines": [gamedata.stat_ko(l) or l for l in it["lines"]], "good": good, "miss": miss}
+    return out, notes
+
+
 # What to look for on each slot when the guide names only the base item (general advice by build kind).
 _RES = "원소 저항(불·냉기·번개 각각 75%가 최대)"
 SLOT_WANT = {
@@ -1409,7 +1506,14 @@ def guide_view(req):
         gear_note = _starter(st["id"]).get("gear") if st.get("id") else None
     except Exception:
         gear_note = None
-    return {"plan": True, "gearNote": gear_note, "level": CTX["char"].get("level"), "char": CTX["char"].get("name"),
+    kind = plan.get("kind")
+    if not kind and st.get("id"):
+        try:
+            kind = _starter(st["id"]).get("kind")
+        except Exception:
+            kind = None
+    worn, worn_notes = _worn_view(kind)
+    return {"plan": True, "gearNote": gear_note, "worn": worn, "wornNotes": worn_notes, "level": CTX["char"].get("level"), "char": CTX["char"].get("name"),
             "className": plan.get("className"), "classKo": CLASS_KO.get(plan.get("className"), plan.get("className")),
             "ascendancy": asc_name, "ascendancyKo": konames.get(asc_name) or asc_name, "treeVersion": plan.get("treeVersion"),
             "name": st.get("name") or _skill_ko(plan.get("skill") or ""), "by": st.get("by"), "url": st.get("url"),

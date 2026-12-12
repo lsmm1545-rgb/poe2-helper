@@ -9,10 +9,10 @@
   "chat.py": "2d00d77835f3cdc2a798904075ebea7fbe4cedfc1a7a411771ba937d607a4126",
   "engine/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "engine/boot.lua": "6d8340961f91c1a81eb4e235c2b4b7ca8601c313af2f97b0ed183e6a21981642",
-  "engine/bridge.lua": "51eb6e9b81111b2418c9b27c835f0ac685440bd4f37228f1e8d14ea705077740",
+  "engine/bridge.lua": "a3702d6aa35592dde567bacb19cd6af3f43502ca81624680d53feef2656f28d4",
   "engine/engine.py": "557ab67574aa64950d31b3a33ff71726c12e4952ecc32f6fcc67858453db9daa",
   "engine/luart.py": "204a7f37b9fa2d277a83f017644aa3e7054275c62edce5e5b646b814b32dc236",
-  "features.py": "b6b64c4363d2aea2980a8c06f904b23eebe823c5fd4eda8719af3c579e97cdac",
+  "features.py": "df3683c3b6bdd4aa0ebcf35f94c95d26dd4458fe1ea284098d5ecb0f5414b4be",
   "gamedata.py": "9c97af59368933053d5e93a17db80b82fcc91d4a7692dd5985a95505c013be41",
   "glass.py": "4a72f3d53847530c6ff6b0216170b536de8238fa6e75a783febf18ff46cbb6c3",
   "keyhook.py": "65dd9c82a682d8456c8e38ef21b8316ac2f065c6840faf04aafe48a1ebb89231",
@@ -113,12 +113,12 @@
   "story.py": "e9c84ef02aff670eedb7f6ce5a29cf24860913c9ba4af47255bc8b14343ff441",
   "tray.py": "8f45ef03ba3504d705037b3a06d4d1f01163ce8f0f70af07bb668d44509a39bf",
   "updates.py": "b31c490d1ad9f91e5e87c8684f41464a043604c14a96b6bd763b848c4855481d",
-  "web/guide.html": "f17af07e202cb105addf8d5cfd190b79dad6a4d6369a44494dee2446d9966f59",
+  "web/guide.html": "c9ee6e50990cfcc816722f0f6080d074abaecee7dcb481291052fc483b73d293",
   "web/index.html": "e4515069bee2af4b502d9442af72fa2222b913e920f178a61cd2e95666635495",
   "web/m.html": "8b6d2fa57fa3859f98c48f68b3758f2b0f710cbd5db1539011e265df8a5614dc",
   "web/overlay.html": "9397a1bc2d52d6526937db1bd80d770df96f22a019e0140c6fdfd22d95d8b849",
   "zonewatch.py": "29460c089f8010d6cd81c4d4bc4621db1869e6394cf2efaf6029de4e593d52b3"
  },
- "version": 8,
- "note": "덫 도구(점토 덫·단지 덫 등) 아이템을 Ctrl+C로 평가·장비 등록할 수 있게 수정"
+ "version": 9,
+ "note": "장비 탭에 내 등록 장비 표시 · 가이드와 비교해 아쉬운 점(생명력·저항·이동 속도·레벨) 코멘트"
 }

@@ -299,6 +299,29 @@ function B.equip_item(req)
 	return B.summary()
 end
 
+-- The items in the build's gear slots, with their mod lines (the guide page sets them beside the guide's picks)
+function B.worn_items()
+	loadExtraBases()
+	local out = { }
+	for _, slotName in ipairs({ "Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2", "Belt", "Flask 1", "Flask 2" }) do
+		local it = itemInSlot(slotName)
+		if it then
+			local lines = { }
+			for _, kind in ipairs({ "enchantModLines", "runeModLines", "implicitModLines", "explicitModLines", "crucibleModLines" }) do
+				for _, l in ipairs(it[kind] or { }) do
+					if l.line and l.line ~= "" then t_insert(lines, l.line) end
+				end
+			end
+			t_insert(out, {
+				slot = slotName, title = it.title or it.name, base = it.baseName or (it.base and it.base.name), rarity = it.rarity,
+				type = it.base and it.base.type, ilvl = it.itemLevel, req = it.requirements and it.requirements.level or 0,
+				lines = lines,
+			})
+		end
+	end
+	return out
+end
+
 ---------------------------------------------------------------------------
 -- Affix value per slot ("what should I look for on this slot?")
 ---------------------------------------------------------------------------
