@@ -1252,34 +1252,53 @@ ATTR_KO = {"str": "힘", "dex": "민첩", "int": "지능"}
 ATTR_EN = {"Strength": "str", "Dexterity": "dex", "Intelligence": "int"}
 
 
-def _attr_lean(stages, level):
-    """Which attribute the gems used at this level ask for most ('str'/'dex'/'int'), or None."""
+# The attributes each class lives on: the corner of the passive tree it starts in (the tree's start nodes are
+# shared in these pairs). Its gems and gear ask for these.
+CLASS_ATTR = {"Warrior": ("str",), "Marauder": ("str",), "Duelist": ("str", "dex"), "Mercenary": ("str", "dex"),
+              "Ranger": ("dex",), "Huntress": ("dex",), "Shadow": ("dex", "int"), "Monk": ("dex", "int"),
+              "Witch": ("int",), "Sorceress": ("int",), "Druid": ("str", "int"), "Templar": ("str", "int")}
+
+
+def _attr_need(stages, level):
+    """How much of each attribute the gems used at this level ask for: [str, dex, int] (PoB's gem weights)."""
     cur = None
     for s_ in stages or []:
         if s_["lv"] <= level:
             cur = s_
-    if not cur:
-        return None
-    names = [g["skill"] for g in cur["gems"]] + [x for g in cur["gems"] for x in g["supports"]]
     tot = [0, 0, 0]
+    if not cur:
+        return tot
+    names = [g["skill"] for g in cur["gems"]] + [x for g in cur["gems"] for x in g["supports"]]
     for i in _gem_info(names).values():
         for k, v in enumerate(i.get("req") or []):
             tot[k] += v or 0
-    if not any(tot):
-        return None
-    return ("str", "dex", "int")[tot.index(max(tot))]
+    return tot
 
 
 def _attr_advice(plan, node_id, level, step_name=None, sf=None):
-    """What to take on an attribute node: the guide's exact pick, or 'any' with a hint.
-    Returns (short Korean name, one-line explanation)."""
+    """Which attribute to take on an attribute node. Returns (short Korean name, one-line reason).
+    The guide's own pick when it made one; else one of the class's attributes: the one the gems at this
+    level ask for most (the class's first attribute when that does not decide it)."""
     sf = _stages_file(plan) if sf is None else sf
     want = (sf.get("attr") or {}).get(str(node_id))
     if want in ATTR_KO:
-        return "%s +5" % ATTR_KO[want], "가이드 지정: %s +5를 고르세요" % ATTR_KO[want]
-    lean = _attr_lean(sf.get("stages"), level) or ATTR_EN.get(step_name or "")
-    hint = (" · 고민되면 %s (이 레벨에 쓰는 젬이 %s을 가장 많이 요구)" % (ATTR_KO[lean], ATTR_KO[lean])) if lean else ""
-    return "힘·민첩·지능 아무거나 +5", "가이드에서 정하지 않은 자리라 아무거나 찍어도 됩니다" + hint
+        return "%s +5" % ATTR_KO[want], "가이드 지정: %s +5" % ATTR_KO[want]
+    cls = plan.get("className") or ""
+    own = CLASS_ATTR.get(cls) or ("str", "dex", "int")
+    need = _attr_need(sf.get("stages"), level)
+    idx = {"str": 0, "dex": 1, "int": 2}
+    pick = max(own, key=lambda a: (need[idx[a]], -own.index(a)))
+    if not need[idx[pick]] and ATTR_EN.get(step_name or "") in own:
+        pick = ATTR_EN[step_name]                      # the planner's own pick, when gems say nothing
+    cls_ko = CLASS_KO.get(cls, cls)
+    own_ko = "·".join(ATTR_KO[a] for a in own)
+    if len(own) == 1:
+        why = "%s는 %s을 쓰는 직업이라 %s +5" % (cls_ko, own_ko, ATTR_KO[pick])
+    elif need[idx[pick]]:
+        why = "%s는 %s을 쓰는데, 이 레벨 젬이 %s을 더 요구해서 %s +5" % (cls_ko, own_ko, ATTR_KO[pick], ATTR_KO[pick])
+    else:
+        why = "%s는 %s을 쓰는 직업이라 %s +5" % (cls_ko, own_ko, ATTR_KO[pick])
+    return "%s +5" % ATTR_KO[pick], why + " (가이드는 정하지 않은 자리 · 젬·장비 요구치가 모자라면 그쪽 먼저)"
 
 
 def _guide_stages(plan):

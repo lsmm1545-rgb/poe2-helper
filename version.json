@@ -12,7 +12,7 @@
   "engine/bridge.lua": "80711cdad708b1fe1ec767dfdb29e0aef13c930531af6fea0cb419d80471878d",
   "engine/engine.py": "557ab67574aa64950d31b3a33ff71726c12e4952ecc32f6fcc67858453db9daa",
   "engine/luart.py": "204a7f37b9fa2d277a83f017644aa3e7054275c62edce5e5b646b814b32dc236",
-  "features.py": "9d67d414767dbe817267bc1e36eba0ca8cad8e4e38eb547b295167c3871e8085",
+  "features.py": "70cd122384ca105af3d0b40f6dc6dd2df0a51efe43be84318f07ff2890c064d1",
   "gamedata.py": "9c97af59368933053d5e93a17db80b82fcc91d4a7692dd5985a95505c013be41",
   "glass.py": "4a72f3d53847530c6ff6b0216170b536de8238fa6e75a783febf18ff46cbb6c3",
   "keyhook.py": "65dd9c82a682d8456c8e38ef21b8316ac2f065c6840faf04aafe48a1ebb89231",
@@ -116,6 +116,6 @@
   "web/overlay.html": "9397a1bc2d52d6526937db1bd80d770df96f22a019e0140c6fdfd22d95d8b849",
   "zonewatch.py": "ef6795441b66fe469bb3b6c073f8495e8665e52474013c8143ba6604a03c0ba0"
  },
- "version": 3,
- "note": "레벨별 가이드 페이지, 한국어 이름, 특성 안내"
+ "version": 4,
+ "note": "특성 노드: 직업 능력치 기준으로 힘/민첩/지능 하나를 정해 안내"
 }
