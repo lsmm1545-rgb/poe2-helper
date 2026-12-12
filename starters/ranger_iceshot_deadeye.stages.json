@@ -1,0 +1,400 @@
+{
+ "id": "ranger_iceshot_deadeye",
+ "stages": [
+  {
+   "stage": "1-14/act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Arrow",
+     "slug": "lightning-arrow",
+     "supports": [
+      "Innervate",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Lightning Rod",
+     "slug": "lightning-rod",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Electrocuting Arrow",
+     "slug": "electrocuting-arrow",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "15-21/act 2",
+   "lv": 15,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ice Shot",
+     "slug": "ice-shot",
+     "supports": [
+      "Ice Bite I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Snipe",
+     "slug": "snipe",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament I",
+      "Window Of Opportunity I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": []
+    },
+    {
+     "skill": "Freezing Salvo",
+     "slug": "freezing-salvo",
+     "supports": [
+      "Concentrated Area",
+      "Freeze"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "lvl 22-30",
+   "lv": 22,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ice Shot",
+     "slug": "ice-shot",
+     "supports": [
+      "Ice Bite I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Snipe",
+     "slug": "snipe",
+     "supports": [
+      "Concentrated Area",
+      "Window Of Opportunity I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Cooldown Recovery I"
+     ]
+    },
+    {
+     "skill": "Freezing Salvo",
+     "slug": "freezing-salvo",
+     "supports": [
+      "Freeze",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "lvl 31-41",
+   "lv": 31,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ice Shot",
+     "slug": "ice-shot",
+     "supports": [
+      "Rapid Attacks II",
+      "Elemental Armament II",
+      "Ice Bite I"
+     ]
+    },
+    {
+     "skill": "Snipe",
+     "slug": "snipe",
+     "supports": [
+      "Concentrated Area",
+      "Window Of Opportunity I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I",
+      "Eternal Mark"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Cooldown Recovery I"
+     ]
+    },
+    {
+     "skill": "Ice-Tipped Arrows",
+     "slug": "ice-tipped-arrows",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Freezing Salvo",
+     "slug": "freezing-salvo",
+     "supports": [
+      "Freeze",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Combat Frenzy",
+     "slug": "combat-frenzy",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "lvl 42-59",
+   "lv": 42,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ice Shot",
+     "slug": "ice-shot",
+     "supports": [
+      "Rapid Attacks II",
+      "Elemental Armament II",
+      "Ice Bite II",
+      "Fork"
+     ]
+    },
+    {
+     "skill": "Snipe",
+     "slug": "snipe",
+     "supports": [
+      "Concentrated Area",
+      "Window Of Opportunity I",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Charged Mark",
+      "Prolonged Duration II",
+      "Eternal Mark"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Cooldown Recovery I",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Ice-Tipped Arrows",
+     "slug": "ice-tipped-arrows",
+     "supports": [
+      "Short Fuse I",
+      "Elemental Armament II",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Combat Frenzy",
+     "slug": "combat-frenzy",
+     "supports": [
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Knockback"
+     ]
+    },
+    {
+     "skill": "Tornado Shot",
+     "slug": "tornado-shot",
+     "supports": [
+      "Prolonged Duration II",
+      "Overabundance II",
+      "Rapid Attacks II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "lvl 60+",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Ice Shot",
+     "slug": "ice-shot",
+     "supports": [
+      "Rapid Attacks II",
+      "Elemental Armament II",
+      "Ice Bite II",
+      "Fork"
+     ]
+    },
+    {
+     "skill": "Snipe",
+     "slug": "snipe",
+     "supports": [
+      "Concentrated Area",
+      "Window Of Opportunity I",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Charged Mark",
+      "Prolonged Duration II",
+      "Eternal Mark"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Cooldown Recovery I",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Ice-Tipped Arrows",
+     "slug": "ice-tipped-arrows",
+     "supports": [
+      "Short Fuse I",
+      "Elemental Armament II",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Combat Frenzy",
+     "slug": "combat-frenzy",
+     "supports": [
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Knockback"
+     ]
+    },
+    {
+     "skill": "Tornado Shot",
+     "slug": "tornado-shot",
+     "supports": [
+      "Prolonged Duration II",
+      "Overabundance II",
+      "Rapid Attacks II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "26598": "any",
+  "27500": "any",
+  "65009": "any",
+  "29517": "any"
+ }
+}

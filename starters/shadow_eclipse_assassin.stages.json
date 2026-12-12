@@ -1,0 +1,306 @@
+{
+ "id": "shadow_eclipse_assassin",
+ "stages": [
+  {
+   "stage": "ACT 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "supports": [
+      "Escalating Poison"
+     ]
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal"
+     ]
+    },
+    {
+     "skill": "Blade of Night",
+     "slug": "blade-of-night",
+     "supports": [
+      "Lightning Attunement",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": [
+      "Brutality I",
+      "Retreat I"
+     ]
+    },
+    {
+     "skill": "Shadow Assault",
+     "slug": "shadow-assault",
+     "supports": [
+      "Crescendo I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ACT 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Second Wind I"
+     ]
+    },
+    {
+     "skill": "Blade of Night",
+     "slug": "blade-of-night",
+     "supports": [
+      "Lightning Attunement",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Shadow Assault",
+     "slug": "shadow-assault",
+     "supports": [
+      "Crescendo I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": [
+      "Brutality I",
+      "Retreat I"
+     ]
+    },
+    {
+     "skill": "Shadow Extraction",
+     "slug": "shadow-extraction",
+     "supports": [
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "ACT 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Second Wind I"
+     ]
+    },
+    {
+     "skill": "Blade of Night",
+     "slug": "blade-of-night",
+     "supports": [
+      "Lightning Attunement",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Shadow Assault",
+     "slug": "shadow-assault",
+     "supports": [
+      "Crescendo I",
+      "Rage I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": [
+      "Brutality I",
+      "Retreat I"
+     ]
+    },
+    {
+     "skill": "Shadow Extraction",
+     "slug": "shadow-extraction",
+     "supports": [
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Grim Bargain",
+     "slug": "grim-bargain",
+     "supports": []
+    },
+    {
+     "skill": "Duplicity",
+     "slug": "duplicity",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ACT 4 & Beyond",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Second Wind I"
+     ]
+    },
+    {
+     "skill": "Blade of Night",
+     "slug": "blade-of-night",
+     "supports": [
+      "Lightning Attunement",
+      "Innervate",
+      "Blazing Critical"
+     ]
+    },
+    {
+     "skill": "Shadow Assault",
+     "slug": "shadow-assault",
+     "supports": [
+      "Crescendo II",
+      "Stoicism II",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": [
+      "Retreat II",
+      "Brutality II",
+      "Stoicism II"
+     ]
+    },
+    {
+     "skill": "Shadow Extraction",
+     "slug": "shadow-extraction",
+     "supports": [
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Grim Bargain",
+     "slug": "grim-bargain",
+     "supports": []
+    },
+    {
+     "skill": "Duplicity",
+     "slug": "duplicity",
+     "supports": []
+    },
+    {
+     "skill": "Eclipse",
+     "slug": "eclipse",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Early Endgame",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Second Wind I"
+     ]
+    },
+    {
+     "skill": "Blade of Night",
+     "slug": "blade-of-night",
+     "supports": [
+      "Lightning Attunement",
+      "Innervate",
+      "Blazing Critical"
+     ]
+    },
+    {
+     "skill": "Shadow Assault",
+     "slug": "shadow-assault",
+     "supports": [
+      "Crescendo II",
+      "Stoicism II",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": [
+      "Retreat II",
+      "Brutality II",
+      "Stoicism II"
+     ]
+    },
+    {
+     "skill": "Shadow Extraction",
+     "slug": "shadow-extraction",
+     "supports": [
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Grim Bargain",
+     "slug": "grim-bargain",
+     "supports": []
+    },
+    {
+     "skill": "Duplicity",
+     "slug": "duplicity",
+     "supports": []
+    },
+    {
+     "skill": "Eclipse",
+     "slug": "eclipse",
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "61196": "str",
+  "56045": "int",
+  "24647": "dex",
+  "11604": "dex",
+  "17088": "dex",
+  "16387": "str",
+  "24958": "int",
+  "41877": "dex",
+  "33463": "str",
+  "51741": "any",
+  "722": "any"
+ }
+}

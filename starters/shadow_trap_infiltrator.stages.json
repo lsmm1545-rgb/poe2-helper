@@ -1,0 +1,344 @@
+{
+ "id": "shadow_trap_infiltrator",
+ "stages": [
+  {
+   "stage": "lvl 1-5",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ruzhan's Trap",
+     "slug": "ruzhans-trap",
+     "supports": []
+    },
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "supports": [
+      "Brutality I"
+     ]
+    },
+    {
+     "skill": "Freezing Trap",
+     "slug": "freezing-trap",
+     "supports": [
+      "Ice Bite I"
+     ]
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": []
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "lvl  6-14",
+   "lv": 6,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ruzhan's Trap",
+     "slug": "ruzhans-trap",
+     "supports": [
+      "Brutality I",
+      "Rearm I"
+     ]
+    },
+    {
+     "skill": "Freezing Trap",
+     "slug": "freezing-trap",
+     "supports": [
+      "Ice Bite I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Concussive Trap",
+     "slug": "concussive-trap",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": []
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": []
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "lvl  15-30",
+   "lv": 15,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ruzhan's Trap",
+     "slug": "ruzhans-trap",
+     "supports": [
+      "Brutality I",
+      "Rearm I"
+     ]
+    },
+    {
+     "skill": "Freezing Trap",
+     "slug": "freezing-trap",
+     "supports": [
+      "Ice Bite I",
+      "Elemental Armament I",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Concussive Trap",
+     "slug": "concussive-trap",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "lvl  31-51",
+   "lv": 31,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ruzhan's Trap",
+     "slug": "ruzhans-trap",
+     "supports": [
+      "Brutality II",
+      "Rearm I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Freezing Trap",
+     "slug": "freezing-trap",
+     "supports": [
+      "Ice Bite II",
+      "Elemental Armament II",
+      "Deep Freeze"
+     ]
+    },
+    {
+     "skill": "Concussive Trap",
+     "slug": "concussive-trap",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Heightened Curse",
+      "Efficiency I"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I",
+      "Eternal Mark"
+     ]
+    },
+    {
+     "skill": "Detonate",
+     "slug": "detonate",
+     "supports": []
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Scrap Collector",
+     "slug": "scrap-collector",
+     "supports": [
+      "Harmonic Remnants II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "lvl  52+",
+   "lv": 52,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Ruzhan's Trap",
+     "slug": "ruzhans-trap",
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Rearm II"
+     ]
+    },
+    {
+     "skill": "Cluster Trap",
+     "slug": "cluster-trap",
+     "supports": [
+      "Magnified Area II",
+      "Brutality II",
+      "Deliberation",
+      "Rearm II"
+     ]
+    },
+    {
+     "skill": "Freezing Trap",
+     "slug": "freezing-trap",
+     "supports": [
+      "Ice Bite II",
+      "Elemental Armament II",
+      "Rearm II"
+     ]
+    },
+    {
+     "skill": "Null Trap",
+     "slug": "null-trap",
+     "supports": [
+      "Chaos Attunement",
+      "Rearm II",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Electrocution Trap",
+     "slug": "electrocution-trap",
+     "supports": [
+      "Neural Overload",
+      "Innervate",
+      "Rearm II"
+     ]
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Rapid Attacks III",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Despair",
+     "slug": "despair",
+     "supports": [
+      "Heightened Curse",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Scrap Collector",
+     "slug": "scrap-collector",
+     "supports": [
+      "Harmonic Remnants II"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Knockback"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "61196": "any",
+  "16387": "any",
+  "24647": "any"
+ }
+}

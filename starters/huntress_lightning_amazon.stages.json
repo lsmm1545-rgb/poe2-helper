@@ -1,0 +1,492 @@
+{
+ "id": "huntress_lightning_amazon",
+ "stages": [
+  {
+   "stage": "A1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Spear Throw",
+     "slug": "spear-throw",
+     "supports": []
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": []
+    },
+    {
+     "skill": "Explosive Spear",
+     "slug": "explosive-spear",
+     "supports": [
+      "Overabundance I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Lightning Spear",
+     "slug": "lightning-spear",
+     "supports": [
+      "Lightning Attunement",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Storm Lance",
+     "slug": "storm-lance",
+     "supports": [
+      "Multishot I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": []
+    },
+    {
+     "skill": "Disengage",
+     "slug": "disengage",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "A2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Spear",
+     "slug": "lightning-spear",
+     "supports": [
+      "Elemental Armament II",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Storm Lance",
+     "slug": "storm-lance",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Explosive Spear",
+     "slug": "explosive-spear",
+     "supports": [
+      "Overabundance I",
+      "Short Fuse I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Ferocious Roar",
+     "slug": "ferocious-roar",
+     "supports": [
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Sniper's Mark",
+     "slug": "snipers-mark",
+     "supports": [
+      "Mark Of Siphoning",
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": []
+    },
+    {
+     "skill": "Disengage",
+     "slug": "disengage",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "A3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Spear",
+     "slug": "lightning-spear",
+     "supports": [
+      "Rapid Attacks I",
+      "Elemental Armament II",
+      "Longshot II"
+     ]
+    },
+    {
+     "skill": "Storm Lance",
+     "slug": "storm-lance",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Explosive Spear",
+     "slug": "explosive-spear",
+     "supports": [
+      "Overabundance I",
+      "Short Fuse I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Ferocious Roar",
+     "slug": "ferocious-roar",
+     "supports": [
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Sniper's Mark",
+     "slug": "snipers-mark",
+     "supports": [
+      "Mark Of Siphoning",
+      "Eternal Mark",
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Maim",
+      "Blind I"
+     ]
+    },
+    {
+     "skill": "Disengage",
+     "slug": "disengage",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "A4",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Spear",
+     "slug": "lightning-spear",
+     "supports": [
+      "Rapid Attacks II",
+      "Elemental Armament II",
+      "Longshot II",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Storm Lance",
+     "slug": "storm-lance",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Explosive Spear",
+     "slug": "explosive-spear",
+     "supports": [
+      "Overabundance I",
+      "Short Fuse I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Living Lightning II"
+     ]
+    },
+    {
+     "skill": "Ferocious Roar",
+     "slug": "ferocious-roar",
+     "supports": [
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Sniper's Mark",
+     "slug": "snipers-mark",
+     "supports": [
+      "Mark Of Siphoning",
+      "Eternal Mark",
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Maim",
+      "Blind I"
+     ]
+    },
+    {
+     "skill": "Disengage",
+     "slug": "disengage",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Interlude",
+   "lv": 38,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Spear",
+     "slug": "lightning-spear",
+     "supports": [
+      "Rapid Attacks II",
+      "Elemental Armament II",
+      "Longshot II",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Storm Lance",
+     "slug": "storm-lance",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Lightning Attunement",
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Explosive Spear",
+     "slug": "explosive-spear",
+     "supports": [
+      "Overabundance I",
+      "Short Fuse I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Living Lightning II"
+     ]
+    },
+    {
+     "skill": "Fury of the Mountain",
+     "slug": "fury-of-the-mountain",
+     "supports": [
+      "Brambleslam",
+      "Rageforged I",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Sniper's Mark",
+     "slug": "snipers-mark",
+     "supports": [
+      "Mark Of Siphoning",
+      "Eternal Mark",
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Eternal Rage",
+     "slug": "eternal-rage",
+     "supports": []
+    },
+    {
+     "skill": "Disengage",
+     "slug": "disengage",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Early Mapping",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Lightning Spear",
+     "slug": "lightning-spear",
+     "supports": [
+      "Innervate",
+      "Elemental Armament II",
+      "Fork",
+      "Pinpoint Critical"
+     ]
+    },
+    {
+     "skill": "Storm Lance",
+     "slug": "storm-lance",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Close Combat II",
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Explosive Spear",
+     "slug": "explosive-spear",
+     "supports": [
+      "Overabundance I",
+      "Short Fuse I",
+      "Elemental Armament II",
+      "Fire Penetration II"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Living Lightning II"
+     ]
+    },
+    {
+     "skill": "Fury of the Mountain",
+     "slug": "fury-of-the-mountain",
+     "supports": [
+      "Brambleslam",
+      "Rageforged I",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Sniper's Mark",
+     "slug": "snipers-mark",
+     "supports": [
+      "Mark Of Siphoning",
+      "Eternal Mark",
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Eternal Rage",
+     "slug": "eternal-rage",
+     "supports": [
+      "Precision I",
+      "Cannibalism I",
+      "Clarity I"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Quill Burst",
+      "Maim",
+      "Precision II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "60505": "str",
+  "28050": "str",
+  "63888": "str",
+  "35901": "str",
+  "6772": "any",
+  "65009": "str",
+  "11825": "int",
+  "54984": "int",
+  "34015": "int",
+  "24287": "dex",
+  "24786": "dex",
+  "14267": "dex",
+  "30808": "dex",
+  "15775": "dex",
+  "722": "dex",
+  "31765": "dex",
+  "48116": "dex",
+  "2582": "dex",
+  "27705": "dex",
+  "48773": "dex",
+  "57821": "dex",
+  "51741": "int",
+  "16705": "int",
+  "42379": "int"
+ }
+}

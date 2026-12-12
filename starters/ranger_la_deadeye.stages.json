@@ -1,0 +1,329 @@
+{
+ "id": "ranger_la_deadeye",
+ "stages": [
+  {
+   "stage": "lvl 1-14",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Arrow",
+     "slug": "lightning-arrow",
+     "supports": [
+      "Innervate",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Lightning Rod",
+     "slug": "lightning-rod",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": []
+    },
+    {
+     "skill": "Electrocuting Arrow",
+     "slug": "electrocuting-arrow",
+     "supports": []
+    },
+    {
+     "skill": "Bow Shot",
+     "slug": "bow-shot",
+     "supports": [
+      "Chain I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "lvl 15-27",
+   "lv": 15,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Arrow",
+     "slug": "lightning-arrow",
+     "supports": [
+      "Innervate",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Lightning Rod",
+     "slug": "lightning-rod",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Elemental Armament I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Cooldown Recovery I"
+     ]
+    },
+    {
+     "skill": "Electrocuting Arrow",
+     "slug": "electrocuting-arrow",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Voltaic Mark",
+     "slug": "voltaic-mark",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Bow Shot",
+     "slug": "bow-shot",
+     "supports": [
+      "Chain I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "lvl 28-40",
+   "lv": 28,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Arrow",
+     "slug": "lightning-arrow",
+     "supports": [
+      "Elemental Armament II",
+      "Rapid Attacks II",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Lightning Rod",
+     "slug": "lightning-rod",
+     "supports": [
+      "Elemental Armament II",
+      "Concentrated Area",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Cooldown Recovery I"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Knockback"
+     ]
+    },
+    {
+     "skill": "Electrocuting Arrow",
+     "slug": "electrocuting-arrow",
+     "supports": [
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Voltaic Mark",
+     "slug": "voltaic-mark",
+     "supports": [
+      "Eternal Mark",
+      "Prolonged Duration I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "lvl 40-52",
+   "lv": 40,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Arrow",
+     "slug": "lightning-arrow",
+     "supports": [
+      "Rapid Attacks II",
+      "Innervate",
+      "Elemental Armament II",
+      "Fork"
+     ]
+    },
+    {
+     "skill": "Lightning Rod",
+     "slug": "lightning-rod",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Focus",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Knockback"
+     ]
+    },
+    {
+     "skill": "Electrocuting Arrow",
+     "slug": "electrocuting-arrow",
+     "supports": [
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Voltaic Mark",
+     "slug": "voltaic-mark",
+     "supports": [
+      "Charged Mark",
+      "Prolonged Duration II",
+      "Eternal Mark"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Cooldown Recovery I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "lvl 53+",
+   "lv": 53,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Lightning Arrow",
+     "slug": "lightning-arrow",
+     "supports": [
+      "Rapid Attacks II",
+      "Innervate",
+      "Elemental Armament II",
+      "Fork"
+     ]
+    },
+    {
+     "skill": "Lightning Rod",
+     "slug": "lightning-rod",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Focus",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Tornado Shot",
+     "slug": "tornado-shot",
+     "supports": [
+      "Prolonged Duration II",
+      "Overabundance II",
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Knockback"
+     ]
+    },
+    {
+     "skill": "Electrocuting Arrow",
+     "slug": "electrocuting-arrow",
+     "supports": [
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Voltaic Mark",
+     "slug": "voltaic-mark",
+     "supports": [
+      "Charged Mark",
+      "Prolonged Duration II",
+      "Eternal Mark"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Cooldown Recovery I"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "27500": "any",
+  "60505": "int",
+  "28050": "dex",
+  "63888": "dex",
+  "35901": "int",
+  "34136": "str",
+  "29479": "str",
+  "24825": "str",
+  "16460": "str"
+ }
+}

@@ -1,0 +1,353 @@
+{
+ "id": "merc_grenade_gemling",
+ "stages": [
+  {
+   "stage": "ACT 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Multishot I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Flash Grenade",
+     "slug": "flash-grenade",
+     "supports": [
+      "Multishot I"
+     ]
+    },
+    {
+     "skill": "Gas Grenade",
+     "slug": "gas-grenade",
+     "supports": [
+      "Multishot I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I",
+      "Swift Affliction I"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ACT 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Flash Grenade",
+     "slug": "flash-grenade",
+     "supports": [
+      "Multishot II"
+     ]
+    },
+    {
+     "skill": "Gas Grenade",
+     "slug": "gas-grenade",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I",
+      "Swift Affliction I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark For Death",
+      "Mark Of Siphoning"
+     ]
+    },
+    {
+     "skill": "Virtuous Barrier",
+     "slug": "virtuous-barrier",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ACT 3/4",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Oil Grenade",
+     "slug": "oil-grenade",
+     "supports": [
+      "Potent Exposure",
+      "Persistent Ground I"
+     ]
+    },
+    {
+     "skill": "Gas Grenade",
+     "slug": "gas-grenade",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Flash Grenade",
+     "slug": "flash-grenade",
+     "supports": [
+      "Multishot II",
+      "Stun I"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I",
+      "Swift Affliction I"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark For Death",
+      "Mark Of Siphoning"
+     ]
+    },
+    {
+     "skill": "Virtuous Barrier",
+     "slug": "virtuous-barrier",
+     "supports": []
+    },
+    {
+     "skill": "Attrition",
+     "slug": "attrition",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Interludes",
+   "lv": 38,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Fire Attunement",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Cluster Grenade",
+     "slug": "cluster-grenade",
+     "supports": [
+      "Multishot II",
+      "Cooldown Recovery II",
+      "Deliberation",
+      "Short Fuse I"
+     ]
+    },
+    {
+     "skill": "Oil Grenade",
+     "slug": "oil-grenade",
+     "supports": [
+      "Potent Exposure",
+      "Persistent Ground I",
+      "Ignite II"
+     ]
+    },
+    {
+     "skill": "Gas Grenade",
+     "slug": "gas-grenade",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Flash Grenade",
+     "slug": "flash-grenade",
+     "supports": [
+      "Multishot II",
+      "Stun II"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I",
+      "Swift Affliction I"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark For Death",
+      "Mark Of Siphoning"
+     ]
+    },
+    {
+     "skill": "Virtuous Barrier",
+     "slug": "virtuous-barrier",
+     "supports": []
+    },
+    {
+     "skill": "Attrition",
+     "slug": "attrition",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Early Endgame",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Deliberation",
+      "Short Fuse I",
+      "Payload"
+     ]
+    },
+    {
+     "skill": "Cluster Grenade",
+     "slug": "cluster-grenade",
+     "supports": [
+      "Multishot II",
+      "Deliberation",
+      "Concentrated Area",
+      "Payload"
+     ]
+    },
+    {
+     "skill": "Oil Grenade",
+     "slug": "oil-grenade",
+     "supports": [
+      "Potent Exposure",
+      "Persistent Ground I",
+      "Encroaching Ground",
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Flash Grenade",
+     "slug": "flash-grenade",
+     "supports": [
+      "Multishot II",
+      "Stun II",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Gas Grenade",
+     "slug": "gas-grenade",
+     "supports": [
+      "Multishot II",
+      "Elemental Armament II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II",
+      "Swift Affliction II"
+     ]
+    },
+    {
+     "skill": "Mirage Archer",
+     "slug": "mirage-archer",
+     "supports": [
+      "Cluster Grenade",
+      "Multishot II",
+      "Cooldown Recovery II",
+      "Short Fuse I"
+     ]
+    },
+    {
+     "skill": "Virtuous Barrier",
+     "slug": "virtuous-barrier",
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "49657": "any",
+  "63526": "any",
+  "28370": "any",
+  "48635": "any",
+  "21755": "any",
+  "54282": "any",
+  "52125": "any",
+  "2847": "any",
+  "55802": "any",
+  "54099": "any",
+  "8493": "any",
+  "56978": "any",
+  "21274": "any",
+  "39298": "any",
+  "2864": "any",
+  "18923": "any",
+  "24922": "any"
+ }
+}

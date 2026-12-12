@@ -1,0 +1,499 @@
+{
+ "id": "warrior_shieldwall_smith",
+ "stages": [
+  {
+   "stage": "Act 1 - Rolling slam/Boneshatter",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Boneshatter",
+     "slug": "boneshatter",
+     "supports": [
+      "Impact Shockwave",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Mace Strike",
+     "slug": "mace-strike-2",
+     "supports": [
+      "Concentrated Area",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Rolling Slam",
+     "slug": "rolling-slam",
+     "supports": [
+      "Rapid Attacks I",
+      "Brink I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Perfect Strike",
+     "slug": "perfect-strike",
+     "supports": [
+      "Window Of Opportunity I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2 Before lvl 22 - Rolling slam/Boneshatter",
+   "lv": 22,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Rolling Slam",
+     "slug": "rolling-slam",
+     "supports": [
+      "Brink I",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Boneshatter",
+     "slug": "boneshatter",
+     "supports": [
+      "Impact Shockwave",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Tireless",
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Perfect Strike",
+     "slug": "perfect-strike",
+     "supports": [
+      "Window Of Opportunity I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Urgent Totems I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2 - Shield Wall Swap",
+   "lv": 22,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shield Wall",
+     "slug": "shield-wall",
+     "supports": [
+      "Rapid Attacks I",
+      "Magnified Area I",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Tireless",
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Urgent Totems I",
+      "Hardy Totems I"
+     ]
+    },
+    {
+     "skill": "Leap Slam",
+     "slug": "leap-slam",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Shield Charge",
+     "slug": "shield-charge",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Fortifying Cry",
+     "slug": "fortifying-cry",
+     "supports": [
+      "Raging Cry",
+      "Fire Attunement",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "Shield Wall",
+     "slug": "shield-wall",
+     "supports": [
+      "Rapid Attacks I",
+      "Magnified Area II",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Urgent Totems I",
+      "Hardy Totems I",
+      "Font Of Mana"
+     ]
+    },
+    {
+     "skill": "Attrition",
+     "slug": "attrition",
+     "supports": []
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Tireless",
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Shield Charge",
+     "slug": "shield-charge",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Leap Slam",
+     "slug": "leap-slam",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Fortifying Cry",
+     "slug": "fortifying-cry",
+     "supports": [
+      "Fire Attunement",
+      "Enraged Warcry I",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "Shield Wall",
+     "slug": "shield-wall",
+     "supports": [
+      "Rapid Attacks II",
+      "Magnified Area II",
+      "Fire Attunement",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Urgent Totems III",
+      "Hardy Totems II",
+      "Font Of Mana"
+     ]
+    },
+    {
+     "skill": "Attrition",
+     "slug": "attrition",
+     "supports": []
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Tireless",
+      "Raging Cry",
+      "Cooldown Recovery II"
+     ]
+    },
+    {
+     "skill": "Shield Charge",
+     "slug": "shield-charge",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Leap Slam",
+     "slug": "leap-slam",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 5+6",
+   "lv": 44,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Fortifying Cry",
+     "slug": "fortifying-cry",
+     "supports": [
+      "Heavy Swing",
+      "Enraged Warcry II",
+      "Close Combat II"
+     ]
+    },
+    {
+     "skill": "Shield Wall",
+     "slug": "shield-wall",
+     "supports": [
+      "Rapid Attacks II",
+      "Magnified Area II",
+      "Fire Attunement",
+      "Close Combat II"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II",
+      "Precision I"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Urgent Totems III",
+      "Hardy Totems II",
+      "Font Of Mana"
+     ]
+    },
+    {
+     "skill": "Attrition",
+     "slug": "attrition",
+     "supports": [
+      "Cannibalism II"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Tireless",
+      "Raging Cry",
+      "Cooldown Recovery II"
+     ]
+    },
+    {
+     "skill": "Leap Slam",
+     "slug": "leap-slam",
+     "supports": [
+      "Rapid Attacks III",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Shield Charge",
+     "slug": "shield-charge",
+     "supports": [
+      "Rapid Attacks III",
+      "Rage III"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Maps",
+   "lv": 65,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Fortifying Cry",
+     "slug": "fortifying-cry",
+     "supports": [
+      "Heavy Swing",
+      "Enraged Warcry II",
+      "Heft",
+      "Brutality II"
+     ]
+    },
+    {
+     "skill": "Shield Wall",
+     "slug": "shield-wall",
+     "supports": [
+      "Rapid Attacks II",
+      "Magnified Area II",
+      "Ahns Citadel",
+      "Kaoms Madness",
+      "Impale"
+     ]
+    },
+    {
+     "skill": "Scavenged Plating",
+     "slug": "scavenged-plating",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II",
+      "Precision I"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Urgent Totems III",
+      "Hardy Totems II",
+      "Reinforced Totems II",
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Sunder",
+     "slug": "sunder",
+     "supports": [
+      "Prolonged Duration II",
+      "Rapid Attacks III",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Attrition",
+     "slug": "attrition",
+     "supports": []
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Tireless",
+      "Raging Cry",
+      "Cooldown Recovery II"
+     ]
+    },
+    {
+     "skill": "Shield Charge",
+     "slug": "shield-charge",
+     "supports": [
+      "Rapid Attacks III",
+      "Rage III",
+      "Efficiency II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "27373": "int",
+  "16725": "dex",
+  "54811": "int",
+  "53405": "dex",
+  "57703": "dex",
+  "63114": "int",
+  "21387": "dex",
+  "52298": "int",
+  "4527": "str",
+  "59945": "str",
+  "23307": "str",
+  "53719": "str",
+  "27082": "str",
+  "3446": "str",
+  "62498": "str",
+  "51561": "str",
+  "28304": "str",
+  "37258": "str",
+  "28175": "str",
+  "64471": "str",
+  "8493": "str",
+  "54099": "str",
+  "2864": "str",
+  "59777": "str",
+  "27296": "str"
+ }
+}

@@ -1,0 +1,446 @@
+{
+ "id": "sorc_djinn_varashta",
+ "stages": [
+  {
+   "stage": "Act 1 & 2 (Pre-Ascend)",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": []
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Swift Affliction I"
+     ]
+    },
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Zenith I",
+      "Chain I"
+     ]
+    },
+    {
+     "skill": "Bonestorm",
+     "slug": "bonestorm",
+     "supports": [
+      "Burgeon I",
+      "Zenith I"
+     ]
+    },
+    {
+     "skill": "Firebolt",
+     "slug": "firebolt",
+     "supports": []
+    },
+    {
+     "skill": "Ravenous Swarm",
+     "slug": "ravenous-swarm",
+     "supports": [
+      "Armour Break I"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": []
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Kelari, the Tainted Sands",
+     "slug": "kelari-the-tainted-sands",
+     "supports": [
+      "Bidding I",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Skeletal Arsonist",
+     "slug": "skeletal-arsonist",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Skeletal Sniper",
+     "slug": "skeletal-sniper",
+     "supports": []
+    },
+    {
+     "skill": "Skeletal Frost Mage",
+     "slug": "skeletal-frost-mage",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Pain Offering",
+     "slug": "pain-offering",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark For Death"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Potent Exposure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Skeletal Arsonist",
+     "slug": "skeletal-arsonist",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Skeletal Sniper",
+     "slug": "skeletal-sniper",
+     "supports": []
+    },
+    {
+     "skill": "Skeletal Frost Mage",
+     "slug": "skeletal-frost-mage",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Kelari, the Tainted Sands",
+     "slug": "kelari-the-tainted-sands",
+     "supports": [
+      "Bidding II",
+      "Magnified Area I",
+      "Muster"
+     ]
+    },
+    {
+     "skill": "Pain Offering",
+     "slug": "pain-offering",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Skeletal Reaver",
+     "slug": "skeletal-reaver",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Navira, the Last Mirage",
+     "slug": "navira-the-last-mirage",
+     "supports": [
+      "Bidding II",
+      "Muster",
+      "Frost Nexus"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Spell Echo",
+      "Overabundance I",
+      "Short Fuse I"
+     ]
+    },
+    {
+     "skill": "Ice Nova",
+     "slug": "ice-nova",
+     "supports": [
+      "Encroaching Ground",
+      "Magnified Area II",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark For Death"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4 to Endgame",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Kelari, the Tainted Sands",
+     "slug": "kelari-the-tainted-sands",
+     "supports": [
+      "Bidding II",
+      "Magnified Area I",
+      "Muster"
+     ]
+    },
+    {
+     "skill": "Navira, the Last Mirage",
+     "slug": "navira-the-last-mirage",
+     "supports": [
+      "Bidding II",
+      "Muster",
+      "Frost Nexus"
+     ]
+    },
+    {
+     "skill": "Skeletal Arsonist",
+     "slug": "skeletal-arsonist",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Skeletal Sniper",
+     "slug": "skeletal-sniper",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Skeletal Frost Mage",
+     "slug": "skeletal-frost-mage",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Skeletal Reaver",
+     "slug": "skeletal-reaver",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Skeletal Cleric",
+     "slug": "skeletal-cleric",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Wolf Pack",
+     "slug": "wolf-pack",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Spell Echo",
+      "Overabundance I",
+      "Short Fuse II",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Ice Nova",
+     "slug": "ice-nova",
+     "supports": [
+      "Encroaching Ground",
+      "Magnified Area II",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark For Death"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Early Endgame",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Navira, the Last Mirage",
+     "slug": "navira-the-last-mirage",
+     "supports": [
+      "Muster",
+      "Bidding II",
+      "Frost Nexus",
+      "Encroaching Ground"
+     ]
+    },
+    {
+     "skill": "Kelari, the Tainted Sands",
+     "slug": "kelari-the-tainted-sands",
+     "supports": [
+      "Bidding II",
+      "Muster",
+      "Concentrated Area",
+      "Heft"
+     ]
+    },
+    {
+     "skill": "Skeletal Sniper",
+     "slug": "skeletal-sniper",
+     "supports": [
+      "Rapid Attacks I",
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Wolf Pack",
+     "slug": "wolf-pack",
+     "supports": [
+      "Romiras Requital",
+      "Infernal Legion I",
+      "Minion Instability",
+      "Feeding Frenzy I"
+     ]
+    },
+    {
+     "skill": "Skeletal Cleric",
+     "slug": "skeletal-cleric",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Convalescence",
+     "slug": "convalescence",
+     "supports": [
+      "Cooldown Recovery II",
+      "Prolonged Duration II",
+      "Second Wind III"
+     ]
+    },
+    {
+     "skill": "Skeletal Reaver",
+     "slug": "skeletal-reaver",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Cooldown Recovery II",
+      "Short Fuse II",
+      "Overabundance I",
+      "Spell Echo"
+     ]
+    },
+    {
+     "skill": "Skeletal Arsonist",
+     "slug": "skeletal-arsonist",
+     "supports": [
+      "Last Gasp"
+     ]
+    },
+    {
+     "skill": "Powered by Verisium",
+     "slug": "powered-by-verisium",
+     "supports": [
+      "Rapid Casting II",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Ice Nova",
+     "slug": "ice-nova",
+     "supports": [
+      "Encroaching Ground",
+      "Magnified Area II",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Purity of Fire",
+     "slug": "purity-of-fire",
+     "supports": [
+      "Upwelling II",
+      "Warm Blooded",
+      "Clarity II",
+      "Cool Headed"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "53697": "int",
+  "19240": "int",
+  "3041": "int",
+  "57710": "int",
+  "30979": "int",
+  "47555": "int",
+  "39886": "int",
+  "46358": "int",
+  "56935": "int",
+  "50104": "int",
+  "47168": "int",
+  "54521": "int",
+  "45885": "int",
+  "48552": "int",
+  "18407": "int",
+  "31238": "int",
+  "44733": "int",
+  "1433": "int",
+  "22419": "int",
+  "15782": "int",
+  "46628": "int",
+  "11679": "int",
+  "61042": "int",
+  "29148": "int",
+  "34840": "int",
+  "44344": "str",
+  "59362": "str",
+  "29009": "str",
+  "5314": "str",
+  "15885": "int",
+  "10131": "int",
+  "62677": "int",
+  "46554": "int",
+  "49512": "int",
+  "46819": "int",
+  "39037": "int",
+  "3251": "int",
+  "8616": "int"
+ }
+}

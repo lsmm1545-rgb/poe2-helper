@@ -1,0 +1,117 @@
+{
+ "id": "witch_minion_infernalist",
+ "stages": [
+  {
+   "stage": "Default",
+   "lv": 1,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Skeletal Warrior",
+     "slug": "skeletal-warrior",
+     "supports": [
+      "Last Gasp",
+      "Culling Strike I",
+      "Sacrificial Lamb I"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Rapid Casting I",
+      "Prolonged Duration I",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Unearth",
+     "slug": "unearth",
+     "supports": [
+      "Rapid Casting I",
+      "Prolonged Duration I",
+      "Mobility"
+     ]
+    },
+    {
+     "skill": "Skeletal Arsonist",
+     "slug": "skeletal-arsonist",
+     "supports": [
+      "Multishot I",
+      "Elemental Armament I",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Rapid Casting I",
+      "Fortress I",
+      "Mobility"
+     ]
+    },
+    {
+     "skill": "Raging Spirits",
+     "slug": "raging-spirits",
+     "supports": [
+      "Elemental Armament I",
+      "Fire Attunement",
+      "Feeding Frenzy I"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Rapid Casting I",
+      "Heightened Curse",
+      "Efficiency I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Magnified Area I",
+      "Potent Exposure",
+      "Efficiency I"
+     ]
+    },
+    {
+     "skill": "Pain Offering",
+     "slug": "pain-offering",
+     "supports": [
+      "Efficiency I",
+      "Prolonged Duration I",
+      "Magnified Area I"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "56935": "int",
+  "57710": "int",
+  "40783": "int",
+  "34058": "int",
+  "46358": "int",
+  "59376": "int",
+  "30979": "int",
+  "44733": "int",
+  "1433": "int",
+  "31238": "int",
+  "48552": "int",
+  "50104": "int",
+  "23382": "int",
+  "59093": "int",
+  "4140": "int",
+  "15782": "int",
+  "39037": "int",
+  "34840": "int",
+  "29148": "int",
+  "11679": "int",
+  "15885": "int",
+  "47168": "int"
+ }
+}

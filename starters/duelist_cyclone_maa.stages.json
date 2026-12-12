@@ -1,0 +1,182 @@
+{
+ "id": "duelist_cyclone_maa",
+ "stages": [
+  {
+   "stage": "Lvl 1-23",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Bloodied Blade",
+     "slug": "bloodied-blade",
+     "supports": [
+      "Rage I",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Charged Slash",
+     "slug": "charged-slash",
+     "supports": [
+      "Rapid Attacks I",
+      "Elemental Armament I",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Sword Slash",
+     "slug": "sword-slash",
+     "supports": [
+      "Rapid Attacks I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Parry",
+     "slug": "parry-2",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Lvl 23-46",
+   "lv": 23,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Rage I",
+      "Burgeon I",
+      "Ancestral Call I"
+     ]
+    },
+    {
+     "skill": "Blade Conduit",
+     "slug": "blade-conduit",
+     "supports": [
+      "Rapid Attacks I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Lvl 46-65",
+   "lv": 46,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Rage I",
+      "Burgeon I",
+      "Ancestral Call I",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "Blade Conduit",
+     "slug": "blade-conduit",
+     "supports": [
+      "Rapid Attacks I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Worldcutter",
+     "slug": "worldcutter",
+     "supports": [
+      "Burgeon I",
+      "Heavy Swing",
+      "Ancestral Call I",
+      "Chaos Attunement"
+     ]
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Echoing Strikes",
+     "slug": "echoing-strikes",
+     "supports": [
+      "Ferocity"
+     ]
+    },
+    {
+     "skill": "Blood Rage",
+     "slug": "blood-rage",
+     "supports": [
+      "Charge Profusion I"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "56608": "any",
+  "54282": "any",
+  "52125": "any",
+  "2847": "any",
+  "54099": "any",
+  "53589": "any",
+  "48670": "any",
+  "51299": "any",
+  "37258": "any",
+  "31903": "any",
+  "35265": "any",
+  "8493": "any",
+  "64471": "any",
+  "28175": "any",
+  "21762": "any"
+ }
+}

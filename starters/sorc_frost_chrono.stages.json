@@ -1,0 +1,306 @@
+{
+ "id": "sorc_frost_chrono",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Volcano",
+     "slug": "volcano",
+     "supports": [
+      "Concentrated Area",
+      "Controlled Destruction"
+     ]
+    },
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Zenith I",
+      "Swift Affliction I"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Unleash 2",
+      "Overabundance I"
+     ]
+    },
+    {
+     "skill": "Raging Spirits",
+     "slug": "raging-spirits",
+     "supports": []
+    },
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Controlled Destruction",
+      "Zenith I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ice Nova",
+     "slug": "ice-nova",
+     "supports": [
+      "Ice Bite I",
+      "Freeze",
+      "Rising Tempest"
+     ]
+    },
+    {
+     "skill": "Snap",
+     "slug": "snap",
+     "supports": [
+      "Rising Tempest",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Considered Casting",
+      "Controlled Destruction",
+      "Rising Tempest"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Overabundance I",
+      "Spell Echo"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Unleash 2",
+      "Overabundance I"
+     ]
+    },
+    {
+     "skill": "Raging Spirits",
+     "slug": "raging-spirits",
+     "supports": []
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3 to Act 6",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Frost Wall",
+     "slug": "frost-wall",
+     "supports": [
+      "Considered Casting",
+      "Rising Tempest",
+      "Spell Cascade",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Ice Nova",
+     "slug": "ice-nova",
+     "supports": [
+      "Ice Bite II",
+      "Freeze",
+      "Rising Tempest"
+     ]
+    },
+    {
+     "skill": "Snap",
+     "slug": "snap",
+     "supports": [
+      "Rising Tempest",
+      "Magnified Area II",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Overabundance I",
+      "Spell Echo",
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Unleash 2",
+      "Overabundance I"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration II",
+      "Eternal Mark",
+      "Charged Mark"
+     ]
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "supports": [
+      "Elemental Weakness",
+      "Ritualistic Curse",
+      "Magnified Area II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Early maps",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Frost Wall",
+     "slug": "frost-wall",
+     "supports": [
+      "Considered Casting",
+      "Rising Tempest",
+      "Spell Cascade",
+      "Deliberation",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Ice Nova",
+     "slug": "ice-nova",
+     "supports": [
+      "Ice Bite II",
+      "Freeze",
+      "Rising Tempest",
+      "Magnified Area II",
+      "Controlled Destruction"
+     ]
+    },
+    {
+     "skill": "Snap",
+     "slug": "snap",
+     "supports": [
+      "Rising Tempest",
+      "Magnified Area II",
+      "Considered Casting",
+      "Controlled Destruction",
+      "Cold Mastery"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Overabundance I",
+      "Spell Cascade",
+      "Potent Exposure",
+      "Cooldown Recovery II"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Unleash 2",
+      "Overabundance I"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration II",
+      "Eternal Mark",
+      "Charged Mark",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "supports": [
+      "Elemental Weakness",
+      "Ritualistic Curse",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Siphon Elements",
+     "slug": "siphon-elements",
+     "supports": [
+      "Harmonic Remnants II",
+      "Clarity I"
+     ]
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "8616": "dex",
+  "56935": "dex",
+  "59376": "dex",
+  "1433": "int",
+  "3025": "int",
+  "5314": "int",
+  "11679": "int",
+  "15885": "int",
+  "29009": "int",
+  "29148": "int",
+  "34058": "int",
+  "34840": "int",
+  "40783": "int",
+  "46819": "int",
+  "49512": "int",
+  "57710": "int",
+  "59362": "int",
+  "11672": "any",
+  "47177": "any",
+  "8569": "any",
+  "14543": "any"
+ }
+}

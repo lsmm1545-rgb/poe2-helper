@@ -1,0 +1,445 @@
+{
+ "id": "warrior_slam_titan",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Mace Strike",
+     "slug": "mace-strike-2",
+     "supports": [
+      "Fire Attunement",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Rolling Slam",
+     "slug": "rolling-slam",
+     "supports": [
+      "Fist Of War I",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Boneshatter",
+     "slug": "boneshatter",
+     "supports": [
+      "Impact Shockwave",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Earthquake",
+     "slug": "earthquake",
+     "supports": []
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": []
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark Of Siphoning"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Mace Strike",
+     "slug": "mace-strike-2",
+     "supports": [
+      "Rapid Attacks I",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Leap Slam",
+     "slug": "leap-slam",
+     "supports": [
+      "Fire Attunement",
+      "Crater",
+      "Fist Of War I"
+     ]
+    },
+    {
+     "skill": "Rolling Slam",
+     "slug": "rolling-slam",
+     "supports": [
+      "Fist Of War I",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Boneshatter",
+     "slug": "boneshatter",
+     "supports": [
+      "Impact Shockwave",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Raging Cry",
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Forge Hammer",
+     "slug": "forge-hammer",
+     "supports": [
+      "Fist Of War I",
+      "Fire Attunement",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark Of Siphoning"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Mace Strike",
+     "slug": "mace-strike-2",
+     "supports": [
+      "Rapid Attacks I",
+      "Fire Attunement",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "Leap Slam",
+     "slug": "leap-slam",
+     "supports": [
+      "Fire Attunement",
+      "Crater",
+      "Fist Of War II"
+     ]
+    },
+    {
+     "skill": "Boneshatter",
+     "slug": "boneshatter",
+     "supports": [
+      "Impact Shockwave",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Rolling Slam",
+     "slug": "rolling-slam",
+     "supports": [
+      "Fist Of War I",
+      "Fire Attunement",
+      "Aftershock I"
+     ]
+    },
+    {
+     "skill": "Forge Hammer",
+     "slug": "forge-hammer",
+     "supports": [
+      "Fist Of War II",
+      "Fire Attunement",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Stampede",
+     "slug": "stampede",
+     "supports": [
+      "Fist Of War II",
+      "Rapid Attacks I",
+      "Aftershock I"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Raging Cry",
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Overwhelming Presence",
+     "slug": "overwhelming-presence",
+     "supports": []
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark Of Siphoning"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4+",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Mace Strike",
+     "slug": "mace-strike-2",
+     "supports": [
+      "Rapid Attacks II",
+      "Rage II",
+      "Close Combat I",
+      "Ancestral Call I"
+     ]
+    },
+    {
+     "skill": "Stampede",
+     "slug": "stampede",
+     "supports": [
+      "Fist Of War II",
+      "Rapid Attacks II",
+      "Aftershock II",
+      "Crater",
+      "Branching Fissures II"
+     ]
+    },
+    {
+     "skill": "Boneshatter",
+     "slug": "boneshatter",
+     "supports": [
+      "Impact Shockwave",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Forge Hammer",
+     "slug": "forge-hammer",
+     "supports": [
+      "Fist Of War II",
+      "Fire Attunement",
+      "Elemental Armament II",
+      "Fire Penetration II",
+      "Branching Fissures II"
+     ]
+    },
+    {
+     "skill": "Leap Slam",
+     "slug": "leap-slam",
+     "supports": [
+      "Fire Attunement",
+      "Crater",
+      "Fist Of War II"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Raging Cry",
+      "Tireless",
+      "Cooldown Recovery II",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Hammer of the Gods",
+     "slug": "hammer-of-the-gods",
+     "supports": [
+      "Heavy Swing",
+      "Aftershock II",
+      "Heft"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I",
+      "Fire Mastery"
+     ]
+    },
+    {
+     "skill": "Overwhelming Presence",
+     "slug": "overwhelming-presence",
+     "supports": []
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark Of Siphoning"
+     ]
+    },
+    {
+     "skill": "Scavenged Plating",
+     "slug": "scavenged-plating",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Early Endgame",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Stampede",
+     "slug": "stampede",
+     "supports": [
+      "Fist Of War III",
+      "Rapid Attacks II",
+      "Aftershock II",
+      "Momentum"
+     ]
+    },
+    {
+     "skill": "Forge Hammer",
+     "slug": "forge-hammer",
+     "supports": [
+      "Fist Of War III",
+      "Fire Attunement",
+      "Elemental Armament II",
+      "Branching Fissures II"
+     ]
+    },
+    {
+     "skill": "Hammer of the Gods",
+     "slug": "hammer-of-the-gods",
+     "supports": [
+      "Fist Of War III",
+      "Heavy Swing",
+      "Heft",
+      "Aftershock II"
+     ]
+    },
+    {
+     "skill": "Sunder",
+     "slug": "sunder",
+     "supports": [
+      "Fist Of War III",
+      "Rapid Attacks II",
+      "Aftershock II",
+      "Heft"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Raging Cry",
+      "Tireless",
+      "Cooldown Recovery II",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Prolonged Duration II",
+      "Magnified Area I",
+      "Fire Mastery"
+     ]
+    },
+    {
+     "skill": "Overwhelming Presence",
+     "slug": "overwhelming-presence",
+     "supports": [
+      "Uhtreds Exodus"
+     ]
+    },
+    {
+     "skill": "Scavenged Plating",
+     "slug": "scavenged-plating",
+     "supports": [
+      "Prolonged Duration II",
+      "Physical Mastery",
+      "Precision I"
+     ]
+    },
+    {
+     "skill": "Leap Slam",
+     "slug": "leap-slam",
+     "supports": [
+      "Fist Of War III",
+      "Rapid Attacks II",
+      "Aftershock II",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Mace Strike",
+     "slug": "mace-strike-2",
+     "supports": [
+      "Ancestral Call II",
+      "Rapid Attacks II",
+      "Rage III",
+      "Fire Attunement",
+      "Close Combat II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "27373": "str",
+  "16725": "str",
+  "54811": "str",
+  "57703": "str",
+  "63114": "str",
+  "4527": "str",
+  "21387": "str",
+  "52298": "str",
+  "53719": "str",
+  "59777": "str",
+  "59945": "str",
+  "1200": "str",
+  "10100": "dex",
+  "23307": "str",
+  "30141": "str",
+  "3446": "str",
+  "27082": "str",
+  "27296": "str",
+  "28304": "str",
+  "51561": "str",
+  "59785": "str",
+  "62498": "str"
+ }
+}

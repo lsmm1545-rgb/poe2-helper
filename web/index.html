@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>PoE2 빌드 도우미</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%23c9a45c%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#0f0d0b; --panel:#17140f; --panel2:#1f1b15; --line:#2e281f; --text:#e8e0d2; --muted:#9a8f7d;
+  --gold:#c9a45c; --gold2:#e6c47e; --red:#d9614c; --green:#7cbf6a; --blue:#6fa8dc; --amber:#e0a33a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;font-size:14px}
+a{color:var(--gold2)}
+header{display:flex;align-items:center;gap:16px;padding:12px 20px;border-bottom:1px solid var(--line);background:linear-gradient(#1a1610,#120f0b)}
+header h1{font-size:17px;margin:0;color:var(--gold2);letter-spacing:.5px;font-weight:700}
+header .sub{color:var(--muted);font-size:12px}
+header .spacer{flex:1}
+#engineState{font-size:12px;color:var(--muted)}
+#engineState.ready{color:var(--green)}
+#engineState.error{color:var(--red)}
+.layout{display:flex;height:calc(100% - 53px)}
+nav{width:190px;border-right:1px solid var(--line);padding:10px 8px;background:#120f0b;flex-shrink:0}
+nav button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--text);padding:10px 12px;border-radius:6px;font-size:14px;cursor:pointer;margin-bottom:2px}
+nav button:hover{background:var(--panel2)}
+nav button.on{background:#2a2217;color:var(--gold2);font-weight:600}
+nav .navsep{height:1px;background:var(--line);margin:10px 6px}
+main{flex:1;overflow:auto;padding:20px 26px 60px}
+section{display:none;max-width:1200px}
+section.on{display:block}
+h2{font-size:19px;margin:0 0 4px;color:var(--gold2)}
+.desc{color:var(--muted);margin:0 0 16px;line-height:1.55}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+.card h3{margin:0 0 10px;font-size:15px;color:var(--gold)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+textarea,input,select{background:#0c0a08;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:inherit}
+textarea{width:100%;min-height:90px;resize:vertical;font-family:Consolas,monospace;font-size:12.5px}
+input[type=number]{width:80px}
+.btn{background:linear-gradient(#b48a42,#8d6a2e);color:#1a1209;border:0;border-radius:6px;padding:8px 16px;font-weight:700;cursor:pointer;font:inherit;font-weight:700}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--text);font-weight:500}
+.btn.small{padding:4px 10px;font-size:12px;white-space:nowrap}
+.btn:disabled{opacity:.5;cursor:default}
+label.chk{display:flex;gap:6px;align-items:center;color:var(--muted);cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.stat{background:var(--panel2);border-radius:8px;padding:10px 12px}
+.stat .k{color:var(--muted);font-size:12px}
+.stat .v{font-size:18px;font-weight:700;margin-top:2px}
+.stat.big{grid-column:span 2}
+.stat.big .v{font-size:26px;color:var(--gold2)}
+table{width:100%;border-collapse:collapse}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:500;font-size:12px;position:sticky;top:0;background:var(--panel)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pos{color:var(--green)} .neg{color:var(--red)} .mut{color:var(--muted)}
+.tag{display:inline-block;padding:1px 7px;border-radius:10px;background:#2a2217;color:var(--gold);font-size:11px;margin:1px 2px 1px 0}
+.bar{height:6px;background:#2a2217;border-radius:3px;overflow:hidden;min-width:60px}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#8d6a2e,#e6c47e)}
+.issue{padding:8px 10px;border-radius:6px;margin-bottom:6px;background:var(--panel2);border-left:3px solid var(--muted)}
+.issue.high{border-color:var(--red)} .issue.mid{border-color:var(--amber)} .issue.low{border-color:var(--blue)} .issue.ok{border-color:var(--green)}
+.empty{color:var(--muted);padding:24px;text-align:center;border:1px dashed var(--line);border-radius:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:1000px){.grid2{grid-template-columns:1fr}}
+.slotcard{background:var(--panel2);border-radius:8px;padding:10px 12px;cursor:pointer;border:1px solid transparent}
+.slotcard:hover{border-color:var(--gold)}
+.slotcard .t{font-weight:700;color:var(--gold2)}
+.slotcard .i{color:var(--muted);font-size:12px;margin-bottom:6px}
+#busy{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:9;flex-direction:column;gap:12px}
+#busy.on{display:flex}
+.spin{width:38px;height:38px;border:3px solid #3a3022;border-top-color:var(--gold2);border-radius:50%;animation:s 1s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#2a2217;border:1px solid var(--gold);padding:10px 18px;border-radius:8px;display:none;z-index:10;max-width:80%}
+#toast.err{border-color:var(--red)}
+.checklist .grp{margin-bottom:16px}
+.checklist .grp h4{margin:0 0 6px;color:var(--gold)}
+.checklist .it{display:flex;gap:8px;align-items:center;padding:5px 4px;border-bottom:1px solid #221d16}
+.checklist .it.done span{color:var(--muted);text-decoration:line-through}
+.checklist .it .x{margin-left:auto;opacity:.3;cursor:pointer;border:0;background:none;color:var(--text)}
+.checklist .it:hover .x{opacity:1}
+.setup{max-width:640px;margin:40px auto}
+code{background:#0c0a08;padding:1px 5px;border-radius:4px}
+.lines div{white-space:nowrap}
+.pill{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.pill button{background:none;border:0;color:var(--muted);padding:6px 12px;cursor:pointer;font:inherit}
+.pill button.on{background:#2a2217;color:var(--gold2)}
+/* ---- simple layout (2026-12) ---- */
+html,body{font-size:15px}
+nav{width:230px;padding:12px 10px}
+nav button{display:flex;align-items:center;gap:12px;padding:12px 12px;border-radius:10px;margin-bottom:6px;border:1px solid transparent}
+nav button i{font-style:normal;font-size:24px;width:30px;text-align:center}
+nav button b{display:block;font-size:16px;font-weight:700}
+nav button small{display:block;color:var(--muted);font-size:12px;margin-top:2px;font-weight:400}
+nav button.on{border-color:#5a4726}
+#subnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+#subnav:empty{display:none}
+#subnav button{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:9px 18px;border-radius:20px;font:inherit;cursor:pointer}
+#subnav button:hover{border-color:var(--gold)}
+#subnav button.on{background:#2a2217;border-color:var(--gold);color:var(--gold2);font-weight:700}
+h2{font-size:21px;margin-bottom:6px}
+.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+@media (max-width:1100px){.choices{grid-template-columns:repeat(2,1fr)}}
+.choices button{background:var(--panel);border:2px solid var(--line);border-radius:12px;color:var(--text);padding:14px 10px;cursor:pointer;font:inherit;text-align:center}
+.choices button i{display:block;font-style:normal;font-size:28px;margin-bottom:4px}
+.choices button b{display:block;font-size:15.5px}
+.choices button small{display:block;color:var(--muted);font-size:12px;margin-top:4px;line-height:1.4}
+.choices button:hover{border-color:#6b5730}
+.choices button.on{border-color:var(--gold);background:#221c12}
+.choices button.on b{color:var(--gold2)}
+.classrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.classrow button{background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--text);padding:8px 14px;cursor:pointer;font:inherit}
+.classrow button small{color:var(--muted);margin-left:4px}
+.classrow button.on{background:#2a2217;border-color:var(--gold);color:var(--gold2);font-weight:700}
+.classrow button:disabled{opacity:.4;cursor:default}
+.rec{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:10px}
+.rec.picked{border-color:var(--green)}
+.rec .top{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.rec .rank{width:34px;height:34px;border-radius:50%;background:#2a2217;color:var(--gold2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;flex-shrink:0}
+.rec .nm{font-size:17px;font-weight:700;color:var(--gold2)}
+.rec .why{margin:8px 0 0;line-height:1.55}
+.rec .pc{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;margin-top:8px;font-size:13.5px}
+.rec ul{margin:4px 0 0;padding-left:18px;line-height:1.6}
+.rec details{margin-top:8px}
+.tag.easy{background:#1f2e1c;color:var(--green)} .tag.mid{background:#2e2a1a;color:var(--amber)} .tag.hard{background:#2e1c1a;color:var(--red)}
+details>summary{cursor:pointer;color:var(--gold)}
+details.adv{flex-basis:100%}
+details.adv>summary{color:var(--muted);font-size:12.5px}
+details.fold>summary{color:var(--text)}
+.lvsteps{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.lvsteps div{padding:6px 10px;background:#15120e;border-radius:6px;border-left:3px solid var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <h1>PoE2 빌드 도우미</h1>
+  <span class="spacer"></span>
+  <span id="engineState">엔진 시작 중...</span>
+  <button class="btn ghost small" id="restartBtn" onclick="restartApp()" title="도우미를 껐다 켭니다 (맵 안내 창과 상태바도 다시 열림)">↻ 재시작</button>
+  <button class="btn ghost small" onclick="quitApp()" title="도우미, 맵 안내 창, 상태바를 모두 끕니다">종료</button>
+</header>
+<div class="layout">
+<nav id="nav">
+  <button data-group="home" class="on"><i>🏠</i><span><b>내 빌드</b><small>빌드 고르기 · 내 캐릭터</small></span></button>
+  <button data-group="power"><i>💪</i><span><b>더 세지기</b><small>스킬 · 보조 젬 · 패시브 · 장비</small></span></button>
+  <button data-group="items"><i>🎒</i><span><b>아이템</b><small>주운 아이템 확인 · 시세</small></span></button>
+  <button data-group="game"><i>🗺️</i><span><b>게임 중 도우미</b><small>안내 창 · 타이머 · 할 일</small></span></button>
+  <button data-group="settings"><i>⚙️</i><span><b>설정</b><small>업데이트 · 기타</small></span></button>
+</nav>
+<main>
+<div id="subnav"></div>
+
+<!-- SETUP -->
+<section id="tab-setup">
+  <div class="setup card">
+    <h3>처음 실행 준비</h3>
+    <p class="desc" id="setupMsg">Path of Building 2를 찾는 중입니다...</p>
+    <div id="setupProgress" class="bar" style="display:none;margin-bottom:12px"><i style="width:0"></i></div>
+    <div id="setupActions" style="display:none">
+      <p class="desc">PoB2가 이미 설치되어 있다면 설치 폴더를 지정하거나, 자동으로 내려받을 수 있습니다.</p>
+      <div class="row"><input id="pobPath" style="flex:1" placeholder="예: C:\Users\이름\AppData\Roaming\Path of Building Community (PoE2)"><button class="btn ghost" onclick="setupPath()">이 폴더 사용</button></div>
+      <div class="row" style="margin-top:10px"><button class="btn" onclick="setupDownload()">자동 다운로드</button></div>
+    </div>
+    <pre id="setupLog" class="mut" style="white-space:pre-wrap;font-size:12px;margin-top:14px"></pre>
+  </div>
+</section>
+
+<!-- BUILD -->
+<section id="tab-build" class="on">
+  <h2>1. 어떤 빌드로 할까요?</h2>
+  <p class="desc">아래 네 가지 중 <b>하나만</b> 고르면 됩니다. 잘 모르겠으면 <b>⭐ 추천 빌드</b>를 고르세요.</p>
+  <div class="choices" id="startPick">
+    <button data-v="rec" class="on"><i>⭐</i><b>추천 빌드 고르기</b><small>인기 있는 빌드를 그대로 따라 하기</small></button>
+    <button data-v="code"><i>📋</i><b>빌드 코드 붙여넣기</b><small>PoB2 코드나 pobb.in 링크가 있을 때</small></button>
+    <button data-v="make"><i>🤖</i><b>도우미가 만들어 주기</b><small>계산해서 가장 센 스킬을 골라 줌</small></button>
+    <button data-v="empty"><i>🌱</i><b>빈 캐릭터로 시작</b><small>빌드 없이 게임을 따라 기록만</small></button>
+  </div>
+
+  <div class="card startbox" id="start-rec">
+    <div class="row" style="justify-content:space-between">
+      <b>⭐ 직업을 고르면 인기 스타터 빌드가 나옵니다</b>
+      <span class="mut" id="recInfo"></span>
+    </div>
+    <div id="recClasses" class="classrow"></div>
+    <div id="recList"></div>
+  </div>
+
+  <div class="card startbox" id="start-code" style="display:none">
+    <b>📋 빌드 코드 붙여넣기</b>
+    <p class="mut" style="margin:6px 0 10px">PoB2의 <b>Import/Export Build → Generate</b>로 만든 코드나 pobb.in 링크를 넣고 「불러오기」를 누르세요.</p>
+    <textarea id="codeInput" placeholder="PoB2 빌드 코드 또는 https://pobb.in/... 링크"></textarea>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" onclick="loadBuild()">불러오기</button>
+      <button class="btn ghost" onclick="exportBuild()">지금 빌드를 코드로 복사</button>
+    </div>
+  </div>
+
+  <div class="card startbox" id="start-make" style="display:none">
+    <b>🤖 도우미가 빌드 만들어 주기</b>
+    <p class="mut" style="margin:6px 0 10px">무기 종류만 고르면, 모든 스킬을 계산해 보고 가장 센 스킬·보조 젬·패시브 순서를 짜 줍니다. (1~2분)</p>
+    <div class="row">
+      <span class="mut">무기</span><select id="planStyle"></select>
+      <span class="mut">방향</span><select id="planGoal"><option value="balanced">공격 + 방어 골고루</option><option value="dps">공격 위주</option><option value="defense">방어 위주</option></select>
+      <span class="mut">목표 레벨</span><input id="planLevel" type="number" min="10" max="100" value="90" style="width:64px">
+      <button class="btn" id="planBtn" onclick="planMake()">빌드 만들기</button>
+    </div>
+  </div>
+
+  <div class="card startbox" id="start-empty" style="display:none">
+    <b>🌱 빈 캐릭터로 시작</b>
+    <p class="mut" style="margin:6px 0 10px">직업만 고르고 「시작」을 누르세요. 게임을 하는 동안 레벨과 퀘스트 보상이 자동으로 기록됩니다.</p>
+    <div class="row">
+      <span class="mut">직업</span><select id="starterClass"></select>
+      <button class="btn" onclick="starterGo()">시작</button>
+      <button class="btn ghost small" onclick="newBuild()">기록 없이 빈 빌드만 만들기</button>
+    </div>
+  </div>
+
+  <div class="card" id="planShow" style="display:none">
+    <div class="row" style="justify-content:space-between">
+      <b style="font-size:15px;color:var(--gold2)">📌 지금 따라가는 빌드</b>
+      <button class="btn" id="planGuideBtn" onclick="window.open('/guide','poe2guide')" style="display:none">🎮 게임 화면처럼 보기 (레벨별 스킬 창·패시브 트리)</button>
+      <button class="btn ghost small" id="planClearBtn" onclick="planClear()" style="display:none">이 빌드 그만 따라가기</button>
+    </div>
+    <div id="planOut" style="margin-top:10px"></div>
+    <details style="margin-top:10px">
+      <summary>같이 쓰는 스킬 추가하기 (선택)</summary>
+      <p class="mut" style="margin:6px 0 10px">메인 스킬 말고 같이 쓰는 스킬을 골라 두면, 게임 위 안내 창에 그 스킬의 보조 젬도 나옵니다.</p>
+      <div class="row"><input id="extraQ" placeholder="스킬 이름 (한글/영어) 예: 탈출 사격" style="flex:1" oninput="extraFind()"></div>
+      <div id="extraHits" style="margin-top:6px"></div>
+      <div id="extraList" style="margin-top:8px"></div>
+    </details>
+  </div>
+
+  <h2 style="margin-top:22px">2. 내 캐릭터 지금 상태</h2>
+  <div class="card" id="linkCard">
+    <div class="row">
+      <b>🎮 게임과 자동 연결</b>
+      <label class="chk"><input type="checkbox" id="followLv" onchange="xapi('follow_level',{on:this.checked}).then(showStarter)"> 레벨 자동 기록</label>
+      <label class="chk"><input type="checkbox" id="gearMode" onchange="xapi('gear_mode',{on:this.checked}).then(showStarter)"> 장비 등록 (낀 장비에 Ctrl+C)</label>
+    </div>
+    <div id="starterState" class="mut" style="margin-top:8px"></div>
+  </div>
+  <div id="buildView"><div class="empty">아직 빌드가 없습니다. 위에서 빌드를 골라 주세요.</div></div>
+  <div class="card">
+    <div class="row"><b>빌드 점수 매기기</b><button class="btn small" onclick="loadDiag()">점수 보기</button><span class="mut">저항·생명력·명중을 점검해 10점 만점으로 알려 줍니다.</span></div>
+    <div id="diagView" style="margin-top:10px"></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="tab-skills">
+  <h2>스킬 고르기</h2>
+  <p class="desc">지금 장비로 <b>모든 스킬을 써 본 것처럼 계산</b>해서 센 순서로 보여 줍니다. 마음에 드는 스킬 옆의 「사용」을 누르세요.</p>
+  <div class="card row">
+    <span class="mut">종류</span>
+    <select id="skKind">
+      <option value="fit">공격 + 주문 (추천)</option>
+      <option value="attack">공격 스킬만</option>
+      <option value="spell">주문만</option>
+      <option value="minion">소환수</option>
+      <option value="all">전부</option>
+    </select>
+    <button class="btn" onclick="runSkills()">계산하기</button>
+    <details class="adv"><summary>자세한 설정</summary>
+      <div class="row" style="margin-top:8px">
+        <span class="mut">보조 젬 칸</span><input type="number" id="skSlots" value="5" min="1" max="5">
+        <span class="mut">위에서 몇 개까지 보조 젬도 맞춰 볼지</span><input type="number" id="skTop" value="8" min="1" max="20">
+        <label class="chk"><input type="checkbox" id="skLineage"> 리니지(희귀) 보조 젬 포함</label>
+      </div>
+    </details>
+  </div>
+  <div id="skillsView"></div>
+</section>
+
+<!-- SUPPORTS -->
+<section id="tab-supports">
+  <h2>보조 젬 고르기</h2>
+  <p class="desc">스킬에 끼울 <b>보조 젬(서포트 젬)</b>을 전부 조합해 보고 가장 센 조합을 찾아 줍니다.</p>
+  <div class="card row">
+    <span class="mut">스킬</span><select id="supGroup" style="min-width:220px"></select>
+    <button class="btn" onclick="runSupports()">가장 센 조합 찾기</button>
+    <details class="adv"><summary>자세한 설정</summary>
+      <div class="row" style="margin-top:8px">
+        <span class="mut">보조 젬 칸</span><input type="number" id="supSlots" value="5" min="1" max="5">
+        <label class="chk"><input type="checkbox" id="supLineage"> 리니지(희귀) 보조 젬 포함</label>
+      </div>
+    </details>
+  </div>
+  <div id="supportsView"></div>
+</section>
+
+<!-- PASSIVE (+ tree optimiser) -->
+<section id="tab-passive">
+  <h2>패시브 찍기</h2>
+  <p class="desc">레벨이 올랐을 때 <b>다음에 뭘 찍으면 좋은지</b> 알려 줍니다. 추천 빌드를 따라가는 중이면 「내 빌드」의 순서를 먼저 보세요.</p>
+  <div class="card row">
+    <b>다음에 찍을 패시브 추천</b>
+    <span class="mut">기준</span>
+    <div class="pill" id="psSort"><button data-v="dps" class="on">공격</button><button data-v="ehp">방어</button><button data-v="life">생명력</button></div>
+    <button class="btn" onclick="runPassive()">추천 받기</button>
+    <details class="adv"><summary>자세한 설정</summary>
+      <div class="row" style="margin-top:8px"><span class="mut">몇 칸 떨어진 곳까지 볼지</span><input type="number" id="psDist" value="6" min="1" max="12"></div>
+    </details>
+  </div>
+  <div id="passiveView"></div>
+  <details class="card fold">
+    <summary><b>패시브 트리 통째로 짜 달라고 하기 (고급)</b></summary>
+    <p class="mut" style="margin:8px 0 10px">트리 전체를 계산해서 가장 효율 좋은 트리를 찾고, 찍는 순서(레벨링 플랜)도 만들어 줍니다. 10~30초 걸립니다. 마음에 안 들면 「되돌리기」를 누르세요.</p>
+    <div class="row">
+      <span class="mut">방향</span>
+      <div class="pill" id="treeGoal"><button data-v="balanced" class="on">골고루</button><button data-v="dps">공격 위주</button><button data-v="defense">방어 위주</button></div>
+      <span class="mut">범위</span>
+      <div class="pill" id="treeMode"><button data-v="addon" class="on">남은 포인트만</button><button data-v="respec">전부 다시</button></div>
+      <span class="mut">목표 레벨</span><input type="number" id="treeLevel" min="2" max="100" placeholder="현재">
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button class="btn" onclick="runTreeOpt()">트리 짜기</button>
+      <button class="btn ghost" onclick="runLeveling()">찍는 순서 만들기 (지금 트리 기준)</button>
+      <span style="flex:1"></span>
+      <button class="btn ghost small" onclick="treeUndo()">되돌리기</button>
+    </div>
+  </details>
+  <div id="treeView"></div>
+  <div id="levelView"></div>
+</section>
+
+<!-- GEAR (+ trade search + crafting odds) -->
+<section id="tab-gear">
+  <h2>장비 고르기</h2>
+  <p class="desc">부위마다 <b>어떤 옵션이 붙은 장비를 구하면 좋은지</b> 계산해 줍니다. 거래소에서 살 때나 제작할 때 보세요.</p>
+  <div class="card row">
+    <b>부위별로 좋은 옵션 보기</b>
+    <button class="btn" onclick="runGearOverview()">전체 부위 계산</button>
+    <span class="mut">정렬</span>
+    <div class="pill" id="gearSort"><button data-v="dps" class="on">공격</button><button data-v="ehp">방어</button><button data-v="Life">생명력</button></div>
+    <details class="adv"><summary>자세한 설정</summary>
+      <div class="row" style="margin-top:8px">
+        <span class="mut">아이템 레벨</span><input type="number" id="gearIlvl" value="82" min="1" max="100">
+        <span class="mut">옵션 수치</span>
+        <div class="pill" id="gearRoll"><button data-v="1" class="on">최대</button><button data-v="0.5">평균</button><button data-v="0">최소</button></div>
+      </div>
+    </details>
+  </div>
+  <div id="gearView"></div>
+  <div class="card">
+    <div class="row"><b>🛒 거래소에서 찾기</b>
+      <select id="tradeSlot"></select>
+      <button class="btn small" onclick="loadTrade()">검색 링크 만들기</button></div>
+    <p class="mut" style="margin:8px 0 0">고른 부위에서 내 빌드에 가장 좋은 옵션으로 카카오 거래소 검색 링크를 만들어 줍니다.</p>
+    <div id="tradeView" style="margin-top:10px"></div>
+  </div>
+  <details class="card fold">
+    <summary><b>🔨 제작 확률 보기 (고급)</b></summary>
+    <div class="row" style="margin-top:10px"><select id="craftSlot"></select>
+      <span class="mut">아이템 레벨</span><input type="number" id="craftIlvl" placeholder="자동" min="1" max="100">
+      <span class="mut">빈 자리</span>
+      <div class="pill" id="craftOpen"><button data-v="any" class="on">접두·접미 둘 다</button><button data-v="side">한쪽만</button></div>
+      <button class="btn small" onclick="loadCraft()">계산</button></div>
+    <p class="mut" style="margin:8px 0 0">엑잘티드 오브를 한 번 썼을 때 각 옵션이 붙을 확률입니다. 실제 가중치가 공개되어 있지 않아 <b>모든 옵션이 같은 확률이라고 가정한 어림값</b>입니다.</p>
+    <div id="craftView" style="margin-top:10px;max-height:520px;overflow:auto"></div>
+  </details>
+</section>
+
+<!-- ITEM CHECK (+ manual compare) -->
+<section id="tab-item">
+  <h2>주운 아이템 확인</h2>
+  <p class="desc">게임에서 아이템에 마우스를 올리고 <b>Ctrl+C</b>만 누르세요. 지금 장비보다 좋은지 <b>▲ / ▼</b>로 바로 알려 줍니다. (한글 아이템 그대로 됩니다)</p>
+  <div class="card row">
+    <label class="chk"><input type="checkbox" id="itemWatch" onchange="xapi('item_watch',{on:this.checked})"> Ctrl+C 하면 자동으로 확인</label>
+    <span class="mut" id="itemDataState"></span>
+  </div>
+  <div id="itemList"></div>
+  <details class="card fold">
+    <summary><b>직접 붙여넣어 비교하고 장착하기</b></summary>
+    <p class="mut" style="margin:8px 0 10px">복사한 아이템 글자를 붙여넣으면 부위별 변화를 자세히 보고, 「장착」으로 내 빌드에 넣을 수 있습니다.</p>
+    <textarea id="itemInput" style="min-height:140px" placeholder="여기에 Ctrl+V"></textarea>
+    <div class="row" style="margin-top:10px"><button class="btn" onclick="runCompare()">비교하기</button></div>
+    <div id="compareView" style="margin-top:12px"></div>
+  </details>
+</section>
+
+<!-- PRICES -->
+<section id="tab-prices">
+  <h2>화폐 시세</h2>
+  <p class="desc">poe.ninja의 <b>글로벌 서버</b> 시세입니다. 카카오 서버는 거래소가 달라서 실제 가격과 다를 수 있으니 참고만 하세요.</p>
+  <div class="card row">
+    <span class="mut">리그</span><select id="leagueSel" onchange="setLeague(this.value)"></select>
+    <input type="text" id="priceQ" placeholder="이름 검색 (예: 오브, 룬)" oninput="clearTimeout(this._t);this._t=setTimeout(loadPrices,300)">
+    <span class="mut" id="priceRate"></span>
+  </div>
+  <div class="card" id="priceView" style="max-height:560px;overflow:auto"></div>
+</section>
+
+<!-- LOOT FILTER -->
+<section id="tab-filter">
+  <h2>아이템 필터 만들기</h2>
+  <p class="desc">쓸모없는 아이템은 숨기고 좋은 아이템만 눈에 띄게 해 주는 <b>필터 파일</b>을 만들어 줍니다.</p>
+  <div class="card">
+    <div class="row">
+      <span class="mut">얼마나 많이 숨길까요?</span>
+      <div class="pill" id="filterStrict"><button data-v="0">조금</button><button data-v="1" class="on">보통</button><button data-v="2">많이</button></div>
+      <span class="mut">레벨</span><input type="number" id="filterLv" placeholder="자동" min="1" max="100">
+      <button class="btn" onclick="makeFilter()">필터 만들기</button></div>
+    <p class="mut" style="margin:8px 0 0">만든 뒤 게임 <b>옵션 → 게임 → 아이템 필터</b>에서 <code>poe2helper</code>를 고르면 됩니다.</p>
+    <div id="filterView" style="margin-top:10px"></div>
+  </div>
+</section>
+
+<!-- OVERLAY -->
+<section id="tab-overlay">
+  <h2>게임 위 안내 창</h2>
+  <p class="desc">게임 화면 위에 작은 창을 띄워서 <b>지금 지역 정보, 다음에 찍을 패시브, 주운 아이템 평가</b>를 보여 줍니다.</p>
+  <div class="card">
+    <div class="row"><button class="btn" onclick="openOverlay()">안내 창 열기</button> <button class="btn" onclick="openStatbar()">상태바 열기 (레벨·저항 한 줄)</button></div>
+    <div id="ovStat" class="mut" style="margin-top:10px"></div>
+    <div class="issue mid" style="margin-top:10px">게임 <b>설정 → 그래픽 → 화면 모드</b>를 <b>창 모드 전체 화면</b>으로 바꿔야 게임 위에 보입니다.</div>
+    <details style="margin-top:8px"><summary>사용법 자세히 보기</summary>
+    <p class="desc" style="margin:10px 0 0">· 안내 창은 윗부분을 끌어서 옮기고, ◐ 투명도 · ▴ 접기 · ✕ 닫기. 위치는 기억됩니다.<br>
+    · 지도 저장(선택): 게임에서 <b>Tab</b> 지도를 띄우고 <b>Win+Shift+S</b>로 캡처 → 안내 창의 '📷 지도 캡처' 줄을 클릭 → 열린 창에서 <b>Ctrl+V</b>.<br>
+    · 퀘스트 보상은 받는 순간 게임 로그로 자동 체크됩니다. 캐릭터별로 따로 저장되고, 안내 창에서 눌러 직접 바꿀 수도 있습니다.<br>
+    · 🌐 버튼: poe2way.com 액트 가이드 / 아틀라스 맵 표를 엽니다.<br>
+    · 상태바: 레벨은 게임 로그에서, 능력치·저항·생명력은 지금 빌드를 그 레벨로 계산합니다.<br>
+    · 디버프 감지(선택): 상태바 우클릭 → '디버프 아이콘 등록'.<br>
+    · 게임 화면이나 메모리는 건드리지 않고 로그 파일만 읽습니다.</p>
+    <div class="row" style="margin-top:10px"><button class="btn ghost small" onclick="resetQuests()">지금 캐릭터의 퀘스트 보상 체크 모두 지우기</button></div>
+    </details>
+  </div>
+  <details class="card fold">
+    <summary><b>안내가 안 나올 때: 게임 로그 위치 지정</b></summary>
+    <div class="mut" id="ovPath" style="margin:8px 0"></div>
+    <div class="row"><input id="ovLogPath" style="flex:1" placeholder="PoE2 설치 폴더 (예: C:\Program Files (x86)\Steam\steamapps\common\Path of Exile 2)"><button class="btn ghost" onclick="setLogPath()">저장</button><button class="btn ghost small" onclick="setLogPath(true)">자동 찾기</button></div>
+  </details>
+</section>
+
+<!-- PROGRESS -->
+<section id="tab-progress">
+  <h2>타이머 · 위험 경고</h2>
+  <div class="card">
+    <div class="row"><b>⏱ 플레이 타이머</b><button class="btn small ghost" onclick="loadTimer()">새로 고침</button>
+      <button class="btn small ghost" onclick="if(confirm('지금 캐릭터의 타이머 기록을 지울까요?')) xapi('timer_reset').then(loadTimer)">기록 지우기</button></div>
+    <p class="mut" style="margin:8px 0 0">막(Act)마다 걸린 시간을 자동으로 잽니다. 30분 넘게 쉬면 쉬는 시간은 빼 줍니다.</p>
+    <div id="timerView" style="margin-top:10px"></div>
+  </div>
+  <div class="card">
+    <div class="row"><b>⚠ 지금 지역 위험 경고</b><button class="btn small ghost" onclick="loadWarn()">새로 고침</button></div>
+    <p class="mut" style="margin:8px 0 0">지금 지역에 비해 저항이나 생명력이 낮으면 알려 줍니다. 안내 창에도 빨갛게 뜹니다.</p>
+    <div id="warnView" style="margin-top:10px"></div>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section id="tab-checklist">
+  <h2>할 일 목록</h2>
+  <p class="desc">시즌 시작부터 엔드게임까지 할 일을 체크하세요. 항목은 마음대로 넣고 뺄 수 있고 자동 저장됩니다.</p>
+  <div class="card checklist" id="checklistView"></div>
+  <div class="row"><button class="btn ghost small" onclick="resetChecklist()">기본 목록으로 되돌리기</button><button class="btn ghost small" onclick="uncheckAll()">체크 모두 해제</button></div>
+</section>
+
+<!-- SETTINGS -->
+<section id="tab-settings">
+  <h2>설정</h2>
+  <div class="card">
+    <h3>게임 데이터 업데이트 (Path of Building 2)</h3>
+    <div id="pobInfo" class="mut"></div>
+    <div id="updInfo" style="margin-top:8px"></div>
+    <div class="row" style="margin-top:10px"><button class="btn ghost small" onclick="loadUpdates(true)">새 버전 확인</button><button class="btn ghost" onclick="setupDownload(true,'master')">최신 버전 받기</button><button class="btn ghost small" onclick="setupDownload(true,'dev')">개발판 받기</button></div>
+    <p class="mut" style="margin:10px 0 0">게임이 패치되면 여기서 「최신 버전 받기」를 누르고 도우미를 다시 시작하세요.</p>
+  </div>
+  <div class="card">
+    <h3>공격력(DPS)을 어떻게 셀까요?</h3>
+    <div class="row">
+      <div class="pill" id="metricPill"><button data-v="auto" class="on">메인 스킬 (지속 피해 포함)</button><button data-v="hit">메인 스킬 적중만</button><button data-v="full">여러 스킬 합산 (Full DPS)</button></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="row"><b>📱 폰·태블릿으로 보기</b>
+      <label class="chk"><input type="checkbox" id="lanOn" onchange="setLan(this.checked)"> 켜기</label></div>
+    <p class="mut" style="margin:8px 0 0">같은 와이파이의 폰에서 지역 안내·경고·타이머를 볼 수 있습니다 (보기 전용). 공용 와이파이에서는 켜지 마세요.</p>
+    <div id="lanView" style="margin-top:8px"></div>
+  </div>
+  <details class="card fold">
+    <summary><b>패치노트 수치 미리 반영 (고급)</b></summary>
+    <div id="ovrInfo" style="margin-top:8px"></div>
+    <div class="row" style="margin-top:10px"><button class="btn ghost small" onclick="loadUpdates(false,true)">파일 다시 읽어 적용</button></div>
+    <p class="mut" style="margin:10px 0 0">PoB2가 업데이트되기 전에 <code>data/overrides.json</code>에 적은 수치 변경을 계산에 반영합니다. 예시는 <code>data/overrides.example.json</code>에 있습니다.</p>
+  </details>
+  <p class="mut">모든 계산은 Path of Building 2와 같습니다. 이 프로그램은 게임 파일이나 게임 화면을 건드리지 않는 게임 밖 계산기입니다.</p>
+</section>
+
+<!-- TOOLS -->
+<section id="tab-tools">
+  <h2>자료 찾기</h2>
+  <div class="card">
+    <div class="row"><b>🔎 게임 데이터 검색</b><input type="text" id="dataQ" style="flex:1" placeholder="한글 또는 영문 (아이템, 젬, 화폐, 옵션)" oninput="clearTimeout(this._t);this._t=setTimeout(loadSearch,300)"></div>
+    <div id="searchView" style="margin-top:10px;max-height:420px;overflow:auto"></div>
+  </div>
+  <div class="card">
+    <div class="row"><b>📊 요즘 인기 직업 (poe.ninja)</b><button class="btn small" onclick="loadMeta()">불러오기</button></div>
+    <div id="metaView" style="margin-top:10px"></div>
+  </div>
+</section>
+
+<!-- CHAT -->
+<section id="tab-chat">
+  <h2>AI에게 물어보기 (Claude)</h2>
+  <p class="desc">지금 빌드의 수치를 함께 보내서 Claude에게 물어봅니다. <span class="mut">질문할 때마다 API 사용료가 조금씩 듭니다.</span></p>
+  <div class="card">
+    <div class="row"><span id="chatKeyState" class="mut"></span>
+      <input type="password" id="chatKey" placeholder="Anthropic API 키 (sk-ant-...)" style="flex:1" autocomplete="off">
+      <button class="btn small" onclick="saveChatKey()">키 저장</button>
+      <button class="btn small ghost" onclick="$('#chatKey').value='';saveChatKey(true)">키 지우기</button></div>
+    <p class="mut" style="margin:8px 0 0">키는 이 컴퓨터의 config.json에만 저장됩니다. 키는 <a href="https://console.anthropic.com/" target="_blank">console.anthropic.com</a>에서 만들 수 있습니다.</p>
+  </div>
+  <div class="card">
+    <div id="chatLog" style="max-height:460px;overflow:auto"></div>
+    <textarea id="chatInput" style="min-height:70px;margin-top:10px" placeholder="예: 지금 빌드에서 가장 먼저 고쳐야 할 게 뭐야?"></textarea>
+    <div class="row" style="margin-top:10px"><button class="btn" onclick="chatSend()">보내기</button>
+      <button class="btn ghost" onclick="CHAT=[];renderChat()">새 대화</button></div>
+  </div>
+</section>
+
+</main>
+</div>
+<div id="busy"><div class="spin"></div><div id="busyMsg">계산 중...</div></div>
+<div id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+let SUMMARY = null;
+let lastGear = null, lastPassive = null;
+
+function fmt(n, d){ if(n===undefined||n===null||isNaN(n)) return '-'; const a=Math.abs(n);
+  if(d===undefined) d = a>=100?0:(a>=10?1:2);
+  return n.toLocaleString('ko-KR',{maximumFractionDigits:d,minimumFractionDigits:0}); }
+function sgn(n,d){ if(!n||Math.abs(n)<1e-9) return '<span class="mut">0</span>'; return `<span class="${n>0?'pos':'neg'}">${n>0?'+':''}${fmt(n,d)}</span>`; }
+function pct(n, base){ if(!base) return ''; const p=n/base*100; if(Math.abs(p)<0.05) return ''; return `<span class="${p>0?'pos':'neg'}"> (${p>0?'+':''}${p.toFixed(1)}%)</span>`; }
+function esc(s){ return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function toast(msg, err){ const t=$('#toast'); t.textContent=msg; t.className=err?'err':''; t.style.display='block'; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display='none', err?6000:2500); }
+function busy(on,msg){ $('#busy').classList.toggle('on',on); $('#busyMsg').textContent=msg||'계산 중...'; }
+
+async function api(cmd, args={}, msg){
+  busy(true, msg);
+  try{
+    const r = await fetch('/api/call',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cmd,...args})});
+    const j = await r.json();
+    if(!j.ok){ toast(j.error||'오류', true); return null; }
+    return j.data;
+  }catch(e){ toast('프로그램과 연결이 끊겼습니다. 검은 창이 켜져 있는지 확인하세요.', true); return null; }
+  finally{ busy(false); }
+}
+
+// ---------- tabs ----------
+const GROUPS = {
+  home:[['build','내 빌드']],
+  power:[['skills','① 스킬 고르기'],['supports','② 보조 젬 고르기'],['passive','③ 패시브 찍기'],['gear','④ 장비 고르기']],
+  items:[['item','주운 아이템 확인'],['prices','화폐 시세'],['filter','아이템 필터 만들기']],
+  game:[['overlay','게임 위 안내 창'],['progress','타이머 · 위험 경고'],['checklist','할 일 목록']],
+  settings:[['settings','설정'],['tools','자료 찾기'],['chat','AI에게 물어보기']],
+};
+const LAST_TAB = {};
+$$('#nav button').forEach(b=>b.onclick=()=>showTab(LAST_TAB[b.dataset.group]||GROUPS[b.dataset.group][0][0]));
+function showTab(t){
+  const grp = Object.keys(GROUPS).find(g=>GROUPS[g].some(x=>x[0]===t)) || 'home';
+  LAST_TAB[grp] = t;
+  $$('#nav button').forEach(b=>b.classList.toggle('on', b.dataset.group===grp));
+  $('#subnav').innerHTML = GROUPS[grp].length>1 ? GROUPS[grp].map(x=>`<button class="${x[0]===t?'on':''}" onclick="showTab('${x[0]}')">${x[1]}</button>`).join('') : '';
+  $$('section').forEach(s=>s.classList.toggle('on', s.id==='tab-'+t));
+  $('main').scrollTop = 0;
+  if(t==='checklist') renderChecklist();
+  if(t==='supports') fillGroupSelect();
+  if(t==='overlay') overlayStatus();
+  showXTab(t);
+}
+function pill(id, cb){ $$('#'+id+' button').forEach(b=>b.onclick=()=>{ $$('#'+id+' button').forEach(x=>x.classList.toggle('on',x===b)); cb&&cb(b.dataset.v); }); }
+function pillVal(id){ return $('#'+id+' button.on').dataset.v; }
+pill('gearRoll'); pill('gearSort', ()=>lastGear&&renderGearDetail(lastGear)); pill('psSort', ()=>lastPassive&&renderPassive(lastPassive));
+pill('metricPill', async v=>{ await api('settings',{metric:v}); const s=await api('summary'); if(s) setSummary(s); toast('DPS 기준을 바꿨습니다'); });
+
+function needBuild(){ if(!SUMMARY){ toast('먼저 「내 빌드」에서 빌드를 골라 주세요', true); showTab('build'); return false;} return true; }
+
+// ---------- quit ----------
+async function quitApp(){
+  if(!confirm('도우미를 종료할까요? (맵 안내 창과 상태바도 같이 꺼집니다)')) return;
+  try{ await fetch('/api/quit', {method:'POST', headers:{'Content-Type':'application/json'}, body:'{}'}); }catch(e){}
+  document.body.innerHTML = '<p style="padding:40px;font-size:16px">도우미를 종료했습니다. 이 창은 닫으셔도 됩니다. 다시 켜려면 start.bat 을 실행하세요.</p>';
+  setTimeout(() => window.close(), 800);
+}
+
+// ---------- restart ----------
+async function restartApp(){
+  const b = $('#restartBtn');
+  b.disabled = true; b.textContent = '재시작 중...';
+  try{ await fetch('/api/restart', {method:'POST', headers:{'Content-Type':'application/json'}, body:'{}'}); }catch(e){}
+  await new Promise(r => setTimeout(r, 2500));
+  for(let i=0; i<45; i++){
+    b.textContent = `재시작 중... ${i}초`;
+    try{ const s = await (await fetch('/api/status')).json(); if(s) { location.reload(); return; } }catch(e){}
+    await new Promise(r => setTimeout(r, 1000));
+  }
+  b.disabled = false; b.textContent = '↻ 재시작';
+  alert('도우미가 다시 켜지지 않았습니다. start.bat 을 실행해 주세요.');
+}
+
+// ---------- engine status / setup ----------
+async function poll(){
+  try{
+    const s = await (await fetch('/api/status')).json();
+    const el = $('#engineState');
+    el.className = s.status==='ready'?'ready':(s.status==='error'?'error':'');
+    el.textContent = s.status==='ready' ? `준비됨 · PoB2 ${s.version||''}`+((s.newer||[]).length?' · 🔔 새 데이터 있음 (설정에서 받기)':'') : s.message;
+    $('#pobInfo').innerHTML = `위치: <code>${esc(s.pob||'-')}</code><br>버전: ${esc(s.version||'-')}`;
+    if(s.status!=='ready'){
+      if(!$('#tab-setup').classList.contains('on')){ $$('section').forEach(x=>x.classList.remove('on')); $('#tab-setup').classList.add('on'); }
+      $('#setupMsg').textContent = s.message;
+      $('#setupLog').textContent = (s.log||[]).join('\n');
+      $('#setupActions').style.display = s.status==='error' ? 'block':'none';
+      const p=$('#setupProgress');
+      if(s.progress){ p.style.display='block'; p.firstElementChild.style.width = (s.progress.total? (s.progress.done/s.progress.total*100):30)+'%';
+        $('#setupMsg').textContent = `다운로드 중... ${(s.progress.done/1048576).toFixed(0)}MB` + (s.progress.total?` / ${(s.progress.total/1048576).toFixed(0)}MB`:''); }
+      else p.style.display='none';
+      setTimeout(poll, 700);
+    } else {
+      if($('#tab-setup').classList.contains('on')){ showTab('build'); loadRec(); }
+      if(!poll.done){ poll.done=true; const sm = await api('summary'); if(sm && sm.groups && sm.groups.length) setSummary(sm);
+        const un = await xapi('update_note'); if(un && un.note) toast(`도우미를 새 버전(${un.note.to})으로 업데이트했습니다${un.note.note?': '+un.note.note:''}`); }
+      setTimeout(poll, 10000);
+    }
+  }catch(e){ $('#engineState').textContent='연결 끊김'; setTimeout(poll, 2000); }
+}
+async function setupPath(){ const r=await (await fetch('/api/setup',{method:'POST',body:JSON.stringify({path:$('#pobPath').value})})).json(); if(!r.ok) toast(r.error,true); else poll(); }
+async function setupDownload(again, branch){ if(again && !confirm('PoB2 '+(branch==='dev'?'개발판':'최신 버전')+'을 내려받을까요? (약 300MB) 끝나면 프로그램을 다시 시작해야 합니다.')) return;
+  await fetch('/api/setup',{method:'POST',body:JSON.stringify({download:true, branch:branch||null})}); poll(); }
+async function loadUpdates(check, reapply){ const d=await xapi('updates',{check:!!check,reapply:!!reapply}, check?'새 버전 확인 중...':(reapply?'덮어쓰기 적용 중...':undefined)); if(!d||d===true) return;
+  const c=d.check, i=c.installed||{}, day=x=>x?String(x).slice(0,10):'?';
+  let h=`<div>지금 쓰는 데이터: <b>${i.branch?(i.branch==='dev'?'개발판':'정식판'):'출처 모름'}</b> · ${day(i.date)}${i.guess?' (받은 날짜로 추정)':''}</div>`;
+  for(const b of ['master','dev']){ const x=(c.branches||{})[b]; if(!x) continue; const nw=(c.newer||[]).includes(b) || (b==="dev" && i.date && x.date>i.date && x.sha!==i.sha);
+    h+=`<div style="${nw?'color:#7cbf6a':''}">${nw?'🔔 ':''}${x.ko}: ${day(x.date)} 갱신 ${nw?'· <b>지금 것보다 새 데이터</b>':''} <span class="mut">${esc(x.message)}</span></div>`; }
+  if(c.error) h+=`<div class="mut">${esc(c.error)}</div>`; else if(!c.checked) h+='<div class="mut">확인 중...</div>';
+  $('#updInfo').innerHTML=h;
+  const o=d.overrides, r=o.result; let g=`<div style="color:${o.status==='applied'?'#7cbf6a':o.status==='error'?'#ff8a70':'inherit'}">${esc(o.message)}</div>`;
+  if(r){ if(r.skills.length) g+=`<div class="mut">스킬: ${r.skills.map(esc).join(', ')}</div>`; if(r.nodes.length) g+=`<div class="mut">노드: ${r.nodes.map(esc).join(', ')}</div>`;
+    if(r.missed.length) g+=`<div style="color:#ff8a70">찾지 못함: ${r.missed.map(esc).join(', ')}</div>`; if(r.unparsed.length) g+=`<div style="color:#ff8a70">계산에 반영 안 되는 문구: ${r.unparsed.map(esc).join(' | ')}</div>`; }
+  $('#ovrInfo').innerHTML=g; }
+setTimeout(loadUpdates, 4000);
+
+// ---------- build ----------
+async function loadBuild(){ const code=$('#codeInput').value.trim(); if(!code) return toast('코드를 붙여넣어 주세요',true);
+  const s=await api('load',{code},'빌드 불러오는 중...'); if(s){ setSummary(s); toast('빌드를 불러왔습니다'); } }
+async function newBuild(){ const s=await api('new_build'); if(s){ setSummary(s); toast('빈 빌드를 만들었습니다. 「더 세지기 → 스킬 고르기」에서 스킬을 골라 보세요.'); } }
+async function exportBuild(){ const r=await api('export'); if(r){ try{ await navigator.clipboard.writeText(r.code); toast('복사했습니다. PoB2 → Import/Export Build에 붙여넣으세요'); }catch(e){ showStart('code'); $('#codeInput').value=r.code; toast('코드를 입력창에 넣었습니다. 직접 복사해 주세요'); } } }
+
+const STAT_LABEL = {Life:'생명력',EnergyShield:'에너지 보호막',Mana:'마나',Spirit:'영혼',Armour:'방어도',Evasion:'회피',TotalEHP:'유효 체력(EHP)',
+  FireResist:'화염 저항',ColdResist:'냉기 저항',LightningResist:'번개 저항',ChaosResist:'카오스 저항',Speed:'초당 사용',CritChance:'치명타 확률',HitChance:'명중률',AverageHit:'평균 피해',MovementSpeedMod:'이동 속도'};
+
+function setSummary(s){
+  SUMMARY = s;
+  const st = s.stats;
+  const groupsOpt = s.groups.filter(g=>!g.source || g.skills.length).map(g=>`<option value="${g.index}" ${g.index===s.mainGroup?'selected':''}>${esc(g.skills.join(', '))}${g.label?' — '+esc(g.label):''}${g.source?' (아이템)':''}</option>`).join('');
+  const res = k => `<span class="${st[k]>=75?'pos':(st[k]<0?'neg':'')}">${fmt(st[k],0)}%</span>`;
+  $('#buildView').innerHTML = `
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <div><b style="font-size:16px">${esc(s.className)}${s.ascendancy&&s.ascendancy!=='None'?' · '+esc(s.ascendancy):''}</b>
+      <span class="mut"> · 레벨 </span><input type="number" id="lvlInput" value="${s.level}" min="1" max="100" onchange="setLevel(this.value)">
+      <span class="mut"> · 패시브 ${s.pointsUsed||0}점</span></div>
+      <div class="row"><span class="mut">메인 스킬</span><select onchange="setMain(this.value)">${groupsOpt}</select></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat big"><div class="k">⚔ 공격력 · DPS (${{auto:'메인 스킬',hit:'적중',full:'Full DPS'}[s.metric]||''})</div><div class="v">${fmt(st.dps,0)}</div></div>
+    <div class="stat"><div class="k">생명력</div><div class="v">${fmt(st.Life,0)}</div></div>
+    <div class="stat"><div class="k">에너지 보호막</div><div class="v">${fmt(st.EnergyShield,0)}</div></div>
+    <div class="stat"><div class="k">🛡 버티는 힘 (EHP)</div><div class="v">${fmt(st.TotalEHP,0)}</div></div>
+    <div class="stat"><div class="k">화염 / 냉기 / 번개</div><div class="v">${res('FireResist')} / ${res('ColdResist')} / ${res('LightningResist')}</div></div>
+    <div class="stat"><div class="k">카오스 저항</div><div class="v">${res('ChaosResist')}</div></div>
+    <div class="stat"><div class="k">방어도 / 회피</div><div class="v">${fmt(st.Armour,0)} / ${fmt(st.Evasion,0)}</div></div>
+    <div class="stat"><div class="k">초당 사용 · 치명타</div><div class="v">${fmt(st.Speed,2)} · ${fmt(st.CritChance,1)}%</div></div>
+    <div class="stat"><div class="k">명중률</div><div class="v">${fmt(st.HitChance,0)}%</div></div>
+    <div class="stat"><div class="k">마나 · 영혼</div><div class="v">${fmt(st.Mana,0)} · ${fmt(st.Spirit,0)}</div></div>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><h3>고치면 좋은 점</h3><div id="healthView" class="mut">확인 중...</div></div>
+    <div class="card"><h3>장비</h3><table>${s.items.map(i=>`<tr><td class="mut" style="width:110px">${esc(i.slotKo)}</td><td>${i.name?esc(i.name):'<span class="mut">비어 있음</span>'}</td></tr>`).join('')}</table></div>
+  </div>
+  <div class="card"><h3>스킬</h3><table>${s.groups.map(g=>`<tr><td style="width:40%">${g.index===s.mainGroup?'★ ':''}${esc(g.skills.join(', '))}${g.source?' <span class="tag">아이템</span>':''}</td><td>${g.supports.map(x=>`<span class="tag">${esc(x.name)}</span>`).join('')||'<span class="mut">보조 젬 없음</span>'}</td></tr>`).join('')}</table></div>`;
+  fillGroupSelect(); slotOptions('tradeSlot'); slotOptions('craftSlot');
+  api('health_check').then(h=>{ if(h) $('#healthView').innerHTML = h.map(x=>`<div class="issue ${x.sev}">${esc(x.msg)}</div>`).join(''); });
+}
+async function setMain(i){ const s=await api('set_main',{group:+i}); if(s) setSummary(s); }
+async function setLevel(l){ const s=await api('set_level',{level:+l}); if(s) setSummary(s); }
+
+// ---------- skills ----------
+async function runSkills(){ if(!needBuild()) return;
+  const r = await api('skill_ranking',{kind:$('#skKind').value, slots:+$('#skSlots').value, top:+$('#skTop').value, lineage:$('#skLineage').checked},'모든 스킬을 시험하는 중... (수십 초 걸릴 수 있어요)');
+  if(!r) return;
+  if(!r.results.length){ $('#skillsView').innerHTML='<div class="empty">지금 장비로 피해를 줄 수 있는 스킬을 찾지 못했습니다. 무기를 먼저 넣어 보세요.</div>'; return; }
+  const max = Math.max(...r.results.map(x=>x.optimized||x.raw));
+  $('#skillsView').innerHTML = `<div class="card"><p class="mut" style="margin-top:0">${r.tested}개 스킬을 시험했습니다. '최적화 후'는 추천 서포트를 모두 끼웠을 때 값입니다.</p><table>
+   <tr><th>#</th><th>스킬</th><th class="num">서포트 없이</th><th class="num">최적화 후</th><th></th><th>추천 서포트</th><th></th></tr>
+   ${r.results.map((x,i)=>`<tr><td class="mut">${i+1}</td><td><b>${esc(x.name)}</b><div class="mut" style="font-size:12px">${esc(x.tags||'')}${x.weapon?' · '+esc(x.weapon):''}</div></td>
+   <td class="num">${fmt(x.raw,0)}</td><td class="num">${x.optimized?'<b>'+fmt(x.optimized,0)+'</b>':'<span class="mut">-</span>'}</td>
+   <td style="width:120px"><div class="bar"><i style="width:${((x.optimized||x.raw)/max*100).toFixed(1)}%"></i></div></td>
+   <td>${(x.supports||[]).map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</td>
+   <td><button class="btn small ghost" onclick='useSkill(${JSON.stringify(x.name)}, ${JSON.stringify(x.supports||[])})'>사용</button></td></tr>`).join('')}
+  </table></div>`;
+}
+async function useSkill(name, supports){ const s=await api('use_skill',{name,supports}); if(s){ setSummary(s); toast(`${name}을(를) 메인 스킬로 추가했습니다`); } }
+
+// ---------- supports ----------
+function fillGroupSelect(){ if(!SUMMARY) return; $('#supGroup').innerHTML = SUMMARY.groups.map(g=>`<option value="${g.index}" ${g.index===SUMMARY.mainGroup?'selected':''}>${esc(g.skills.join(', '))}${g.source?' (아이템)':''}</option>`).join(''); }
+async function runSupports(){ if(!needBuild()) return;
+  const r = await api('support_optimize',{group:+$('#supGroup').value, slots:+$('#supSlots').value, lineage:$('#supLineage').checked},'서포트 조합 계산 중...');
+  if(!r) return;
+  const base=r.baseDPS;
+  $('#supportsView').innerHTML = `
+  <div class="stats" style="margin-bottom:14px">
+    <div class="stat"><div class="k">지금 DPS</div><div class="v">${fmt(base,0)}</div></div>
+    <div class="stat"><div class="k">서포트 없을 때</div><div class="v">${fmt(r.nakedDPS,0)}</div></div>
+    <div class="stat big"><div class="k">최적 조합 DPS</div><div class="v">${fmt(r.optimalDPS,0)} ${pct(r.optimalDPS-base,base)}</div></div>
+  </div>
+  <div class="grid2">
+   <div class="card"><h3>추천 조합 (${r.optimal.length}칸)</h3><table><tr><th>서포트</th><th class="num">빼면 잃는 DPS</th></tr>
+    ${r.optimal.map(o=>`<tr><td><b>${esc(o.name)}</b></td><td class="num">${fmt(o.gain,0)}</td></tr>`).join('')}</table>
+    <div class="row" style="margin-top:10px"><button class="btn" onclick='applySupports(${r.group}, ${JSON.stringify(r.optimal.map(o=>o.name))})'>이 조합 적용</button><span class="mut" style="font-size:12px">${r.candidates}개 후보 중에서 골랐습니다</span></div></div>
+   <div class="card"><h3>지금 끼운 서포트의 가치</h3>${r.current.length?`<table><tr><th>서포트</th><th class="num">빼면 잃는 DPS</th><th class="num">비중</th></tr>
+    ${r.current.sort((a,b)=>b.loss-a.loss).map(o=>`<tr><td>${esc(o.name)}</td><td class="num">${fmt(o.loss,0)}</td><td class="num ${o.pct<2?'neg':''}">${o.pct.toFixed(1)}%</td></tr>`).join('')}</table>
+    <p class="mut" style="font-size:12px">비중이 낮은 서포트는 교체 후보입니다.</p>`:'<div class="mut">끼운 서포트가 없습니다.</div>'}</div>
+  </div>
+  <div class="grid2">
+   <div class="card"><h3>지금 상태에 하나만 더 끼운다면</h3><table><tr><th>서포트</th><th class="num">DPS 증가</th></tr>
+    ${r.addOne.slice(0,10).map(o=>`<tr><td>${esc(o.name)}</td><td class="num">${sgn(o.gain,0)}${pct(o.gain,base)}</td></tr>`).join('')}</table></div>
+   <div class="card"><h3>단독 효과 순위</h3><table><tr><th>서포트</th><th class="num">서포트 없는 상태에 단독으로</th></tr>
+    ${r.ranking.slice(0,15).map(o=>`<tr><td>${esc(o.name)}</td><td class="num">${sgn(o.alone,0)}</td></tr>`).join('')}</table></div>
+  </div>`;
+}
+async function applySupports(group, names){ const s=await api('apply_supports',{group,names}); if(s){ setSummary(s); toast('서포트 조합을 적용했습니다'); } }
+
+// ---------- gear ----------
+const SORTKEY = {dps:'dps', ehp:'TotalEHP', Life:'Life'};
+async function runGearOverview(){ if(!needBuild()) return;
+  const r = await api('slot_overview',{ilvl:+$('#gearIlvl').value, roll:+pillVal('gearRoll')},'부위별 옵션 계산 중...');
+  if(!r) return;
+  if(!r.length){ $('#gearView').innerHTML='<div class="empty">장착한 장비가 없습니다. PoB2에서 장비를 넣은 빌드를 불러와 주세요.</div>'; return; }
+  $('#gearView').innerHTML = `<p class="mut">부위를 누르면 모든 옵션을 자세히 볼 수 있습니다. (값은 그 옵션을 하나 더 붙였을 때의 변화)</p>
+  <div class="stats" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">${r.map(s=>`<div class="slotcard" onclick="runGearDetail('${s.slot}')">
+    <div class="t">${esc(s.slotKo)}</div><div class="i">${esc(s.item)}</div>
+    ${s.top.length ? s.top.map(t=>`<div style="font-size:12.5px;display:flex;justify-content:space-between;gap:8px"><span>${esc(t.lines[0])}</span><span class="pos" style="white-space:nowrap">DPS +${fmt(t.delta.dps/s.base.dps*100,1)}%</span></div>`).join('')
+      : '<div class="mut" style="font-size:12px;margin-bottom:2px">DPS 옵션 없음 · 생존 옵션 추천</div>' + s.topDef.map(t=>`<div style="font-size:12.5px;display:flex;justify-content:space-between;gap:8px"><span>${esc(t.lines[0])}</span><span class="pos" style="white-space:nowrap">EHP +${fmt(t.delta.TotalEHP,0)}</span></div>`).join('')}
+  </div>`).join('')}</div><div id="gearDetail" style="margin-top:14px"></div>`;
+}
+async function runGearDetail(slot){
+  const r = await api('affix_values',{slot, ilvl:+$('#gearIlvl').value, roll:+pillVal('gearRoll')},'옵션 계산 중...');
+  if(r){ lastGear=r; renderGearDetail(r); $('#gearDetail').scrollIntoView({behavior:'smooth'}); }
+}
+function renderGearDetail(r){
+  const k = SORTKEY[pillVal('gearSort')];
+  const rows = [...r.results].sort((a,b)=>(b.delta[k]||0)-(a.delta[k]||0));
+  const max = Math.max(1e-9, ...rows.map(x=>x.delta[k]||0));
+  const el = $('#gearDetail') || $('#gearView');
+  el.innerHTML = `<div class="card"><h3>${esc(r.slotKo)} — ${esc(r.item)}</h3><table>
+   <tr><th>옵션</th><th>종류</th><th class="num">DPS</th><th class="num">생명력</th><th class="num">EHP</th><th class="num">저항(화/냉/번)</th><th></th></tr>
+   ${rows.filter(x=>Math.abs(x.delta.dps)>1e-6||Math.abs(x.delta.TotalEHP)>0.5||Math.abs(x.delta.Life)>0.5||x.delta.FireResist||x.delta.ColdResist||x.delta.LightningResist).map(x=>`<tr>
+    <td class="lines">${x.lines.map(l=>`<div>${esc(l)}</div>`).join('')}</td><td class="mut">${x.type==='Prefix'?'접두':'접미'}</td>
+    <td class="num">${sgn(x.delta.dps,0)}${pct(x.delta.dps,r.base.dps)}</td><td class="num">${sgn(x.delta.Life,0)}</td><td class="num">${sgn(x.delta.TotalEHP,0)}</td>
+    <td class="num">${[x.delta.FireResist,x.delta.ColdResist,x.delta.LightningResist].map(v=>v?sgn(v,0):'<span class="mut">·</span>').join(' / ')}</td>
+    <td style="width:90px"><div class="bar"><i style="width:${Math.max(0,(x.delta[k]||0)/max*100).toFixed(1)}%"></i></div></td></tr>`).join('')}
+  </table><p class="mut" style="font-size:12px">아무 효과 없는 옵션은 숨겼습니다. 아이템 레벨 ${r.ilvl} 기준 최고 등급 옵션입니다.</p></div>`;
+}
+
+// ---------- compare ----------
+async function runCompare(){ if(!needBuild()) return; const text=$('#itemInput').value.trim(); if(!text) return toast('아이템 텍스트를 붙여넣어 주세요',true);
+  const r=await api('compare_item',{text},'비교 중...'); if(!r) return;
+  const b=r.base;
+  $('#compareView').innerHTML = `<div class="card"><h3>${esc(r.item)}</h3><table>
+   <tr><th>바꿀 부위</th><th>지금 장비</th><th class="num">DPS</th><th class="num">생명력</th><th class="num">ES</th><th class="num">EHP</th><th class="num">화/냉/번/카오스</th><th></th></tr>
+   ${r.results.map(x=>`<tr><td><b>${esc(x.slotKo)}</b></td><td class="mut">${esc(x.current||'비어 있음')}</td>
+   <td class="num">${sgn(x.delta.dps,0)}${pct(x.delta.dps,b.dps)}</td><td class="num">${sgn(x.delta.Life,0)}</td><td class="num">${sgn(x.delta.EnergyShield,0)}</td><td class="num">${sgn(x.delta.TotalEHP,0)}</td>
+   <td class="num">${['FireResist','ColdResist','LightningResist','ChaosResist'].map(k=>sgn(x.delta[k],0)).join(' / ')}</td>
+   <td><button class="btn small ghost" onclick="equip('${x.slot}')">장착</button></td></tr>`).join('')}
+  </table></div>`;
+}
+async function equip(slot){ const s=await api('equip_item',{text:$('#itemInput').value, slot}); if(s){ setSummary(s); toast('장착했습니다. 「내 빌드」에서 확인하세요'); } }
+
+// ---------- passive ----------
+async function runPassive(){ if(!needBuild()) return;
+  const r=await api('passive_recs',{maxDist:+$('#psDist').value, limit:80},'패시브 계산 중...'); if(r){ lastPassive=r; renderPassive(r); } }
+function renderPassive(r){
+  const k = pillVal('psSort');
+  const rows=[...r.results].sort((a,b)=>b.perPoint[k]-a.perPoint[k]).slice(0,40);
+  $('#passiveView').innerHTML = `<div class="card"><p class="mut" style="margin-top:0">${r.considered}개 노드를 시험했습니다. '포인트당'은 그 노드까지 가는 길에 드는 포인트로 나눈 값입니다.</p><table>
+  <tr><th>노드</th><th class="num">필요 포인트</th><th class="num">DPS</th><th class="num">생명력</th><th class="num">EHP</th><th>효과</th><th></th></tr>
+  ${rows.map(x=>`<tr><td><b>${esc(x.name)}</b> ${x.type==='Keystone'?'<span class="tag">키스톤</span>':x.type==='Notable'?'<span class="tag">특출</span>':''}</td>
+   <td class="num">${x.cost}</td><td class="num">${sgn(x.delta.dps,0)}${pct(x.delta.dps,r.base.dps)}</td><td class="num">${sgn(x.delta.Life,0)}</td><td class="num">${sgn(x.delta.TotalEHP,0)}</td>
+   <td class="mut" style="font-size:12px">${x.stats.map(esc).join('<br>')}</td><td><button class="btn small ghost" onclick="allocNode(${x.id})">찍기</button></td></tr>`).join('')}
+  </table></div>`;
+}
+async function allocNode(id){ const s=await api('alloc_node',{id}); if(s){ setSummary(s); toast('찍었습니다 (경로 포함)'); runPassive(); } }
+
+// ---------- tree optimiser / leveling ----------
+pill('treeGoal'); pill('treeMode');
+const GOAL_KO = {balanced:'DPS + 생존 균형', dps:'DPS 최대', defense:'생존 최대'};
+const NODE_KO = {Keystone:'키스톤', Notable:'특출', Normal:'소형'};
+let lastTree=null, lastPlan=null;
+function nodeTag(t){ return t==='Keystone'?'<span class="tag">키스톤</span>':(t==='Notable'?'<span class="tag">특출</span>':''); }
+function cmpStat(label, a, b, d){ return `<tr><td>${label}</td><td class="num">${fmt(a,d)}</td><td class="num"><b>${fmt(b,d)}</b></td><td class="num">${sgn(b-a,d)}${pct(b-a,a)}</td></tr>`; }
+
+async function runTreeOpt(){ if(!needBuild()) return;
+  const mode=pillVal('treeMode'), goal=pillVal('treeGoal'), lv=+$('#treeLevel').value||undefined;
+  if(mode==='respec' && !confirm('지금 찍힌 패시브(승천 제외)를 모두 지우고 처음부터 다시 짭니다. 계속할까요? (결과가 마음에 안 들면 되돌릴 수 있습니다)')) return;
+  const r = await api('optimize_tree',{mode, goal, level:lv},'트리 전체를 계산하는 중... (10~30초)');
+  if(!r) return;
+  lastTree=r; setSummary(r.summary);
+  const b=r.before, a=r.after;
+  $('#treeView').innerHTML = `<div class="card"><h3>최적화 결과 — ${GOAL_KO[r.goal]} · ${r.mode==='respec'?'전체 다시 짜기':'남은 포인트'} · 레벨 ${r.level}</h3>
+   <p class="mut" style="margin-top:0">패시브 ${r.used} / ${r.totalPoints}점 사용 (레벨 ${r.level} 기준, 캠페인 퀘스트 포인트 포함) · ${r.addedCount}개 찍음${r.removedCount?` · ${r.removedCount}개 뺌`:''} · ${r.seconds.toFixed(1)}초</p>
+   ${r.deficits.length?`<div class="issue mid">능력치가 아직 부족합니다: ${esc(r.deficits.join(', '))} — 장비로 채워야 합니다</div>`:''}
+   <div class="grid2"><div><table><tr><th></th><th class="num">전</th><th class="num">후</th><th class="num">변화</th></tr>
+    ${cmpStat('DPS',b.dps,a.dps,0)}${cmpStat('유효 체력(EHP)',b.TotalEHP,a.TotalEHP,0)}${cmpStat('생명력',b.Life,a.Life,0)}${cmpStat('에너지 보호막',b.EnergyShield,a.EnergyShield,0)}
+    ${cmpStat('화염 저항',b.FireResist,a.FireResist,0)}${cmpStat('냉기 저항',b.ColdResist,a.ColdResist,0)}${cmpStat('번개 저항',b.LightningResist,a.LightningResist,0)}
+    ${cmpStat('힘',b.Str,a.Str,0)}${cmpStat('민첩',b.Dex,a.Dex,0)}${cmpStat('지능',b.Int,a.Int,0)}
+    <tr><td>부족한 능력치 합계</td><td class="num">${fmt(b.attrDeficit,0)}</td><td class="num"><b>${fmt(a.attrDeficit,0)}</b></td><td></td></tr></table></div>
+   <div><b>새로 찍은 특출·키스톤 (${r.added.length})</b><div style="max-height:330px;overflow:auto;margin-top:6px"><table>
+    ${r.added.map(n=>`<tr><td><b>${esc(n.name)}</b> ${nodeTag(n.type)}<div class="mut" style="font-size:12px">${(n.stats||[]).map(esc).join('<br>')}</div></td></tr>`).join('')||'<tr><td class="mut">없음 (소형 노드만 찍음)</td></tr>'}</table></div>
+    ${r.removed.length?`<div style="margin-top:8px"><b>뺀 특출·키스톤</b> ${r.removed.map(n=>`<span class="tag">${esc(n.name)}</span>`).join('')}</div>`:''}</div></div>
+   <div class="row" style="margin-top:12px"><button class="btn" onclick="exportBuild()">이 트리를 PoB2 코드로 복사</button><button class="btn ghost" onclick="runLeveling()">이 트리로 레벨링 플랜 만들기</button><button class="btn ghost small" onclick="copyTreeReport()">결과 요약 복사 (Claude에게 검토 받기)</button></div>
+  </div>`;
+  toast('트리를 최적화했습니다');
+}
+async function treeUndo(){ const s=await api('tree_undo'); if(s){ setSummary(s); $('#treeView').innerHTML=''; $('#levelView').innerHTML=''; lastTree=null; toast('최적화 전 트리로 되돌렸습니다'); } }
+
+async function runLeveling(){ if(!needBuild()) return;
+  const r = await api('leveling_plan',{goal:pillVal('treeGoal')},'레벨링 순서를 계산하는 중... (10~30초)');
+  if(!r) return;
+  lastPlan=r;
+  let prev=0;
+  const rows = r.checkpoints.map(cp=>{
+    const steps = r.steps.filter(s=>s.level>prev && s.level<=cp.level);
+    const from=prev; prev=cp.level;
+    return `<tr><td><b>Lv ${from+1}~${cp.level}</b><div class="mut" style="font-size:12px">${cp.points}점</div></td>
+      <td>${steps.map(s=>`<div>${s.type==='Normal'?'<span class="mut">':'<b>'}${esc(s.name)}${s.type==='Normal'?'</span>':'</b>'} ${nodeTag(s.type)}${s.small?` <span class="mut" style="font-size:12px">+ 가는 길 ${s.small}점</span>`:''}</div>`).join('')||(()=>{ const nx=r.steps.find(s=>s.level>cp.level); return nx?`<span class="mut">→ <b>${esc(nx.name)}</b>(Lv ${nx.level} 완성)까지 가는 길 찍기</span>`:'<span class="mut">-</span>'; })()}</td>
+      <td class="num">${fmt(cp.final.dps,0)}</td><td class="num">${fmt(cp.final.TotalEHP,0)}</td><td class="num">${fmt(cp.final.Life,0)}</td></tr>`;
+  }).join('');
+  const d=r.detour;
+  $('#levelView').innerHTML = `<div class="card"><h3>레벨링 플랜 — 최종 트리 ${r.finalCount}점 (Lv ${r.fullLevel}에 완성)</h3>
+   <p class="mut" style="margin-top:0">최종 트리 안에서 <b>그때그때 가장 효율 좋은 노드부터</b> 찍는 순서입니다. 수치는 <b>지금 장비 기준</b>이라 레벨링 중 실제 값과는 다르지만, 어떤 순서가 더 센지 비교하는 데는 충분합니다. 젬 능력치 요구치는 레벨에 비례해 반영했습니다.</p>
+   ${d?`<div class="issue mid"><b>임시 레벨링 트리 추천:</b> Lv ${d.fromLevel}~${d.untilLevel} 구간은 최종 트리 대신 아래 경로로 찍는 편이 더 셉니다 (Lv ${d.peakLevel} 기준 DPS ${d.peakDpsPct>=0?'+':''}${d.peakDpsPct.toFixed(1)}%, EHP ${d.peakEhpPct>=0?'+':''}${d.peakEhpPct.toFixed(1)}%).
+      <b>Lv ${d.untilLevel}</b>쯤 포인트 <b>${d.refundCount}개를 되돌리고</b>(골드 필요) 최종 트리 순서로 갈아타세요.
+      ${d.temp.length?`<div style="margin-top:6px">나중에 되돌릴 노드: ${d.temp.map(t=>`<span class="tag">${esc(t.name)} · Lv${t.level}</span>`).join('')}</div>`:''}
+      <details style="margin-top:6px"><summary class="mut" style="cursor:pointer">임시 경로 전체 순서 보기</summary><table style="margin-top:6px">${d.route.map(t=>`<tr><td class="mut" style="width:70px">Lv ${t.level}</td><td>${esc(t.name)} ${nodeTag(t.type)}${t.small?` <span class="mut" style="font-size:12px">+ 가는 길 ${t.small}점</span>`:''}</td><td>${t.keep?'<span class="pos">최종에도 사용</span>':'<span class="neg">나중에 되돌림</span>'}</td></tr>`).join('')}</table></details></div>`
+     :`<div class="issue ok">레벨링 중에 포인트를 되돌릴 필요 없이, 아래 순서대로 최종 트리를 찍으면 됩니다.${r.detourNote?`<div class="mut" style="font-size:12px;margin-top:4px">${esc(r.detourNote)}</div>`:''}</div>`}
+   <table style="margin-top:10px"><tr><th style="width:110px">레벨 구간</th><th>이 구간에 찍을 노드 (순서대로)</th><th class="num">DPS</th><th class="num">EHP</th><th class="num">생명력</th></tr>${rows}</table>
+   <div class="row" style="margin-top:12px"><button class="btn ghost small" onclick="copyTreeReport()">플랜 요약 복사 (Claude에게 검토 받기)</button></div>
+  </div>`;
+  $('#levelView').scrollIntoView({behavior:'smooth'});
+}
+
+async function copyTreeReport(){
+  const s=SUMMARY, L=[];
+  if(s) L.push(`[빌드] ${s.className}${s.ascendancy&&s.ascendancy!=='None'?' / '+s.ascendancy:''} · Lv ${s.level} · 메인 스킬 ${s.mainSkill||'-'}`);
+  if(lastTree){ const a=lastTree.after,b=lastTree.before;
+    L.push(`[트리 최적화] ${GOAL_KO[lastTree.goal]}, ${lastTree.mode==='respec'?'전체 다시 짜기':'남은 포인트'}, ${lastTree.used}/${lastTree.totalPoints}점`);
+    L.push(`DPS ${fmt(b.dps,0)} → ${fmt(a.dps,0)}, EHP ${fmt(b.TotalEHP,0)} → ${fmt(a.TotalEHP,0)}, 생명력 ${fmt(a.Life,0)}, 저항 ${fmt(a.FireResist,0)}/${fmt(a.ColdResist,0)}/${fmt(a.LightningResist,0)}, 힘/민첩/지능 ${fmt(a.Str,0)}/${fmt(a.Dex,0)}/${fmt(a.Int,0)}`);
+    L.push('찍은 특출·키스톤: '+lastTree.added.map(n=>n.name).join(', '));
+    if(lastTree.deficits.length) L.push('부족 능력치: '+lastTree.deficits.join(', ')); }
+  if(lastPlan){ L.push(`[레벨링] 최종 ${lastPlan.finalCount}점, Lv ${lastPlan.fullLevel} 완성`);
+    L.push('순서: '+lastPlan.steps.filter(x=>x.type!=='Normal').map(x=>`${x.name}(Lv${x.level})`).join(' → '));
+    if(lastPlan.detour){ const d=lastPlan.detour; L.push(`임시 트리: Lv ${d.fromLevel}~${d.untilLevel}, 되돌릴 포인트 ${d.refundCount}개, 임시 노드 ${d.temp.map(t=>t.name).join(', ')}`); }
+    else if(lastPlan.detourNote) L.push(lastPlan.detourNote); }
+  const ex = await api('export'); if(ex) L.push('[PoB2 코드] '+ex.code);
+  const text=L.join('\n');
+  try{ await navigator.clipboard.writeText(text); toast('요약을 복사했습니다. Claude 대화창에 붙여넣으세요'); }
+  catch(e){ showTab('build'); showStart('code'); $('#codeInput').value=text; toast('「내 빌드」 입력창에 넣었습니다. 직접 복사해 주세요'); }
+}
+
+// ---------- zone overlay ----------
+async function overlayStatus(){
+  try{ const d=(await (await fetch('/api/zone')).json()).data;
+    const st={watching:'게임 로그 연결됨',no_log:'게임 로그(Client.txt)를 찾지 못했습니다',error:'로그 읽기 오류: '+(d.watch.error||''),stopped:'대기 중'}[d.watch.status]||d.watch.status;
+    $('#ovStat').textContent = st + (d.current? ` · 현재 지역: ${d.current.info.known?d.current.info.baseName:d.current.id} (Lv ${d.current.level})`:'');
+    $('#ovPath').innerHTML = d.watch.path?`읽는 파일: <code>${esc(d.watch.path)}</code>`:'아직 로그 파일을 찾지 못했습니다. PoE2를 한 번 실행하면 생기고, 다른 곳에 설치했다면 아래에 폴더를 넣어 주세요.';
+  }catch(e){}
+}
+async function resetQuests(){ if(!confirm('받음 체크한 퀘스트 보상을 모두 지울까요?')) return;
+  await fetch('/api/quest/done',{method:'POST',body:JSON.stringify({reset:true})}); toast('퀘스트 보상 체크를 지웠습니다'); }
+async function openStatbar(){ await fetch('/api/statbar/open',{method:'POST',body:'{}'}); toast('상태바를 열었습니다. 우클릭하면 메뉴(디버프 아이콘 등록 등)가 나옵니다'); }
+async function openOverlay(){ await fetch('/api/overlay/open',{method:'POST',body:'{}'}); toast('오버레이 창을 열었습니다'); setTimeout(overlayStatus,800); }
+async function setLogPath(auto){ const path = auto?'':$('#ovLogPath').value;
+  const r=await (await fetch('/api/overlay/config',{method:'POST',body:JSON.stringify({path})})).json();
+  if(!r.ok) return toast(r.error,true); toast(r.data.path?'로그 파일을 찾았습니다':'자동 찾기로 설정했습니다'); setTimeout(overlayStatus,800); }
+
+// ---------- checklist ----------
+const DEFAULT_CHECKLIST = [
+ {title:'시즌 오픈 전', items:['PoB2 최신 버전 받기 (설정)','하고 싶은 클래스·메인 스킬 후보 2~3개 정하기','후보 빌드 PoB2 코드 저장해 두기','아이템 필터 설치/업데이트','키 설정·그래픽 옵션 점검']},
+ {title:'캠페인', items:['막마다 무기 업그레이드 (DPS가 가장 크게 오르는 구간)','퀘스트 보상(스킬 젬, 서포트 젬, 영구 보너스) 빠짐없이 챙기기','첫 번째 승천 시험 완료','두 번째 승천 시험 완료','막 보스 전 저항 확인','신발 이동 속도 옵션 챙기기']},
+ {title:'엔드게임 진입', items:['화염·냉기·번개 저항 75% 맞추기','카오스 저항 0% 이상 목표','세 번째·네 번째 승천 완료','「보조 젬 고르기」로 조합 다시 맞추기','「장비 고르기」로 거래소 쇼핑 목록 만들기','아틀라스 패시브 찍기 시작']},
+ {title:'새 리그: Conquerors of Wraeclast', items:['리그 메커니즘(군대·공성) 익히기','리그 보상 중 내 빌드에 맞는 것 확인']},
+];
+let CHECK=null;
+async function loadChecklist(){ if(CHECK) return CHECK; const r=await (await fetch('/api/checklist')).json();
+  CHECK = r.data || DEFAULT_CHECKLIST.map(g=>({title:g.title, items:g.items.map(t=>({t,d:false}))})); return CHECK; }
+function saveChecklist(){ fetch('/api/checklist',{method:'POST',body:JSON.stringify({data:CHECK})}); }
+async function renderChecklist(){ await loadChecklist();
+  const total=CHECK.reduce((a,g)=>a+g.items.length,0), done=CHECK.reduce((a,g)=>a+g.items.filter(i=>i.d).length,0);
+  $('#checklistView').innerHTML = `<div class="row" style="margin-bottom:12px"><div class="bar" style="flex:1;height:8px"><i style="width:${total?done/total*100:0}%"></i></div><span class="mut">${done} / ${total}</span></div>` +
+   CHECK.map((g,gi)=>`<div class="grp"><h4>${esc(g.title)}</h4>${g.items.map((it,ii)=>`<div class="it ${it.d?'done':''}"><input type="checkbox" ${it.d?'checked':''} onchange="tick(${gi},${ii},this.checked)"><span>${esc(it.t)}</span><button class="x" title="삭제" onclick="delItem(${gi},${ii})">✕</button></div>`).join('')}
+   <div class="row" style="margin-top:6px"><input placeholder="항목 추가" style="flex:1" onkeydown="if(event.key==='Enter'){addItem(${gi},this.value)}"></div></div>`).join('');
+}
+function tick(g,i,v){ CHECK[g].items[i].d=v; saveChecklist(); renderChecklist(); }
+function delItem(g,i){ CHECK[g].items.splice(i,1); saveChecklist(); renderChecklist(); }
+function addItem(g,t){ if(!t.trim()) return; CHECK[g].items.push({t:t.trim(),d:false}); saveChecklist(); renderChecklist(); }
+function resetChecklist(){ if(!confirm('기본 목록으로 되돌릴까요? 추가한 항목은 사라집니다.')) return; CHECK=DEFAULT_CHECKLIST.map(g=>({title:g.title, items:g.items.map(t=>({t,d:false}))})); saveChecklist(); renderChecklist(); }
+function uncheckAll(){ CHECK.forEach(g=>g.items.forEach(i=>i.d=false)); saveChecklist(); renderChecklist(); }
+
+poll();
+
+// ---------- extra features (/api/x/*) ----------
+async function xapi(name, body={}, msg){
+  if(msg) busy(true, msg);
+  try{
+    const r = await fetch('/api/x/'+name,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    const j = await r.json();
+    if(!j.ok){ toast(j.error||'오류', true); return null; }
+    return j.data===null||j.data===undefined ? true : j.data;
+  }catch(e){ toast('프로그램과 연결이 끊겼습니다.', true); return null; }
+  finally{ if(msg) busy(false); }
+}
+function slotOptions(id){ const el=$('#'+id); if(!el) return; const items=(SUMMARY&&SUMMARY.items||[]).filter(i=>i.name);
+  el.innerHTML = items.length ? items.map(i=>`<option value="${esc(i.slot)}">${esc(i.slotKo)} · ${esc(i.name)}</option>`).join('') : '<option value="">빌드를 먼저 불러오세요</option>'; }
+const VERDICT={up:['▲ 업그레이드','pos'],down:['▼ 지금 장비가 더 좋음','neg'],side:['= 비슷함','mut'],none:['','mut']};
+function itemCard(r){
+  const when=new Date(r.t*1000).toLocaleTimeString('ko-KR');
+  if(r.kind==='error') return `<div class="card"><b>${esc(r.ko||'아이템')}</b> <span class="mut">${when}</span><div class="neg" style="margin-top:6px">${esc(r.error)}</div></div>`;
+  if(r.kind==='equip') return `<div class="card"><b>${esc(r.ko||r.name)}</b> <span class="pos" style="margin-left:8px;font-weight:700">✔ 내 장비로 등록 · ${esc(r.slotKo)}</span> <span class="mut">${when}${r.replaced?' · 바꾼 장비: '+esc(r.replaced):''}</span></div>`;
+  if(r.kind==='currency'){ const p=r.price; return `<div class="card"><b>${esc(r.ko)}</b> <span class="mut">${when}</span><div style="margin-top:6px">${p?`약 <b>${fmt(p.exalted,2)}</b> 엑잘티드 · ${fmt(p.divine,3)} 디바인`:'<span class="mut">시세 정보 없음</span>'}</div></div>`; }
+  const v=VERDICT[r.verdict];
+  const rows=r.rows.map(x=>`<tr><td>${esc(x.slotKo)}<div class="mut">${esc(x.current||'빈 칸')}</div></td><td>${sgn(x.dpsPct,1)}%</td><td>${sgn(x.ehpPct,1)}%</td><td>${sgn(x.life,0)}</td><td>${Object.entries(x.res).filter(e=>e[1]).map(e=>e[0]+' '+sgn(e[1],0)).join(' ')||'-'}</td></tr>`).join('');
+  const unk=(r.unknown||[]).length?`<div class="mut" style="margin-top:6px">해석하지 못해 뺀 줄: ${r.unknown.map(esc).join(' / ')}</div>`:'';
+  return `<div class="card"><b>${esc(r.ko||r.name)}</b> <span class="${v[1]}" style="margin-left:8px;font-weight:700">${v[0]}</span> <span class="mut">${when}</span>
+    <table style="margin-top:8px"><tr><th>바꿀 부위 / 지금 장비</th><th>DPS</th><th>생존(EHP)</th><th>생명력</th><th>저항</th></tr>${rows}</table>${unk}</div>`;
+}
+let itemSeen=0;
+async function loadItems(){ const d=await xapi('items'); if(!d) return;
+  $('#itemWatch').checked=d.watch;
+  $('#itemDataState').textContent = d.ready?'한글 데이터 준비됨':(d.error?('데이터 내려받기 실패: '+d.error):'한글 데이터 내려받는 중...');
+  const t=d.items.length?d.items[0].t:0; if(t!==itemSeen||!$('#itemList').innerHTML){ itemSeen=t;
+    $('#itemList').innerHTML = d.items.length?d.items.map(itemCard).join(''):'<div class="card mut">아직 평가한 아이템이 없습니다. 게임에서 아이템 위에 마우스를 두고 Ctrl+C를 눌러 보세요.</div>'; } }
+async function loadLeagues(){ const d=await xapi('leagues'); if(!d) return;
+  $('#leagueSel').innerHTML=d.leagues.map(l=>`<option ${l.name===d.current?'selected':''}>${esc(l.name)}</option>`).join(''); }
+async function setLeague(name){ await xapi('league',{name}); loadPrices(); }
+async function loadPrices(){ const d=await xapi('prices',{q:$('#priceQ').value}); if(!d) return;
+  $('#priceRate').textContent = d.rates&&d.rates.exalted?`1 디바인 = ${fmt(d.rates.exalted,0)} 엑잘티드`:'';
+  $('#priceView').innerHTML = d.rows.length?`<table><tr><th>이름</th><th>엑잘티드</th><th>디바인</th><th>7일 변화</th></tr>`+d.rows.slice(0,300).map(r=>`<tr><td>${esc(r.ko)}<div class="mut">${esc(r.name)}</div></td><td>${fmt(r.exalted,2)}</td><td>${fmt(r.divine,4)}</td><td>${r.change==null?'-':sgn(r.change,1)+'%'}</td></tr>`).join('')+'</table>':'<span class="mut">결과가 없습니다 (이 리그의 시세가 아직 없을 수 있습니다).</span>'; }
+async function loadDiag(){ if(!needBuild()) return; const d=await xapi('diagnose',{},'진단 중...'); if(!d) return;
+  const c=d.score>=8?'pos':(d.score>=5?'':'neg');
+  $('#diagView').className=''; $('#diagView').innerHTML=`<div style="font-size:28px;font-weight:700" class="${c}">${d.score} <span class="mut" style="font-size:14px">/ 10</span></div>`+d.issues.map(x=>`<div class="issue ${x.sev}">${esc(x.msg)}</div>`).join(''); }
+async function loadTrade(){ if(!needBuild()) return; const slot=$('#tradeSlot').value; if(!slot) return;
+  const d=await xapi('trade',{slot},'옵션 계산 중...'); if(!d) return;
+  $('#tradeView').innerHTML = d.lines.length? `<div>${esc(d.slotKo)} (${esc(d.item)})에서 찾을 옵션:</div>`+d.lines.map(l=>`<div class="issue ${l.why==='dps'?'ok':'low'}">${esc(l.ko)} <span class="mut">· ${l.why==='dps'?'DPS':'생존'} +${fmt(l.gain)} · 이 값 이상으로 검색</span></div>`).join('')+`<div class="row" style="margin-top:8px"><a class="btn small" href="${esc(d.url)}" target="_blank">카카오 거래소에서 검색 (${esc(d.league)})</a></div>` : '<span class="mut">이 부위에서 이득이 되는 옵션을 찾지 못했습니다.</span>'; }
+async function loadMeta(){ const d=await xapi('meta',{},'불러오는 중...'); if(!d) return;
+  $('#metaView').innerHTML=d.filter(l=>l.classes.length).slice(0,4).map(l=>`<div style="margin-bottom:12px"><b>${esc(l.league)}</b> <span class="mut">캐릭터 ${fmt(l.total,0)}명</span> <a href="${esc(l.url)}" target="_blank">poe.ninja에서 빌드 보기</a>
+    <table style="margin-top:6px">${l.classes.slice(0,12).map((c,i)=>`<tr><td style="width:30px">${i+1}</td><td>${esc(c.name)}</td><td style="width:45%"><div style="background:var(--gold,#b48a42);height:8px;border-radius:4px;width:${Math.min(100,c.pct*2.5)}%"></div></td><td>${c.pct.toFixed(1)}% ${c.trend>0?'<span class="pos">▲</span>':(c.trend<0?'<span class="neg">▼</span>':'')}</td></tr>`).join('')}</table></div>`).join('')||'<span class="mut">자료가 없습니다.</span>'; }
+const KIND_KO={accessory:'장신구',armour:'방어구',currency:'화폐',flask:'플라스크',gem:'젬',jewel:'주얼',map:'지도',weapon:'무기',sanctum:'유물',stat:'옵션',wombgift:'기타'};
+async function loadSearch(){ const q=$('#dataQ').value.trim(); if(!q){ $('#searchView').innerHTML=''; return; } const d=await xapi('search',{q}); if(!d) return;
+  $('#searchView').innerHTML = d.length?'<table>'+d.map(r=>`<tr><td style="width:70px" class="mut">${KIND_KO[r.kind]||r.kind}${r.unique?' · 고유':''}</td><td>${esc(r.ko)}<div class="mut">${esc(r.en)}</div></td><td style="width:90px">${r.db?`<a href="${esc(r.db)}" target="_blank">poe2db 보기</a>`:''}</td></tr>`).join('')+'</table>':'<span class="mut">결과가 없습니다.</span>'; }
+function hms(s){ s=Math.floor(s||0); return Math.floor(s/3600)+':'+String(Math.floor(s%3600/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); }
+async function loadTimer(){ const d=await xapi('timer'); if(d===null) return;
+  if(d===true||!d){ $('#timerView').innerHTML='<span class="mut">아직 기록이 없습니다. 게임에서 지역을 이동하면 시작됩니다.</span>'; return; }
+  $('#timerView').innerHTML=`<div><b>${esc(d.char)}</b> · 총 플레이 <b>${hms(d.play)}</b> ${d.running?'<span class="pos">진행 중</span>':'<span class="mut">멈춤</span>'}</div>`+
+    (d.splits.length?`<table style="margin-top:6px"><tr><th>구간</th><th>걸린 시간</th><th>내 최고 기록</th></tr>`+d.splits.map(s=>`<tr><td>${s.act==='맵'?'맵':s.act+'막'}</td><td>${hms(s.dur)}${s.done?'':' <span class="mut">(진행 중)</span>'}</td><td>${s.best!=null?hms(s.best):'-'}</td></tr>`).join('')+'</table>':''); }
+async function loadLan(){ const d=await xapi('lan'); if(d) showLan(d); }
+async function setLan(on){ const d=await xapi('lan',{on}); if(d) showLan(d); }
+function showLan(d){ $('#lanOn').checked=d.on; $('#lanView').innerHTML = d.error?`<span class="neg">켜지 못했습니다: ${esc(d.error)}</span>`:(d.on&&d.url?`폰에서 이 주소를 여세요: <b><a href="${esc(d.url)}" target="_blank">${esc(d.url)}</a></b>`:'<span class="mut">꺼져 있습니다.</span>'); }
+async function loadWarn(){ const d=await xapi('live'); if(!d) return;
+  $('#warnView').innerHTML = d.warn.length?d.warn.map(w=>`<div class="issue ${w.sev}">${esc(w.msg)}</div>`).join(''):'<span class="mut">지금 지역에서 걸리는 경고가 없습니다 (마을·은신처에서는 표시하지 않습니다).</span>'; }
+async function loadCraft(){ if(!needBuild()) return; const slot=$('#craftSlot').value; if(!slot) return;
+  const d=await xapi('craft',{slot, ilvl:+$('#craftIlvl').value||null},'계산 중...'); if(!d) return;
+  const any=pillVal('craftOpen')==='any';
+  const rows=d.groups.filter(g=>!g.have).map(g=>{ const p=any?g.pAny:g.pSide; return {g,p}; }).sort((a,b)=>b.p-a.p);
+  $('#craftView').innerHTML=`<div>${esc(d.slotKo)} · ${esc(d.item)} · 아이템 레벨 ${d.ilvl} · 붙을 수 있는 옵션 종류 ${rows.length}개${d.exaltDivine?` · 엑잘티드 1개 ≈ ${fmt(d.exaltDivine,4)} 디바인`:''}</div>
+   <table style="margin-top:6px"><tr><th>옵션 (최고 등급 기준)</th><th>종류</th><th>1회 확률</th><th>평균 횟수</th><th>그중 최고 등급</th></tr>`+
+   rows.map(({g,p})=>`<tr><td>${g.ko.map(esc).join('<br>')}</td><td>${g.type==='Prefix'?'접두':'접미'}</td><td>${(p*100).toFixed(2)}%</td><td>${p?fmt(1/p,1)+'회':'-'}</td><td>${(g.pTop*100).toFixed(0)}% <span class="mut">(${g.tiers}등급 중)</span></td></tr>`).join('')+'</table>'; }
+pill('craftOpen', ()=>$('#craftView').innerHTML&&loadCraft()); pill('filterStrict');
+async function makeFilter(){ if(!needBuild()) return; const d=await xapi('filter',{level:+$('#filterLv').value||null, strict:+pillVal('filterStrict')},'필터 만드는 중...'); if(!d) return;
+  $('#filterView').innerHTML=`<div class="issue ok">레벨 ${d.level} 기준 필터를 저장했습니다: <code>${esc(d.path)}</code></div>${d.note?`<div class="issue mid">${esc(d.note)}</div>`:''}
+   <div class="mut">강조하는 무기류: ${d.weapons.length?d.weapons.map(esc).join(', '):'(빌드에 무기가 없어 생략)'}</div><details style="margin-top:6px"><summary>필터 내용 보기</summary><pre style="white-space:pre-wrap">${esc(d.text)}</pre></details>`; }
+let CHAT=[];
+function renderChat(){ $('#chatLog').innerHTML=CHAT.map(m=>`<div class="issue ${m.role==='user'?'low':'ok'}" style="white-space:pre-wrap"><b>${m.role==='user'?'나':'Claude'}</b>${m.usd!=null?` <span class="mut">(약 $${m.usd})</span>`:''}\n${esc(m.content)}</div>`).join('')||'<span class="mut">빌드를 불러온 뒤 질문해 보세요.</span>'; const l=$('#chatLog'); l.scrollTop=l.scrollHeight; }
+async function chatStatus(){ const d=await xapi('chat',{status:true}); if(d) $('#chatKeyState').textContent=d.hasKey?'키 저장됨 ✓':'키 없음'; }
+async function saveChatKey(clear){ const key=clear?'':$('#chatKey').value.trim(); if(!clear&&!key) return toast('키를 입력해 주세요', true);
+  const d=await xapi('chat',{key}); if(d){ $('#chatKey').value=''; toast(d.hasKey?'키를 저장했습니다':'키를 지웠습니다'); chatStatus(); } }
+async function chatSend(){ const q=$('#chatInput').value.trim(); if(!q) return; CHAT.push({role:'user',content:q}); $('#chatInput').value=''; renderChat();
+  const d=await xapi('chat',{messages:CHAT.map(m=>({role:m.role,content:m.content}))},'Claude가 답하는 중...');
+  if(!d){ CHAT.pop(); $('#chatInput').value=q; renderChat(); return; }
+  CHAT.push({role:'assistant',content:d.text,usd:d.usd}); renderChat(); }
+let starterVer=null, starterFilled=false;
+let extraT=null;
+function extraFind(){ clearTimeout(extraT); extraT=setTimeout(async()=>{
+  const q=$('#extraQ').value.trim(); if(!q){ $('#extraHits').innerHTML=''; return; }
+  const r=await xapi('skill_find',{q}); if(!r||r===true){ $('#extraHits').innerHTML=''; return; }
+  $('#extraHits').innerHTML=r.map(g=>`<button class="btn ghost small" style="margin:2px" onclick='extraAdd(${JSON.stringify(g.name)})'>+ ${esc(g.ko)}${g.ko!==g.name?' <span class="mut">('+esc(g.name)+')</span>':''} <span class="mut">Lv${g.unlock}~</span></button>`).join('')||'<span class="mut">없음</span>';
+},250); }
+async function extraAdd(n){ const d=await xapi('extra_skill_add',{name:n}); $('#extraQ').value=''; $('#extraHits').innerHTML=''; showExtra(d); }
+async function extraDel(n){ showExtra(await xapi('extra_skill_del',{name:n})); }
+function showExtra(d){ if(!d||d===true) return;
+  $('#extraList').innerHTML=d.skills.length?d.skills.map(s=>`<span class="pill" style="display:inline-block;margin:2px;padding:3px 8px;border:1px solid #3f7a55;border-radius:12px">${esc(s.ko)}${s.unlock?' <span class="mut">Lv'+s.unlock+'~</span>':''} <a href="#" onclick='extraDel(${JSON.stringify(s.name)});return false' title="빼기">✕</a></span>`).join('')
+    :`<span class="mut">${esc(d.char)}: 아직 고른 스킬이 없습니다</span>`; }
+xapi('extra_skills').then(showExtra);
+function showStarter(d){ if(!d||d===true) return;
+  if(!starterFilled&&d.classes.length){ starterFilled=true; $('#starterClass').innerHTML=d.classes.map(c=>`<option value="${esc(c.en)}" ${c.en===d.classGuess?'selected':''}>${esc(c.ko)}${c.ko!==c.en?' ('+esc(c.en)+')':''}</option>`).join(''); }
+  $('#gearMode').checked=d.gear>0; $('#followLv').checked=d.follow;
+  const ch=d.char&&d.char.name?`게임 로그의 캐릭터: ${esc(d.char.name)}${d.char.cls?' ('+esc(d.char.cls)+')':''}${d.char.level?' Lv'+d.char.level:''}`:'게임 로그에서 캐릭터를 아직 못 찾았습니다 (레벨업을 한 번 하면 잡힙니다)';
+  $('#starterState').innerHTML=ch+(d.gear>0?` · <span class="pos">장비 등록 모드 켜짐 (${d.gear}초 남음 · 복사할 때마다 연장)</span> 낀 장비에 Ctrl+C 하세요. 다 했으면 체크를 끄세요.`:'');
+  const ps=d.passives||{}; if(ps.logged) $('#starterState').innerHTML+=`<br>로그에 찍힌 패시브 ${ps.logged}개 (최근: ${ps.last.map(esc).join(', ')}) · 도우미 트리에 찍힌 수 ${ps.inBuild??'-'}`+(ps.inBuild!=null&&ps.inBuild<ps.logged?' <span class="neg">→ 트리에 덜 찍혀 있습니다</span>':'');
+  if(starterVer!==null&&d.version!==starterVer) api('summary').then(s=>s&&setSummary(s));
+  starterVer=d.version; }
+async function starterGo(){ const s=await xapi('starter',{className:$('#starterClass').value},'빈 캐릭터 만드는 중...'); if(!s) return;
+  setSummary(s); toast('시작했습니다. 게임에서 낀 장비마다 Ctrl+C를 눌러 등록하세요.'); xapi('starter_state').then(showStarter); }
+setInterval(()=>{ if($('#tab-build').classList.contains('on')) xapi('starter_state').then(showStarter); }, 2000);
+xapi('starter_state').then(showStarter);
+let planSig='', planStylesSet=false;
+function showPlan(d){ if(!d||d===true) return;
+  const sel=$('#planStyle');
+  if(!planStylesSet){ sel.innerHTML=d.styles.map(x=>`<option value="${x.kind}|${x.weapon}">${esc(x.ko)}</option>`).join('');
+    const g=d.plan?{kind:d.plan.kind,weapon:d.plan.weapon}:d.styleGuess; if(g) sel.value=g.kind+'|'+g.weapon;
+    if(d.plan){ $('#planGoal').value=d.plan.goal; $('#planLevel').value=d.plan.level; }
+    planStylesSet=true; }
+  $('#planBtn').disabled=d.busy; $('#planBtn').textContent=d.plan&&!d.plan.starter?'다시 만들기':'빌드 만들기';
+  $('#planShow').style.display = (d.busy||d.plan||d.error)?'':'none';
+  $('#planClearBtn').style.display=d.plan&&!d.busy?'':'none';
+  $('#planGuideBtn').style.display=d.plan&&!d.busy?'':'none';
+  const o=$('#planOut');
+  if(d.busy){ planSig='busy'; o.innerHTML=`<div class="mut">⏳ 빌드를 준비하는 중입니다... ${d.seconds}초. 이 동안 다른 계산은 잠시 멈춥니다.</div>`; return; }
+  if(d.error && !d.plan){ planSig='err'; o.innerHTML=`<div style="color:#ff8a70">만들지 못했습니다: ${esc(d.error)}</div>`; return; }
+  const p=d.plan; if(!p){ planSig=''; o.innerHTML=''; return; }
+  const sig=p.made+'|'+p.taken+'|'+p.charLevel+'|'+(d.error||''); if(sig===planSig) return; planSig=sig;
+  const st=p.stats||{};
+  const nm=x=>esc(x.ko||x.name)+(x.ko&&x.ko!==x.name?` <span class="mut">${esc(x.name)}</span>`:'');
+  let h=d.error?`<div style="color:#ff8a70;margin-bottom:6px">실패: ${esc(d.error)} (아래는 이전 결과)</div>`:'';
+  if(p.starter) h+=`<div style="margin-bottom:10px">⭐ 추천 빌드 <b style="font-size:16px">${esc(p.starter.name)}</b> <span class="mut">${esc(p.className||'')}${p.ascendancy&&p.ascendancy!=='None'?' → '+esc(p.ascendancy):''}${p.starter.by?' · '+esc(p.starter.by):''}</span>${p.starter.url?` <a href="${esc(p.starter.url)}" target="_blank">가이드 원문 ↗</a>`:''}</div>`;
+  h+=`<div class="row" style="gap:18px;align-items:flex-start;flex-wrap:wrap">
+    <div><div class="mut">메인 스킬</div><div style="font-size:18px;color:#e6c47e"><b>${esc(p.skillKo)}</b></div><div class="mut">${esc(p.skill)}${p.skillUnlock>1?` · Lv${p.skillUnlock}쯤부터`:''}</div></div>
+    <div><div class="mut">서포트 젬</div>${(p.supports||[]).map(x=>`<div>${nm(x)}</div>`).join('')||'<span class="mut">없음</span>'}</div>
+    <div><div class="mut">${p.starter?`완성했을 때 (레벨 ${p.level} · 가이드 장비 기준)`:`레벨 ${p.level} 예상 (${p.weaponBase?esc(p.weaponBase)+' 기본 무기 기준':'지금 장비 기준'})`}</div><div>DPS <b>${p.calc===false?'계산 불가':fmt(st.dps)}</b>${p.calc===false?' <span class="mut">(새 스킬이라 PoB 업데이트를 기다리는 중)</span>':''} · 생명력 <b>${fmt(st.Life)}</b> · 유효 체력 <b>${fmt(st.TotalEHP)}</b></div>
+      <div class="mut">패시브 ${p.total}개 중 ${p.taken}개 찍음${(p.deficits||[]).length?' · 장비로 채울 능력치: '+p.deficits.map(esc).join(', '):''}</div></div>
+  </div>`;
+  if((p.leveling||[]).length>1||(p.leveling||[])[0]&&p.leveling[0].name!==p.skill)
+    h+=`<div style="margin-top:8px"><span class="mut">레벨링 중 쓸 스킬(대략):</span> ${p.leveling.map(l=>`Lv${Math.max(1,l.unlock)}~ ${esc(l.ko||l.name)}`).join(' → ')}</div>`;
+  if(p.starter&&(p.groups||[]).length) h+=`<details style="margin-top:8px"><summary>이 빌드가 쓰는 스킬과 보조 젬 전부 보기 (${p.groups.length}개)</summary><table class="tbl" style="margin-top:6px"><tr><th>스킬</th><th>보조 젬</th></tr>${p.groups.map(g=>`<tr><td>${(g.skillsKo||g.skills).map(esc).join(', ')}<div class="mut">${g.skills.map(esc).join(', ')}</div></td><td>${g.supports.map(x=>`<span class="tag">${esc(x.ko||x.name)}</span>`).join('')||'<span class="mut">없음</span>'}</td></tr>`).join('')}</table></details>`;
+  if(p.starter&&(p.ascNodes||[]).length) h+=`<details style="margin-top:8px"><summary>전직(어센던시)에서 찍는 것 (${p.ascNodes.length}개)</summary><table class="tbl" style="margin-top:6px">${p.ascNodes.map(n=>`<tr><td><b>${esc(n.name)}</b></td><td class="mut">${(n.ko||[]).map(esc).join(' / ')}</td></tr>`).join('')}</table></details>`;
+  if((p.candidates||[]).length) h+=`<details style="margin-top:8px"><summary>다른 스킬로 만들기 (시험 결과 상위 ${p.candidates.length}개)</summary><table class="tbl" style="margin-top:6px"><tr><th>스킬</th><th>DPS</th><th>쓸 수 있는 레벨</th><th></th></tr>${p.candidates.map(c=>`<tr><td>${nm(c)}${c.name===p.skill?' ✔':''}</td><td>${fmt(c.dps)}${c.optimized?'':' <span class="mut">(서포트 없이)</span>'}</td><td>Lv${Math.max(1,c.unlock)}</td><td><button class="btn ghost" data-skill="${esc(c.name)}" onclick="planMake(this.dataset.skill)">이걸로</button></td></tr>`).join('')}</table></details>`;
+  const next=p.steps.findIndex(x=>!x.done);
+  h+=`<details style="margin-top:8px" ${next>=0&&p.taken<p.total?'open':''}><summary>패시브 찍는 순서 (${p.steps.length}단계)</summary><div style="max-height:340px;overflow:auto;margin-top:6px"><table class="tbl"><tr><th>#</th><th>레벨</th><th>목표 노드</th><th>포인트</th><th>효과</th></tr>${p.steps.map((x,i)=>`<tr style="${x.done?'opacity:.45':''}${i===next?';background:#1f2a1c':''}"><td>${x.done?'✔':x.n}</td><td>Lv${x.level}</td><td>${esc(x.name)}${x.type==='Notable'?' ★':x.type==='Keystone'?' ◆':''}</td><td>${x.cost}</td><td class="mut">${(x.ko||[]).map(esc).join(' / ')}</td></tr>`).join('')}</table></div></details>`;
+  if(p.detourNote) h+=`<div class="mut" style="margin-top:6px">${esc(p.detourNote)}</div>`;
+  h+=p.starter?`<div class="mut" style="margin-top:8px">※ 패시브 순서는 이 빌드의 완성 트리 안에서 도우미가 효율 좋은 순으로 정한 것입니다. 게임에서 패시브를 찍은 뒤 게임 위 안내 창의 「✔ 찍었음」을 누르면 다음으로 넘어갑니다.</div>`
+    :`<div class="mut" style="margin-top:8px">※ 무기는 종류별 기본 무기로 가정하고 계산한 설계입니다. 전직(어센던시)은 포함하지 않습니다. 게임에서 패시브를 찍은 뒤 게임 위 안내 창의 「✔ 찍었음」을 누르면 다음 단계로 넘어갑니다.</div>`;
+  o.innerHTML=h;
+}
+async function planMake(skill){ const [kind,weapon]=$('#planStyle').value.split('|');
+  const d=await xapi('plan_make',{kind,weapon,skill:skill||null,goal:$('#planGoal').value,level:+$('#planLevel').value,className:$('#starterClass').value||null}); showPlan(d); }
+async function planClear(){ if(!confirm('이 빌드를 그만 따라갈까요? (내 캐릭터 기록은 그대로 둡니다)')) return; planSig=''; showPlan(await xapi('plan_clear')); loadRec(); }
+setInterval(()=>{ if($('#tab-build').classList.contains('on')) xapi('plan').then(showPlan); }, 2000);
+xapi('plan').then(showPlan);
+
+function showXTab(t){
+  if(t==='item'){ loadItems(); }
+  if(t==='prices'){ loadLeagues(); loadPrices(); }
+  if(t==='gear'){ slotOptions('tradeSlot'); slotOptions('craftSlot'); }
+  if(t==='progress'){ loadTimer(); loadWarn(); }
+  if(t==='settings'){ loadLan(); loadUpdates(); }
+  if(t==='chat'){ chatStatus(); renderChat(); }
+  if(t==='build'){ loadRec(); }
+}
+setInterval(()=>{ if($('#tab-item').classList.contains('on')) loadItems(); if($('#tab-progress').classList.contains('on')) loadTimer(); }, 2000);
+
+// ---------- start choices (build tab) ----------
+function showStart(v){ $$('#startPick button').forEach(b=>b.classList.toggle('on', b.dataset.v===v));
+  for(const k of ['rec','code','make','empty']) $('#start-'+k).style.display = k===v?'':'none';
+  if(v==='rec') loadRec(); }
+$$('#startPick button').forEach(b=>b.onclick=()=>showStart(b.dataset.v));
+
+// ---------- recommended starter builds ----------
+let REC=null, recCls=null, recT=null;
+const DIFF={easy:['쉬움','easy'],mid:['보통','mid'],hard:['어려움','hard']};
+async function loadRec(){ const d=await xapi('starter_builds'); if(!d||d===true) return; REC=d;
+  if(!recCls){ const g=d.classes.find(c=>c.en===d.classGuess&&c.count); recCls=g?g.en:((d.classes.find(c=>c.count)||{}).en||null); }
+  renderRec();
+  clearTimeout(recT); if(d.busy) recT=setTimeout(loadRec, 1500); }
+function recClass(c){ recCls=c; renderRec(); }
+function renderRec(){ const d=REC; if(!d) return;
+  $('#recInfo').textContent = d.builds.length?`${d.patch||''} 기준 · ${d.updated||''} 조사`:'';
+  if(!d.builds.length){ $('#recClasses').innerHTML=''; $('#recList').innerHTML='<div class="empty">추천 빌드 목록이 아직 없습니다.</div>'; return; }
+  $('#recClasses').innerHTML = d.classes.map(c=>`<button class="${c.en===recCls?'on':''}" ${c.count?'':'disabled'} onclick="recClass('${esc(c.en)}')">${esc(c.ko)}${c.en===d.classGuess?' <small>(내 캐릭터)</small>':''}</button>`).join('');
+  const list=d.builds.filter(b=>b.cls===recCls).sort((a,b)=>(a.rank||9)-(b.rank||9));
+  let h = d.busy?'<div class="issue mid">⏳ 빌드를 준비하는 중입니다... 잠시만 기다려 주세요.</div>':(d.error?`<div class="issue high">준비하지 못했습니다: ${esc(d.error)}</div>`:'');
+  h += list.map((b,i)=>{ const df=DIFF[b.difficulty]||DIFF.mid; const picked=d.picked===b.id;
+    return `<div class="rec ${picked?'picked':''}">
+      <div class="top">
+        <div class="rank">${i+1}</div>
+        <div style="flex:1;min-width:240px">
+          <div class="nm">${esc(b.name)} ${picked?'<span class="tag easy">✔ 지금 따라가는 빌드</span>':''}</div>
+          <div class="mut">${esc(b.clsKo)}${b.ascendancyKo?' → '+esc(b.ascendancyKo):''}${b.ascendancy?' ('+esc(b.ascendancy)+')':''} · 주 스킬 <b style="color:var(--text)">${esc(b.skillKo||b.skill||'')}</b></div>
+          <div style="margin-top:6px"><span class="tag ${df[1]}">난이도 ${df[0]}</span>${(b.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+        </div>
+        <div class="row">
+          ${b.loadable&&b.classOk?`<button class="btn" onclick="recPick('${esc(b.id)}')" ${d.busy?'disabled':''}>이 빌드로 시작</button><button class="btn ghost small" onclick="recView('${esc(b.id)}')">완성된 모습 보기</button>`
+            :`<span class="mut">${b.classOk?'불러올 코드 없음 · 가이드 참고':'지금 PoB2 버전에 없는 직업'}</span>`}
+        </div>
+      </div>
+      <p class="why">${esc(b.why||'')}</p>
+      ${b.popularity?`<div class="mut" style="margin-top:4px">📈 ${esc(b.popularity)}</div>`:''}
+      <div class="pc">
+        <div><b class="pos">좋은 점</b><ul>${(b.pros||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+        <div><b class="neg">아쉬운 점</b><ul>${(b.cons||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+      </div>
+      <details><summary>키우는 순서 · 장비 · 출처 보기</summary>
+        ${(b.leveling||[]).length?`<div class="lvsteps">${b.leveling.map(l=>`<div><b>Lv ${esc(l.lv)}~</b> ${esc(l.text)}</div>`).join('')}</div>`:''}
+        ${(b.ascOrder||[]).length?`<div style="margin-top:8px"><b>전직에서 먼저 찍을 것</b> <span class="mut">${b.ascOrder.map(esc).join(' → ')}</span></div>`:''}
+        ${b.gear?`<div style="margin-top:8px"><b>장비</b> <span class="mut">${esc(b.gear)}</span></div>`:''}
+        ${b.note?`<div style="margin-top:8px" class="mut">※ ${esc(b.note)}</div>`:''}
+        <div style="margin-top:8px">${(b.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" style="margin-right:12px">${esc(s.title)} ↗</a>`).join('')}</div>
+      </details>
+    </div>`; }).join('') || '<div class="empty">이 직업의 추천 빌드가 아직 없습니다.</div>';
+  if(d.note) h += `<p class="mut" style="margin:8px 0 0">${esc(d.note)}</p>`;
+  $('#recList').innerHTML=h; }
+async function recPick(id, yes){ const d=await xapi('starter_pick',{id,confirm:!!yes}); if(!d||d===true) return;
+  if(d.needConfirm){ if(confirm(`지금 도우미에는 ${d.current} 빌드(패시브 ${d.points}개)가 들어 있어요.\n이걸 비우고 ${d.target} 새 캐릭터로 시작할까요?\n(지금 빌드는 data/builds 폴더에 따로 보관해 둡니다)`)) return recPick(id,true); return; }
+  toast('빌드를 준비하고 있어요...'); planSig=''; xapi('plan').then(showPlan); loadRec();
+  const wait=async()=>{ const p=await xapi('plan'); if(p&&p!==true){ showPlan(p); if(p.busy) return setTimeout(wait,1200);
+      loadRec(); const s=await api('summary'); if(s) setSummary(s);
+      if(p.error) toast('준비하지 못했습니다: '+p.error,true); else { toast('준비 끝! 아래 「지금 따라가는 빌드」를 보세요'); $('#planShow').scrollIntoView({behavior:'smooth'}); } } };
+  setTimeout(wait,800); }
+async function recView(id){ if(!confirm('이 빌드의 완성된 모습(높은 레벨 · 장비 포함)을 불러와서 보여 줍니다.\n지금 화면의 내 캐릭터 대신 표시되고, 자동 기록은 잠시 꺼집니다. 계속할까요?')) return;
+  const d=await xapi('starter_view',{id},'빌드 가져오는 중...'); if(!d||d===true) return;
+  const s=await api('load',{code:d.code},'빌드 불러오는 중...'); if(s){ setSummary(s); toast('완성된 빌드를 불러왔습니다'); $('#buildView').scrollIntoView({behavior:'smooth'}); } }
+showStart('rec');
+</script>
+</body>
+</html>

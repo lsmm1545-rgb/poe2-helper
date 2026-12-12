@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>PoE2 맵 안내</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#0f0d0b;--panel:#17140f;--line:#2e281f;--text:#e8e0d2;--muted:#9a8f7d;--gold:#c9a45c;--gold2:#e6c47e;--red:#d9614c;--green:#7cbf6a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard","Malgun Gothic",system-ui,sans-serif;font-size:12.5px}
+header{display:flex;align-items:flex-start;gap:6px;padding:8px 10px 7px;border-bottom:1px solid var(--line);background:linear-gradient(#1a1610,#120f0b)}
+#zname{font-size:17px;font-weight:700;color:var(--gold2);line-height:1.2}
+#zinfo{color:var(--muted);font-size:11.5px;margin-top:2px}
+.sp{flex:1}
+.tools{display:flex;gap:4px;align-items:center}
+button{background:none;border:1px solid var(--line);color:var(--text);border-radius:5px;padding:2px 7px;font:inherit;font-size:11.5px;cursor:pointer}
+button:hover{border-color:var(--gold)}
+button.on{background:#2a2217;color:var(--gold2);border-color:var(--gold)}
+main{padding:8px 10px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:7px 9px;margin-bottom:7px}
+.box h4{margin:0 0 4px;font-size:11.5px;color:var(--gold);font-weight:600;display:flex;justify-content:space-between}
+.reward{border-color:#6b5427;background:#1d170d}
+.reward div{margin:2px 0}
+textarea{width:100%;min-height:54px;background:#0c0a08;color:var(--text);border:1px solid var(--line);border-radius:5px;padding:5px 7px;font:inherit;resize:vertical}
+input{width:100%;background:#0c0a08;color:var(--text);border:1px solid var(--line);border-radius:5px;padding:5px 7px;font:inherit}
+.tag{display:inline-block;padding:1px 6px;border-radius:9px;background:#2a2217;color:var(--gold);font-size:11px;margin:1px 2px 1px 0}
+.boss{background:#3a1d17;color:#f0a08f}
+.mut{color:var(--muted)}
+#img img{max-width:100%;border-radius:4px;display:block;margin-top:4px}
+#img.drag{outline:1px dashed var(--gold)}
+#hist div{display:flex;justify-content:space-between;padding:2px;border-bottom:1px solid #221d16;cursor:pointer}
+#hist div:hover{color:var(--gold2)}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--muted);margin-right:4px;vertical-align:middle}
+.dot.ok{background:var(--green)} .dot.bad{background:var(--red)}
+#saved{font-size:10.5px;color:var(--green);opacity:0;transition:opacity .3s;font-weight:400}
+summary{cursor:pointer;color:var(--gold);font-size:11.5px}
+a{color:var(--gold2);cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div id="zname">지역 대기 중...</div>
+    <div id="zinfo"><span class="dot" id="dot"></span><span id="wstat">게임 로그 확인 중</span></div>
+  </div>
+  <span class="sp"></span>
+  <div class="tools">
+    <button id="alpha" title="투명도">◐ 88%</button>
+    <button id="pin" class="on" title="게임 위에 항상 표시 (게임을 '창 모드 전체 화면'으로 실행해야 보입니다)">📌</button>
+  </div>
+</header>
+<main>
+  <div id="setup" class="box" style="display:none">
+    <h4>게임 로그를 찾지 못했습니다</h4>
+    <div class="mut" style="margin-bottom:5px">PoE2 설치 폴더를 넣어 주세요. 예: <code>C:\Kakaogames\Path of Exile2</code></div>
+    <input id="logPath" placeholder="PoE2 설치 폴더">
+    <div style="margin-top:5px"><button onclick="saveLogPath()">저장</button> <span id="setupErr" style="color:var(--red)"></span></div>
+  </div>
+  <div id="viewing" class="mut" style="display:none;margin-bottom:5px">지난 지역을 보는 중 · <a onclick="follow()">현재 지역으로</a></div>
+  <div id="rewardBox" class="box reward" style="display:none"><h4>이 지역 퀘스트 보상</h4><div id="rewards"></div></div>
+  <div id="bossBox" class="box" style="display:none"><h4>보스</h4><div id="bosses"></div></div>
+  <div class="box"><h4><span>내 메모</span><span id="saved">저장됨</span></h4><textarea id="note" placeholder="출구 방향, 챙길 것, 보스 패턴 등 (자동 저장)"></textarea></div>
+  <div class="box" id="img"></div>
+  <div class="box"><details><summary>몬스터 · 최근 지역</summary><div id="monsters" style="margin-top:5px"></div><div id="hist" class="mut" style="margin-top:6px"></div></details></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let shown=null, pinned=null, live=null, hist=[], imgVer=Date.now(), noteTimer=null, wstate='';
+const nameOf = z => z.local || (z.info.known ? z.info.baseName : z.id);
+
+async function poll(){
+  try{
+    const d=(await (await fetch('/api/zone')).json()).data, w=d.watch;
+    wstate = w.status;
+    $('#setup').style.display = w.status==='no_log'?'block':'none';
+    live=d.current; hist=d.history;
+    $('#hist').innerHTML = hist.length? hist.map(h=>`<div onclick='pin(${JSON.stringify(h.id)})'><span>${esc(nameOf(h))}</span><span>Lv ${h.level}</span></div>`).join('') : '아직 없음';
+    if(!pinned && live && (!shown || shown.id!==live.id || shown.local!==live.local || (!shown.info.known && live.info.known))) render(live);
+    if(!shown) status();
+  }catch(e){ wstate='down'; status(); }
+  setTimeout(poll, 1000);
+}
+function status(){
+  const t={watching:'게임 로그 연결됨 · 지역에 들어가면 표시됩니다',no_log:'게임 로그 없음',error:'로그 읽기 오류',down:'빌드 도우미가 꺼져 있습니다'}[wstate]||'준비 중';
+  $('#zinfo').innerHTML=`<span class="dot ${wstate==='watching'?'ok':(wstate&&wstate!=='stopped'?'bad':'')}"></span>${esc(t)}`;
+}
+function render(z){
+  shown={...z};
+  const i=z.info||{};
+  $('#zname').textContent = nameOf(z);
+  const sub=[];
+  if(z.local && i.known && i.baseName) sub.push(i.baseName);
+  if(i.known && i.act) sub.push(i.isMap?'맵':`${i.act}막`);
+  sub.push(`지역 레벨 ${z.level}`);
+  if(i.isTown) sub.push('마을'); if(i.isHideout) sub.push('은신처');
+  $('#zinfo').innerHTML = `<span class="dot ok"></span>${esc(sub.join(' · '))}`;
+  const rw=i.rewards||[];
+  $('#rewardBox').style.display = rw.length?'block':'none';
+  $('#rewards').innerHTML = rw.map(r=>{ const o=r.optionsKo||r.options;
+    const t = o ? '다음 중 하나 선택: '+o.map(x=>x.replace(/\n/g,' / ')).join(' | ') : (r.statKo||r.stat);
+    return `<div>${r.points?'⭐ ':''}<b>${esc(t)}</b> <span class="mut">— ${esc(r.info)}</span></div>`; }).join('');
+  $('#bossBox').style.display = (i.bosses&&i.bosses.length)?'block':'none';
+  $('#bosses').innerHTML = (i.bosses||[]).map(b=>`<span class="tag boss">${esc(b)}</span>`).join('');
+  $('#monsters').innerHTML = (i.monsters||[]).length ? (i.monsters.map(m=>`<span class="tag">${esc(m)}</span>`).join('')) : '';
+  $('#note').value = z.note||'';
+  renderImg();
+  $('#viewing').style.display = pinned?'block':'none';
+}
+function renderImg(){
+  const z=shown;
+  $('#img').innerHTML = z && z.image
+    ? `<h4><span>저장한 지도</span><a onclick="delImg()" style="font-weight:400">지우기</a></h4><img src="/zoneimg?key=${encodeURIComponent(z.key)}&v=${imgVer}">`
+    : `<div class="mut" style="font-size:11px">📷 선택: 게임에서 <b>Tab</b>으로 큰 지도를 띄운 뒤 <b>Win+Shift+S</b>로 지도 부분만 캡처하고, 이 창을 누른 다음 <b>Ctrl+V</b>를 누르면 이 지역 메모로 저장됩니다. (PoE2는 지역 구조가 매번 조금씩 달라서 대략적인 방향 참고용)</div>`;
+}
+function pin(id){
+  if(live && live.id===id) return follow();
+  const h=hist.find(x=>x.id===id); if(!h) return;
+  pinned=id; render(h);
+}
+function follow(){ pinned=null; if(live) render(live); }
+
+$('#note').addEventListener('input',()=>{ clearTimeout(noteTimer); noteTimer=setTimeout(async()=>{ if(!shown) return;
+  shown.note=$('#note').value;
+  await fetch('/api/zone/note',{method:'POST',body:JSON.stringify({key:shown.key,text:$('#note').value})});
+  $('#saved').style.opacity=1; setTimeout(()=>$('#saved').style.opacity=0,900); },500); });
+
+async function saveImage(file){ if(!shown) return alert('먼저 게임에서 지역에 들어가 주세요');
+  const url=await new Promise(res=>{ const fr=new FileReader(); fr.onload=()=>res(fr.result); fr.readAsDataURL(file); });
+  const r=await (await fetch('/api/zone/image',{method:'POST',body:JSON.stringify({key:shown.key,dataUrl:url})})).json();
+  if(!r.ok) return alert(r.error); imgVer=Date.now(); shown.image=true; renderImg(); }
+async function delImg(){ if(!shown||!confirm('이 지역에 저장한 지도를 지울까요?')) return;
+  await fetch('/api/zone/image',{method:'POST',body:JSON.stringify({key:shown.key,dataUrl:null})}); shown.image=false; renderImg(); }
+document.addEventListener('paste',e=>{ if(document.activeElement===$('#note')||document.activeElement===$('#logPath')) return;
+  const it=[...((e.clipboardData||{}).items||[])].find(x=>x.type.startsWith('image/')); if(it){ e.preventDefault(); saveImage(it.getAsFile()); } });
+const iw=$('#img');
+iw.addEventListener('dragover',e=>{e.preventDefault(); iw.classList.add('drag');});
+iw.addEventListener('dragleave',()=>iw.classList.remove('drag'));
+iw.addEventListener('drop',e=>{e.preventDefault(); iw.classList.remove('drag'); const f=[...e.dataTransfer.files].find(f=>f.type.startsWith('image/')); if(f) saveImage(f);});
+
+let isPinned=true;
+$('#pin').onclick=async()=>{ isPinned=!isPinned; $('#pin').classList.toggle('on',isPinned);
+  await fetch('/api/overlay/topmost',{method:'POST',body:JSON.stringify({on:isPinned})}); };
+const ALPHAS=[[225,'88%'],[180,'70%'],[255,'100%']]; let ai=0;
+$('#alpha').onclick=async()=>{ ai=(ai+1)%ALPHAS.length; $('#alpha').textContent='◐ '+ALPHAS[ai][1];
+  await fetch('/api/overlay/topmost',{method:'POST',body:JSON.stringify({alpha:ALPHAS[ai][0]})}); };
+async function saveLogPath(){ const r=await (await fetch('/api/overlay/config',{method:'POST',body:JSON.stringify({path:$('#logPath').value})})).json();
+  $('#setupErr').textContent = r.ok?'':r.error; }
+renderImg(); poll();
+</script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+{
+ "id": "merc_stormblast_tactician",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Elemental Armament I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Elemental Armament I",
+      "Ice Bite I"
+     ]
+    },
+    {
+     "skill": "Flash Grenade",
+     "slug": "flash-grenade",
+     "supports": [
+      "Multishot I"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Elemental Armament I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Elemental Armament I",
+      "Ice Bite I"
+     ]
+    },
+    {
+     "skill": "Supporting Fire",
+     "slug": "supporting-fire",
+     "supports": [
+      "Bidding I",
+      "Cold Attunement"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Supporting Fire",
+     "slug": "supporting-fire",
+     "supports": [
+      "Bidding I",
+      "Cold Attunement"
+     ]
+    },
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Elemental Armament II",
+      "Concentrated Area",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Elemental Armament II",
+      "Ice Bite II",
+      "Cold Attunement"
+     ]
+    },
+    {
+     "skill": "Stormblast Bolts",
+     "slug": "stormblast-bolts",
+     "supports": [
+      "Concentrated Area",
+      "Elemental Armament II",
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Mirage Archer",
+     "slug": "mirage-archer",
+     "supports": [
+      "Cooldown Recovery I",
+      "Explosive Shot",
+      "Prolonged Duration I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Supporting Fire",
+     "slug": "supporting-fire",
+     "supports": [
+      "Bidding I",
+      "Brutality II",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Stormblast Bolts",
+     "slug": "stormblast-bolts",
+     "supports": [
+      "Elemental Armament II",
+      "Concentrated Area",
+      "Rapid Attacks II",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Elemental Armament II",
+      "Ice Bite II",
+      "Cold Attunement"
+     ]
+    },
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Concentrated Area",
+      "Cold Attunement",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Elemental Armament I",
+      "Elemental Focus",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Mirage Archer",
+     "slug": "mirage-archer",
+     "supports": [
+      "Explosive Shot",
+      "Cooldown Recovery II",
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 5-6",
+   "lv": 44,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Stormblast Bolts",
+     "slug": "stormblast-bolts",
+     "supports": [
+      "Elemental Armament II",
+      "Concentrated Area",
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Galvanic Shards",
+     "slug": "galvanic-shards",
+     "supports": [
+      "Elemental Armament II",
+      "Fork",
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Deadly Herald"
+     ]
+    },
+    {
+     "skill": "Mirage Archer",
+     "slug": "mirage-archer",
+     "supports": [
+      "Explosive Shot",
+      "Cooldown Recovery II",
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Eternal Rage",
+     "slug": "eternal-rage",
+     "supports": []
+    },
+    {
+     "skill": "Trinity",
+     "slug": "trinity",
+     "supports": []
+    },
+    {
+     "skill": "Charge Regulation",
+     "slug": "charge-regulation",
+     "supports": [
+      "Precision I",
+      "Perpetual Charge"
+     ]
+    },
+    {
+     "skill": "Combat Frenzy",
+     "slug": "combat-frenzy",
+     "supports": [
+      "Charge Profusion II"
+     ]
+    },
+    {
+     "skill": "Berserk",
+     "slug": "berserk",
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "49657": "int",
+  "63526": "int",
+  "28370": "int",
+  "48635": "int",
+  "21755": "dex",
+  "21274": "int",
+  "39298": "int",
+  "52125": "int",
+  "2847": "dex",
+  "55802": "dex",
+  "38814": "str",
+  "34201": "str",
+  "24922": "str",
+  "58109": "dex",
+  "17118": "str",
+  "54282": "int",
+  "15182": "dex",
+  "58814": "dex",
+  "51048": "dex",
+  "17702": "int",
+  "54818": "dex",
+  "2864": "int"
+ }
+}

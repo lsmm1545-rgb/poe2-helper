@@ -1,0 +1,380 @@
+{
+ "id": "merc_xbow_witchhunter",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Ice Bite I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Elemental Armament I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Shockburst Rounds",
+     "slug": "shockburst-rounds",
+     "supports": [
+      "Innervate",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Flash Grenade",
+     "slug": "flash-grenade",
+     "supports": [
+      "Multishot I"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Elemental Armament I",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Sorcery Ward",
+     "slug": "sorcery-ward",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Ice Bite I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Elemental Armament II",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Shockburst Rounds",
+     "slug": "shockburst-rounds",
+     "supports": [
+      "Innervate",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Shard Scavenger",
+     "slug": "shard-scavenger",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Elemental Armament II",
+      "Magnified Area I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shockburst Rounds",
+     "slug": "shockburst-rounds",
+     "supports": [
+      "Elemental Armament II",
+      "Innervate",
+      "Static Shocks"
+     ]
+    },
+    {
+     "skill": "Stormblast Bolts",
+     "slug": "stormblast-bolts",
+     "supports": [
+      "Elemental Armament II",
+      "Concentrated Area",
+      "Fresh Clip II"
+     ]
+    },
+    {
+     "skill": "Mortar Cannon",
+     "slug": "mortar-cannon",
+     "supports": [
+      "Oil Grenade",
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration II",
+      "Eternal Mark"
+     ]
+    },
+    {
+     "skill": "Mirage Archer",
+     "slug": "mirage-archer",
+     "supports": [
+      "Explosive Shot",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4-6",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shockburst Rounds",
+     "slug": "shockburst-rounds",
+     "supports": [
+      "Elemental Armament II",
+      "Innervate",
+      "Static Shocks",
+      "Fresh Clip II"
+     ]
+    },
+    {
+     "skill": "Stormblast Bolts",
+     "slug": "stormblast-bolts",
+     "supports": [
+      "Elemental Armament II",
+      "Concentrated Area",
+      "Fresh Clip II"
+     ]
+    },
+    {
+     "skill": "Mortar Cannon",
+     "slug": "mortar-cannon",
+     "supports": [
+      "Oil Grenade",
+      "Potent Exposure",
+      "Multishot II"
+     ]
+    },
+    {
+     "skill": "Emergency Reload",
+     "slug": "emergency-reload",
+     "supports": [
+      "Cooldown Recovery II"
+     ]
+    },
+    {
+     "skill": "Mirage Archer",
+     "slug": "mirage-archer",
+     "supports": [
+      "Explosive Shot",
+      "Prolonged Duration II",
+      "Cooldown Recovery II"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Magnified Area II",
+      "Precision I"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Early Maps",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Shockburst Rounds",
+     "slug": "shockburst-rounds",
+     "supports": [
+      "Innervate",
+      "Fresh Clip II",
+      "Elemental Armament II",
+      "Fork",
+      "Static Shocks"
+     ]
+    },
+    {
+     "skill": "Stormblast Bolts",
+     "slug": "stormblast-bolts",
+     "supports": [
+      "Elemental Armament II",
+      "Concentrated Area",
+      "Fresh Clip II",
+      "Deliberation",
+      "Lightning Penetration"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration II",
+      "Eternal Mark",
+      "Charged Mark",
+      "Mark Of Siphoning II"
+     ]
+    },
+    {
+     "skill": "Emergency Reload",
+     "slug": "emergency-reload",
+     "supports": [
+      "Cooldown Recovery II"
+     ]
+    },
+    {
+     "skill": "Mirage Archer",
+     "slug": "mirage-archer",
+     "supports": [
+      "Explosive Shot",
+      "Cooldown Recovery II",
+      "Prolonged Duration II",
+      "Magnified Area II",
+      "Multishot II"
+     ]
+    },
+    {
+     "skill": "Eternal Rage",
+     "slug": "eternal-rage",
+     "supports": []
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Life Leech III",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Elemental Focus",
+      "Elemental Armament II",
+      "Magnified Area II",
+      "Longshot II"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Sorcery Ward",
+     "slug": "sorcery-ward",
+     "supports": [
+      "Fire Mastery"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "28370": "str",
+  "49657": "int",
+  "63526": "int",
+  "17118": "str",
+  "21274": "str",
+  "21755": "dex",
+  "38814": "dex",
+  "39298": "dex",
+  "48635": "dex",
+  "56978": "str",
+  "24922": "str",
+  "34201": "int",
+  "51048": "str",
+  "55802": "dex",
+  "58814": "dex",
+  "7526": "str",
+  "10909": "str",
+  "11825": "str",
+  "17702": "str",
+  "27500": "str",
+  "35901": "str",
+  "42500": "str",
+  "43044": "str",
+  "48401": "str",
+  "54984": "str",
+  "61976": "str",
+  "16489": "dex",
+  "28556": "dex",
+  "59881": "dex",
+  "63888": "dex",
+  "7741": "int",
+  "18923": "int",
+  "21280": "int",
+  "28050": "int"
+ }
+}

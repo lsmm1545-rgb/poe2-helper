@@ -1,0 +1,345 @@
+{
+ "id": "witch_ed_lich",
+ "stages": [
+  {
+   "stage": "ACT 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Unearth",
+     "slug": "unearth",
+     "supports": []
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": []
+    },
+    {
+     "skill": "Volcano",
+     "slug": "volcano",
+     "supports": [
+      "Burgeon I"
+     ]
+    },
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Swift Affliction I",
+      "Chain I"
+     ]
+    },
+    {
+     "skill": "Ravenous Swarm",
+     "slug": "ravenous-swarm",
+     "supports": [
+      "Corrosion"
+     ]
+    },
+    {
+     "skill": "Bonestorm",
+     "slug": "bonestorm",
+     "supports": [
+      "Burgeon I",
+      "Zenith I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "ACT 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Swift Affliction II",
+      "Chain II",
+      "Zenith I"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Bonestorm",
+     "slug": "bonestorm",
+     "supports": [
+      "Zenith I",
+      "Burgeon I",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Ravenous Swarm",
+     "slug": "ravenous-swarm",
+     "supports": [
+      "Corrosion"
+     ]
+    },
+    {
+     "skill": "Unearth",
+     "slug": "unearth",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ACT 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Swift Affliction II",
+      "Zenith II",
+      "Chain II"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area II",
+      "Chaotic Freeze"
+     ]
+    },
+    {
+     "skill": "Dark Effigy",
+     "slug": "dark-effigy",
+     "supports": [
+      "Overabundance I",
+      "Urgent Totems I",
+      "Controlled Destruction"
+     ]
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "supports": [
+      "Temporal Chains",
+      "Magnified Area II",
+      "Ritualistic Curse"
+     ]
+    },
+    {
+     "skill": "Despair",
+     "slug": "despair",
+     "supports": [
+      "Heightened Curse",
+      "Decaying Hex"
+     ]
+    },
+    {
+     "skill": "Bonestorm",
+     "slug": "bonestorm",
+     "supports": [
+      "Zenith II",
+      "Considered Casting",
+      "Burgeon I"
+     ]
+    },
+    {
+     "skill": "Unearth",
+     "slug": "unearth",
+     "supports": []
+    },
+    {
+     "skill": "Soul Extraction",
+     "slug": "soul-extraction",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ACT 4 - Endgame",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Swift Affliction II",
+      "Zenith II",
+      "Chain II",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area II",
+      "Chaotic Freeze"
+     ]
+    },
+    {
+     "skill": "Dark Effigy",
+     "slug": "dark-effigy",
+     "supports": [
+      "Overabundance I",
+      "Urgent Totems I",
+      "Poison I"
+     ]
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "supports": [
+      "Temporal Chains",
+      "Magnified Area II",
+      "Ritualistic Curse"
+     ]
+    },
+    {
+     "skill": "Despair",
+     "slug": "despair",
+     "supports": [
+      "Heightened Curse",
+      "Decaying Hex"
+     ]
+    },
+    {
+     "skill": "Soul Extraction",
+     "slug": "soul-extraction",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ENDGAME (FULL LIFE)",
+   "lv": 65,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Chain II",
+      "Swift Affliction II",
+      "Rapid Casting II",
+      "Intense Agony",
+      "Chaos Mastery"
+     ]
+    },
+    {
+     "skill": "Chaos Bolt",
+     "slug": "chaos-bolt",
+     "supports": [
+      "Withering Touch",
+      "Rapid Casting II",
+      "Chaos Mastery",
+      "Extraction"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Rapid Casting II",
+      "Magnified Area II",
+      "Chaotic Freeze"
+     ]
+    },
+    {
+     "skill": "Dark Effigy",
+     "slug": "dark-effigy",
+     "supports": [
+      "Overabundance II",
+      "Urgent Totems III",
+      "Rapid Casting III",
+      "Concentrated Area",
+      "Controlled Destruction"
+     ]
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "supports": [
+      "Temporal Chains",
+      "Slow Potency",
+      "Ritualistic Curse",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Despair",
+     "slug": "despair",
+     "supports": [
+      "Heightened Curse",
+      "Cursed Ground"
+     ]
+    },
+    {
+     "skill": "Withering Presence",
+     "slug": "withering-presence",
+     "supports": [
+      "Prolonged Duration II",
+      "Clarity I"
+     ]
+    },
+    {
+     "skill": "Sigil of Power",
+     "slug": "sigil-of-power",
+     "supports": [
+      "Magnified Area II",
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Convalescence",
+     "slug": "convalescence",
+     "supports": [
+      "Cooldown Recovery II",
+      "Prolonged Duration II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "56935": "any",
+  "57710": "any",
+  "49512": "any",
+  "15885": "any",
+  "40783": "any",
+  "11672": "any",
+  "34058": "any",
+  "47177": "any",
+  "61042": "any",
+  "14543": "any",
+  "61403": "any",
+  "14446": "any",
+  "47168": "int",
+  "50104": "int",
+  "48736": "any",
+  "39037": "any",
+  "5314": "any",
+  "29009": "any",
+  "59362": "any",
+  "11679": "any"
+ }
+}

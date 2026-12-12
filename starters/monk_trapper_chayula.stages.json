@@ -1,0 +1,308 @@
+{
+ "id": "monk_trapper_chayula",
+ "stages": [
+  {
+   "stage": "1-13",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal"
+     ]
+    },
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "supports": []
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Freezing Trap",
+     "slug": "freezing-trap",
+     "supports": [
+      "Ice Bite I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Concussive Trap",
+     "slug": "concussive-trap",
+     "supports": [
+      "Elemental Armament I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Scrap Collector",
+     "slug": "scrap-collector",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "14-40",
+   "lv": 14,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Second Wind I"
+     ]
+    },
+    {
+     "skill": "Freezing Trap",
+     "slug": "freezing-trap",
+     "supports": [
+      "Ice Bite I",
+      "Elemental Armament I",
+      "Deep Freeze"
+     ]
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Potent Exposure",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Concussive Trap",
+     "slug": "concussive-trap",
+     "supports": [
+      "Elemental Armament I",
+      "Concentrated Area",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Scrap Collector",
+     "slug": "scrap-collector",
+     "supports": []
+    },
+    {
+     "skill": "Fire Trap",
+     "slug": "fire-trap",
+     "supports": [
+      "Wildfire",
+      "Elemental Armament I",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Eternal Mark",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Ghost Dance",
+     "slug": "ghost-dance",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "41 (Null Trap Pivot)",
+   "lv": 41,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Second Wind I"
+     ]
+    },
+    {
+     "skill": "Concussive Trap",
+     "slug": "concussive-trap",
+     "supports": [
+      "Elemental Armament I",
+      "Concentrated Area",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Scrap Collector",
+     "slug": "scrap-collector",
+     "supports": []
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Eternal Mark",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Despair",
+     "slug": "despair",
+     "supports": [
+      "Prolonged Duration I",
+      "Heightened Curse",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Null Trap",
+     "slug": "null-trap",
+     "supports": [
+      "Freeze",
+      "Rearm II",
+      "Ice Bite II"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Withering Presence",
+     "slug": "withering-presence",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "60+ (3 Ascendancy/Flames Pivot)",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Second Wind I"
+     ]
+    },
+    {
+     "skill": "Concussive Trap",
+     "slug": "concussive-trap",
+     "supports": [
+      "Elemental Armament I",
+      "Concentrated Area",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Scrap Collector",
+     "slug": "scrap-collector",
+     "supports": []
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Eternal Mark",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Despair",
+     "slug": "despair",
+     "supports": [
+      "Prolonged Duration II",
+      "Heightened Curse",
+      "Efficiency II",
+      "Chaos Mastery"
+     ]
+    },
+    {
+     "skill": "Null Trap",
+     "slug": "null-trap",
+     "supports": [
+      "Magnified Area II",
+      "Rearm II",
+      "Deliberation",
+      "Freeze",
+      "Withering Touch"
+     ]
+    },
+    {
+     "skill": "Whispers of the Damned",
+     "slug": "whispers-of-the-damned",
+     "supports": [
+      "Echoing Cry"
+     ]
+    },
+    {
+     "skill": "Into the Breach",
+     "slug": "into-the-breach",
+     "supports": [
+      "Abundant Remnants II",
+      "Harmonic Remnants II",
+      "Remnant Potency II"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Longshot II"
+     ]
+    },
+    {
+     "skill": "Withering Presence",
+     "slug": "withering-presence",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "61196": "dex",
+  "56045": "int",
+  "16387": "dex",
+  "11604": "dex",
+  "17088": "int",
+  "24647": "dex"
+ }
+}

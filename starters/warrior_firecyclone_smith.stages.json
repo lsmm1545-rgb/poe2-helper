@@ -1,0 +1,184 @@
+{
+ "id": "warrior_firecyclone_smith",
+ "stages": [
+  {
+   "stage": "Level 1 - 22 (Swords)",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Sword Slash",
+     "slug": "sword-slash-2",
+     "supports": [
+      "Rage I",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Parry",
+     "slug": "parry",
+     "supports": []
+    },
+    {
+     "skill": "Bloodied Blade",
+     "slug": "bloodied-blade",
+     "supports": [
+      "Brutality I",
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Engage",
+     "slug": "engage",
+     "supports": []
+    },
+    {
+     "skill": "Sand Scour",
+     "slug": "sand-scour",
+     "supports": [
+      "Rage I",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Haemorrhage",
+     "slug": "haemorrhage",
+     "supports": [
+      "Brutality I",
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": []
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": []
+    },
+    {
+     "skill": "Whispers of the Damned",
+     "slug": "whispers-of-the-damned",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Level 23 - Maps (Swords)",
+   "lv": 23,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Fire Spell on Hit",
+     "slug": "fire-spell-on-hit",
+     "supports": [
+      "Detonate Dead",
+      "Boundless Energy I",
+      "Energy Retention"
+     ]
+    },
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Burgeon I",
+      "Sandstorm",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Sand Scour",
+     "slug": "sand-scour",
+     "supports": [
+      "Rapid Attacks II",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Ferocious Roar",
+     "slug": "ferocious-roar",
+     "supports": [
+      "Whispers Of The Damned",
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Mark For Death",
+      "Mark Of Siphoning"
+     ]
+    },
+    {
+     "skill": "Echoing Strikes",
+     "slug": "echoing-strikes",
+     "supports": [
+      "Perpetual Charge"
+     ]
+    },
+    {
+     "skill": "Blade Conduit",
+     "slug": "blade-conduit",
+     "supports": [
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Worldcutter",
+     "slug": "worldcutter",
+     "supports": [
+      "Burgeon I",
+      "Concentrated Area",
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Blood Rage",
+     "slug": "blood-rage",
+     "supports": [
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": []
+    },
+    {
+     "skill": "Companion: {0}",
+     "slug": "companion-0",
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "27373": "int",
+  "16725": "dex",
+  "54811": "str",
+  "53405": "str",
+  "57703": "str",
+  "63114": "str",
+  "21387": "str",
+  "53719": "str",
+  "59777": "str",
+  "27296": "str",
+  "59785": "str",
+  "54232": "str",
+  "51299": "str",
+  "35265": "str",
+  "31903": "str",
+  "37258": "str",
+  "28304": "str",
+  "21762": "str",
+  "51561": "str",
+  "62498": "str",
+  "16845": "str",
+  "28175": "str",
+  "64471": "str",
+  "8493": "str"
+ }
+}

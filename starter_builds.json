@@ -1,0 +1,2686 @@
+{
+ "updated": "2026-12-11",
+ "patch": "1.0.0 (레이클라스트의 정복자들)",
+ "note": "1.0 출시일(12월 11일) 기준, 해외 가이드 사이트의 인기 시작 빌드입니다. 모두 출시 전 예상으로 만든 가이드라 며칠 안에 바뀔 수 있습니다. 패시브는 1.0 트리 기준입니다.",
+ "classes": [
+  "Warrior",
+  "Duelist",
+  "Mercenary",
+  "Ranger",
+  "Huntress",
+  "Shadow",
+  "Monk",
+  "Witch",
+  "Sorceress",
+  "Druid"
+ ],
+ "builds": [
+  {
+   "id": "warrior_shieldwall_smith",
+   "cls": "Warrior",
+   "ascendancy": "Smith of Kitava",
+   "ascendancyKo": "스미스 오브 키타바",
+   "name": "방패의 벽 스미스",
+   "skill": "Shield Wall",
+   "skillKo": "Shield Wall",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "아주 튼튼함",
+    "초보 추천"
+   ],
+   "why": "방패 벽을 세우고 터뜨리는 빌드. 1.0에서 상향됐고 여러 사이트가 가장 안전한 시작 빌드로 꼽습니다.",
+   "popularity": "Mobalytics 즐겨찾기 1,041 · lundburgerr",
+   "fav": 1041,
+   "pros": [
+    "매우 튼튼해서 처음 하는 사람에게 좋음",
+    "장비가 나빠도 진행됨",
+    "레벨 22부터 방식이 바뀌지 않음"
+   ],
+   "cons": [
+    "레벨 22 전까지는 구르며 내려찍기 + 뼈 부수기로 버텨야 함",
+    "화면 전체를 쓸어 담는 빌드는 아님"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1 - Rolling slam/Boneshatter",
+     "skills": [
+      "Boneshatter",
+      "Mace Strike",
+      "Rolling Slam"
+     ]
+    },
+    {
+     "lv": 22,
+     "stage": "Act 2 Before lvl 22 - Rolling slam/Boneshatter",
+     "skills": [
+      "Rolling Slam",
+      "Boneshatter",
+      "Frost Bomb"
+     ]
+    },
+    {
+     "lv": 22,
+     "stage": "Act 2 - Shield Wall Swap",
+     "skills": [
+      "Shield Wall",
+      "Infernal Cry",
+      "Shockwave Totem"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Fortifying Cry",
+      "Shield Wall",
+      "Herald of Ash"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4",
+     "skills": [
+      "Fortifying Cry",
+      "Shield Wall",
+      "Herald of Ash"
+     ]
+    },
+    {
+     "lv": 44,
+     "stage": "Act 5+6",
+     "skills": [
+      "Fortifying Cry",
+      "Shield Wall",
+      "Herald of Ash"
+     ]
+    },
+    {
+     "lv": 65,
+     "stage": "Maps",
+     "skills": [
+      "Fortifying Cry",
+      "Shield Wall",
+      "Scavenged Plating"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Boneshatter",
+     "lv": 1
+    },
+    {
+     "name": "Rolling Slam",
+     "lv": 22
+    },
+    {
+     "name": "Shield Wall",
+     "lv": 22
+    },
+    {
+     "name": "Fortifying Cry",
+     "lv": 24
+    }
+   ],
+   "ascOrder": [
+    "Smith's Masterwork",
+    "Flowing Metal",
+    "Molten Symbol",
+    "Tantalum Alloy",
+    "Kitavan Engraving",
+    "Coal Stoker"
+   ],
+   "gear": "한손 철퇴 + 방어도 높은 큰 방패. 방패 방어도가 곧 피해량입니다.",
+   "note": null,
+   "by": "lundburgerr",
+   "calc": true,
+   "sources": [
+    {
+     "title": "lundburgerr 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "warrior_slam_titan",
+   "cls": "Warrior",
+   "ascendancy": "Titan",
+   "ascendancyKo": "타이탄",
+   "name": "내려찍기 타이탄",
+   "skill": "Stampede",
+   "skillKo": "Stampede",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "한방",
+    "튼튼함"
+   ],
+   "why": "큰 철퇴로 땅을 내려찍는 빌드. 1.0에서 철퇴 공격 속도 페널티가 사라져 훨씬 편해졌습니다.",
+   "popularity": "Mobalytics 즐겨찾기 783 · Path of Evening",
+   "fav": 783,
+   "pros": [
+    "버튼이 적고 조작이 쉬움",
+    "방어도와 생명력이 높아 잘 안 죽음",
+    "흰색·파란색 철퇴만 바꿔 줘도 진행됨"
+   ],
+   "cons": [
+    "공격이 느려서 답답할 수 있음",
+    "이동이 느린 편"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Mace Strike",
+      "Rolling Slam",
+      "Boneshatter"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Mace Strike",
+      "Leap Slam",
+      "Rolling Slam"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Mace Strike",
+      "Leap Slam",
+      "Boneshatter"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4+",
+     "skills": [
+      "Mace Strike",
+      "Stampede",
+      "Boneshatter"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Endgame",
+     "skills": [
+      "Stampede",
+      "Forge Hammer",
+      "Hammer of the Gods"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Mace Strike",
+     "lv": 1
+    },
+    {
+     "name": "Stampede",
+     "lv": 60
+    }
+   ],
+   "ascOrder": [
+    "Earthbreaker",
+    "Ancestral Empowerment",
+    "Colossal Capacity",
+    "Hulking Form"
+   ],
+   "gear": "양손 철퇴(물리 피해 높은 것) 최우선, 방어구는 방어도 + 생명력 + 저항.",
+   "note": null,
+   "by": "Path of Evening",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Path of Evening 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/slam-warrior-leveling-build"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "warrior_firecyclone_smith",
+   "cls": "Warrior",
+   "ascendancy": "Smith of Kitava",
+   "ascendancyKo": "스미스 오브 키타바",
+   "name": "불꽃 회오리 스미스",
+   "skill": "Cyclone",
+   "skillKo": "Cyclone",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "빙글빙글",
+    "신규 스킬"
+   ],
+   "why": "1.0 신규 스킬 회오리바람(Cyclone)으로 돌면서 불 주문을 터뜨리는 빌드.",
+   "popularity": "Mobalytics 즐겨찾기 312 · BlazeworksTV",
+   "fav": 312,
+   "pros": [
+    "돌기만 하면 되는 단순한 조작",
+    "자급자족(SSF)으로 짠 빌드라 장비 구하기 쉬움"
+   ],
+   "cons": [
+    "레벨 23 전에는 다른 스킬로 레벨업해야 함",
+    "가이드가 캠페인~초반 지도까지만 있음"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Level 1 - 22 (Swords)",
+     "skills": [
+      "Sword Slash",
+      "Parry",
+      "Bloodied Blade"
+     ]
+    },
+    {
+     "lv": 23,
+     "stage": "Level 23 - Maps (Swords)",
+     "skills": [
+      "Fire Spell on Hit",
+      "Cyclone",
+      "Sand Scour"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Sword Slash",
+     "lv": 1
+    },
+    {
+     "name": "Fire Spell on Hit",
+     "lv": 23
+    }
+   ],
+   "ascOrder": [
+    "Coal Stoker",
+    "Heat of the Forge",
+    "Forged in Flame"
+   ],
+   "gear": "양손검(물리 피해) 최우선. 레벨 22까지는 철퇴나 검 아무거나.",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "BlazeworksTV",
+   "calc": false,
+   "sources": [
+    {
+     "title": "BlazeworksTV 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "duelist_cyclone_maa",
+   "cls": "Duelist",
+   "ascendancy": "Master at Arms",
+   "ascendancyKo": "마스터 앳 암즈",
+   "name": "회오리바람 듀얼리스트",
+   "skill": "Cyclone",
+   "skillKo": "Cyclone",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "빙글빙글",
+    "신규 직업",
+    "인기 1위급"
+   ],
+   "why": "1.0 신규 직업 듀얼리스트의 대표 빌드. 회오리바람으로 돌고 보스는 월드커터로 벱니다.",
+   "popularity": "Mobalytics 즐겨찾기 1,584 · Ronarray",
+   "fav": 1584,
+   "pros": [
+    "버튼 1~2개로 끝나는 쉬운 조작",
+    "근접·출혈이 1.0에서 상향됨",
+    "가이드가 레벨 1부터 엔드게임까지 있음"
+   ],
+   "cons": [
+    "신규 직업이라 가이드가 출시 전 예상 기준",
+    "근접이라 보스 패턴은 피해야 함"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Lvl 1-23",
+     "skills": [
+      "Bloodied Blade",
+      "Charged Slash",
+      "Shroud"
+     ]
+    },
+    {
+     "lv": 23,
+     "stage": "Lvl 23-46",
+     "skills": [
+      "Cyclone",
+      "Blade Conduit",
+      "Intimidate"
+     ]
+    },
+    {
+     "lv": 46,
+     "stage": "Lvl 46-65",
+     "skills": [
+      "Cyclone",
+      "Blade Conduit",
+      "Worldcutter"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Bloodied Blade",
+     "lv": 1
+    },
+    {
+     "name": "Cyclone",
+     "lv": 23
+    }
+   ],
+   "ascOrder": [
+    "Weapon Mastery: Determination",
+    "Lessons in War"
+   ],
+   "gear": "양손검 최우선(물리 피해). 방어구는 방어도/회피 + 생명력 + 저항.",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "Ronarray",
+   "calc": false,
+   "sources": [
+    {
+     "title": "Ronarray 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "duelist_bleed_maa",
+   "cls": "Duelist",
+   "ascendancy": "Master at Arms",
+   "ascendancyKo": "마스터 앳 암즈",
+   "name": "폭발 출혈 듀얼리스트",
+   "skill": "Cyclone",
+   "skillKo": "Cyclone",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "출혈",
+    "신규 직업"
+   ],
+   "why": "회오리바람으로 출혈을 걸고 적이 터지며 연쇄로 죽는 '버튼 2개' 빌드.",
+   "popularity": "Mobalytics 즐겨찾기 216 · p4wnyhof",
+   "fav": 216,
+   "pros": [
+    "조작이 아주 단순함",
+    "출혈 강도가 1.0에서 두 배로 상향"
+   ],
+   "cons": [
+    "가이드가 4막까지만 있음(이후는 직접 이어가야 함)"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Bloodied Blade",
+      "Engage",
+      "Parry"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Bloodied Blade",
+      "Engage",
+      "Parry"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Bloodied Blade",
+      "Engage",
+      "Perforate"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4",
+     "skills": [
+      "Bloodied Blade",
+      "Engage",
+      "Perforate"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Bloodied Blade",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "Weapon Mastery: Ruin",
+    "Weapon Mastery: Conviction"
+   ],
+   "gear": "양손검 최우선. 물리 피해가 높을수록 출혈도 세집니다.",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "p4wnyhof",
+   "calc": false,
+   "sources": [
+    {
+     "title": "p4wnyhof 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "merc_stormblast_tactician",
+   "cls": "Mercenary",
+   "ascendancy": "Tactician",
+   "ascendancyKo": "택티션",
+   "name": "폭풍 화살 택티션",
+   "skill": "Stormblast Bolts",
+   "skillKo": "Stormblast Bolts",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "원거리",
+    "최상위 티어"
+   ],
+   "why": "택티션은 모든 티어 리스트에서 S등급. 폭풍 화살을 깔고 터뜨리며, 초반은 얼리고 깨뜨리기로 진행합니다.",
+   "popularity": "Mobalytics 즐겨찾기 1,955 · Ruetoo",
+   "fav": 1955,
+   "pros": [
+    "전직 자체가 매우 강함",
+    "소환 지원 사격으로 화력 보조"
+   ],
+   "cons": [
+    "3막 전후로 스킬을 바꿈",
+    "버튼이 여러 개"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Fragmentation Rounds",
+      "Permafrost Bolts",
+      "Flash Grenade"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Fragmentation Rounds",
+      "Permafrost Bolts",
+      "Supporting Fire"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Supporting Fire",
+      "Fragmentation Rounds",
+      "Permafrost Bolts"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4",
+     "skills": [
+      "Supporting Fire",
+      "Stormblast Bolts",
+      "Permafrost Bolts"
+     ]
+    },
+    {
+     "lv": 44,
+     "stage": "Act 5-6",
+     "skills": [
+      "Stormblast Bolts",
+      "Galvanic Shards",
+      "Herald of Thunder"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Fragmentation Rounds",
+     "lv": 1
+    },
+    {
+     "name": "Supporting Fire",
+     "lv": 24
+    },
+    {
+     "name": "Stormblast Bolts",
+     "lv": 44
+    }
+   ],
+   "ascOrder": [
+    "Suppressing Fire",
+    "Right Where We Want Them",
+    "A Solid Plan"
+   ],
+   "gear": "쇠뇌 최우선. 이후 번개 피해·공격 속도.",
+   "note": null,
+   "by": "Ruetoo",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Ruetoo 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/ruetoo-tactician-mirage"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "merc_grenade_gemling",
+   "cls": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "ascendancyKo": "젬링 리저네어",
+   "name": "수류탄 젬링",
+   "skill": "Explosive Grenade",
+   "skillKo": "Explosive Grenade",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "원거리",
+    "폭발",
+    "0.5 가이드"
+   ],
+   "why": "수류탄을 던져 터뜨리는 빌드. 직전 리그 1위 전직(젬링)이지만 가이드는 0.5.5 기준입니다.",
+   "popularity": "Mobalytics 즐겨찾기 1,942 · DEADRABB1T",
+   "fav": 1942,
+   "pros": [
+    "광역 폭발로 무리 사냥이 시원함",
+    "젬링은 능력치 걱정이 적음"
+   ],
+   "cons": [
+    "1.0에서 일부 조합이 너프됨",
+    "가이드가 1.0용으로 아직 갱신되지 않음"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "ACT 1",
+     "skills": [
+      "Explosive Grenade",
+      "Frost Bomb",
+      "Flash Grenade"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "ACT 2",
+     "skills": [
+      "Explosive Grenade",
+      "Flash Grenade",
+      "Gas Grenade"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "ACT 3/4",
+     "skills": [
+      "Explosive Grenade",
+      "Oil Grenade",
+      "Gas Grenade"
+     ]
+    },
+    {
+     "lv": 38,
+     "stage": "Interludes",
+     "skills": [
+      "Explosive Grenade",
+      "Cluster Grenade",
+      "Oil Grenade"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Endgame",
+     "skills": [
+      "Explosive Grenade",
+      "Cluster Grenade",
+      "Oil Grenade"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Explosive Grenade",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "Essence of Virtue",
+    "Advanced Thaumaturgy",
+    "Implanted Gems",
+    "Gem Studded"
+   ],
+   "gear": "쇠뇌 최우선(수류탄 스킬 레벨 옵션이 좋음).",
+   "note": "0.5.5 가이드를 1.0 트리에 옮긴 것이라 패시브 몇 개가 원본과 다릅니다.",
+   "by": "DEADRABB1T",
+   "calc": true,
+   "sources": [
+    {
+     "title": "DEADRABB1T 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-grenades-gemling-league-starter"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "merc_xbow_witchhunter",
+   "cls": "Mercenary",
+   "ascendancy": "Witchhunter",
+   "ascendancyKo": "위치헌터",
+   "name": "쇠뇌 위치헌터",
+   "skill": "Shockburst Rounds",
+   "skillKo": "Shockburst Rounds",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "원거리",
+    "빠른 레벨업",
+    "초보 추천"
+   ],
+   "why": "얼려서 깨뜨리며 시작해 3막부터 번개 쇠뇌로 넘어가는 빌드. 1.0 트리로 만든 가이드라 가장 정확합니다.",
+   "popularity": "Mobalytics 즐겨찾기 1,038 · BigDaddy Gaming",
+   "fav": 1038,
+   "pros": [
+    "캠페인 속도가 매우 빠름",
+    "원거리라 안전함",
+    "1막부터 초반 지도까지 단계별 가이드가 있음"
+   ],
+   "cons": [
+    "탄약을 바꿔 가며 쏘는 조작에 익숙해져야 함",
+    "3막에서 스킬을 한 번 갈아탐"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Permafrost Bolts",
+      "Fragmentation Rounds",
+      "Shockburst Rounds"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Permafrost Bolts",
+      "Fragmentation Rounds",
+      "Shockburst Rounds"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Shockburst Rounds",
+      "Stormblast Bolts",
+      "Mortar Cannon"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4-6",
+     "skills": [
+      "Shockburst Rounds",
+      "Stormblast Bolts",
+      "Mortar Cannon"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Maps",
+     "skills": [
+      "Shockburst Rounds",
+      "Stormblast Bolts",
+      "Freezing Mark"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Permafrost Bolts",
+     "lv": 1
+    },
+    {
+     "name": "Shockburst Rounds",
+     "lv": 24
+    }
+   ],
+   "ascOrder": [
+    "Pitiless Killer",
+    "Zealous Inquisition",
+    "Obsessive Rituals",
+    "Ceremonial Ablution"
+   ],
+   "gear": "쇠뇌(물리/원소 피해 높은 것) 최우선. 방어구는 방어도/회피 + 생명력.",
+   "note": null,
+   "by": "BigDaddy Gaming",
+   "calc": true,
+   "sources": [
+    {
+     "title": "BigDaddy Gaming 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/bigdaddys-auto-shock-witchhunter"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "merc_permafrost",
+   "cls": "Mercenary",
+   "ascendancy": "",
+   "ascendancyKo": "자유",
+   "name": "얼음 쇠뇌 머서너리",
+   "skill": "Fragmentation Rounds",
+   "skillKo": "Fragmentation Rounds",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "원거리",
+    "얼리기",
+    "초보 추천"
+   ],
+   "why": "영구 동토 화살로 얼리고 파편탄으로 깨뜨리는 가장 기본적인 머서너리 시작 빌드.",
+   "popularity": "Mobalytics 즐겨찾기 15 · lundburgerr",
+   "fav": 15,
+   "pros": [
+    "레벨 1부터 지도까지 같은 방식",
+    "적을 얼려서 안전함"
+   ],
+   "cons": [
+    "보스 화력은 평범함",
+    "전직은 가이드에 정해져 있지 않음(택티션 또는 위치헌터 권장)"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Permafrost Bolts",
+      "Fragmentation Rounds",
+      "Explosive Grenade"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Permafrost Bolts",
+      "Fragmentation Rounds",
+      "Explosive Grenade"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Permafrost Bolts",
+      "Fragmentation Rounds",
+      "Explosive Grenade"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4",
+     "skills": [
+      "Permafrost Bolts",
+      "Fragmentation Rounds",
+      "Explosive Grenade"
+     ]
+    },
+    {
+     "lv": 44,
+     "stage": "Act 5+6",
+     "skills": [
+      "Fragmentation Rounds",
+      "Permafrost Bolts",
+      "Plasma Blast"
+     ]
+    },
+    {
+     "lv": 65,
+     "stage": "Maps",
+     "skills": [
+      "Fragmentation Rounds",
+      "Permafrost Bolts",
+      "Plasma Blast"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Permafrost Bolts",
+     "lv": 1
+    },
+    {
+     "name": "Fragmentation Rounds",
+     "lv": 44
+    }
+   ],
+   "ascOrder": [],
+   "gear": "쇠뇌 최우선(냉기 피해 추가 옵션이 좋음).",
+   "note": null,
+   "by": "lundburgerr",
+   "calc": true,
+   "sources": [
+    {
+     "title": "lundburgerr 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/lundburgerr-merc-permafrost-league-starter"
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "id": "ranger_la_deadeye",
+   "cls": "Ranger",
+   "ascendancy": "Deadeye",
+   "ascendancyKo": "데드아이",
+   "name": "번개 화살 데드아이",
+   "skill": "Lightning Arrow",
+   "skillKo": "Lightning Arrow",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "원거리",
+    "빠른 사냥",
+    "인기 최상위"
+   ],
+   "why": "가장 인기 있는 활 빌드(즐겨찾기 1만 이상). 번개 화살 + 번개 막대로 화면을 쓸어 담습니다.",
+   "popularity": "Mobalytics 즐겨찾기 10,538 · Fubgun",
+   "fav": 10538,
+   "pros": [
+    "레벨 1부터 끝까지 같은 스킬",
+    "사냥 속도가 가장 빠른 축",
+    "1.0에서 번개 화살 공격 속도 상향"
+   ],
+   "cons": [
+    "몸이 약해서 맞으면 잘 죽음",
+    "좋은 활을 구해야 화력이 나옴"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "lvl 1-14",
+     "skills": [
+      "Lightning Arrow",
+      "Lightning Rod",
+      "Frost Bomb"
+     ]
+    },
+    {
+     "lv": 15,
+     "stage": "lvl 15-27",
+     "skills": [
+      "Lightning Arrow",
+      "Lightning Rod",
+      "Herald of Thunder"
+     ]
+    },
+    {
+     "lv": 28,
+     "stage": "lvl 28-40",
+     "skills": [
+      "Lightning Arrow",
+      "Lightning Rod",
+      "Herald of Thunder"
+     ]
+    },
+    {
+     "lv": 40,
+     "stage": "lvl 40-52",
+     "skills": [
+      "Lightning Arrow",
+      "Lightning Rod",
+      "Herald of Thunder"
+     ]
+    },
+    {
+     "lv": 53,
+     "stage": "lvl 53+",
+     "skills": [
+      "Lightning Arrow",
+      "Lightning Rod",
+      "Herald of Thunder"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Lightning Arrow",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "Gathering Winds",
+    "Projectile Proximity Specialisation",
+    "Endless Munitions"
+   ],
+   "gear": "활(물리/번개 피해) 최우선, 화살통, 그다음 생명력·저항.",
+   "note": null,
+   "by": "Fubgun",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Fubgun 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/fubgun-deadeye-leveling"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "ranger_iceshot_deadeye",
+   "cls": "Ranger",
+   "ascendancy": "Deadeye",
+   "ascendancyKo": "데드아이",
+   "name": "얼음 화살 데드아이",
+   "skill": "Ice Shot",
+   "skillKo": "Ice Shot",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "원거리",
+    "얼리기",
+    "한국 인기"
+   ],
+   "why": "한국 방송인들이 1순위로 꼽는 활 빌드. 얼음 화살로 얼리고 저격으로 깨뜨립니다.",
+   "popularity": "Mobalytics 즐겨찾기 7,611 · Fubgun",
+   "fav": 7611,
+   "pros": [
+    "적을 얼려서 안전함",
+    "레벨 15부터 끝까지 같은 방식"
+   ],
+   "cons": [
+    "1.0에서 파편 수가 고정돼 약간 하향",
+    "1막은 번개 화살로 진행"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "1-14/act 1",
+     "skills": [
+      "Lightning Arrow",
+      "Lightning Rod",
+      "Frost Bomb"
+     ]
+    },
+    {
+     "lv": 15,
+     "stage": "15-21/act 2",
+     "skills": [
+      "Ice Shot",
+      "Snipe",
+      "Frost Bomb"
+     ]
+    },
+    {
+     "lv": 22,
+     "stage": "lvl 22-30",
+     "skills": [
+      "Ice Shot",
+      "Snipe",
+      "Freezing Mark"
+     ]
+    },
+    {
+     "lv": 31,
+     "stage": "lvl 31-41",
+     "skills": [
+      "Ice Shot",
+      "Snipe",
+      "Freezing Mark"
+     ]
+    },
+    {
+     "lv": 42,
+     "stage": "lvl 42-59",
+     "skills": [
+      "Ice Shot",
+      "Snipe",
+      "Freezing Mark"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "lvl 60+",
+     "skills": [
+      "Ice Shot",
+      "Snipe",
+      "Freezing Mark"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Lightning Arrow",
+     "lv": 1
+    },
+    {
+     "name": "Ice Shot",
+     "lv": 15
+    }
+   ],
+   "ascOrder": [
+    "Projectile Proximity Specialisation",
+    "Endless Munitions",
+    "Gathering Winds"
+   ],
+   "gear": "활 최우선(냉기 피해 추가), 화살통.",
+   "note": null,
+   "by": "Fubgun",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Fubgun 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "ranger_poison_pathfinder",
+   "cls": "Ranger",
+   "ascendancy": "Pathfinder",
+   "ascendancyKo": "패스파인더",
+   "name": "독 화살 패스파인더",
+   "skill": "Poisonburst Arrow",
+   "skillKo": "Poisonburst Arrow",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "원거리",
+    "독",
+    "저예산"
+   ],
+   "why": "독 폭발 화살로 독을 퍼뜨리는 빌드. 1.0에서 독 지속 시간이 2배가 됐습니다.",
+   "popularity": "Mobalytics 즐겨찾기 952 · Path of Evening",
+   "fav": 952,
+   "pros": [
+    "장비가 나빠도 화력이 나옴",
+    "패스파인더는 물약 덕에 편함"
+   ],
+   "cons": [
+    "독이 퍼질 때까지 잠깐 기다려야 함",
+    "1막은 번개 화살로 진행"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Lightning Arrow",
+      "Lightning Rod",
+      "Plague Bearer"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Poisonburst Arrow",
+      "Toxic Growth",
+      "Plague Bearer"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Poisonburst Arrow",
+      "Toxic Growth",
+      "Gas Arrow"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4+",
+     "skills": [
+      "Poisonburst Arrow",
+      "Toxic Growth",
+      "Gas Arrow"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Endgame",
+     "skills": [
+      "Poisonburst Arrow",
+      "Toxic Growth",
+      "Gas Arrow"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Lightning Arrow",
+     "lv": 1
+    },
+    {
+     "name": "Poisonburst Arrow",
+     "lv": 13
+    }
+   ],
+   "ascOrder": [
+    "Overwhelming Toxicity",
+    "Relentless Pursuit",
+    "Running Assault"
+   ],
+   "gear": "활(스킬 레벨·카오스 피해), 생명력·저항.",
+   "note": null,
+   "by": "Path of Evening",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Path of Evening 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/poisonburst-arrow-pathfinder-leveling"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "huntress_lightning_amazon",
+   "cls": "Huntress",
+   "ascendancy": "Amazon",
+   "ascendancyKo": "아마존",
+   "name": "번개 창 아마존",
+   "skill": "Lightning Spear",
+   "skillKo": "Lightning Spear",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "원거리",
+    "창 던지기",
+    "0.5 가이드"
+   ],
+   "why": "번개 창을 던지는 빌드. 1.0에서 창의 이동 페널티가 줄었습니다. 가이드는 0.5 기준.",
+   "popularity": "Mobalytics 즐겨찾기 3,244 · Lazy Exile",
+   "fav": 3244,
+   "pros": [
+    "레벨 5부터 끝까지 같은 스킬",
+    "사냥이 빠름"
+   ],
+   "cons": [
+    "가이드가 1.0용으로 아직 갱신되지 않음",
+    "치명타 패시브가 1.0에서 많이 삭제됨"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "A1",
+     "skills": [
+      "Spear Throw",
+      "Frost Bomb",
+      "Contagion"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "A2",
+     "skills": [
+      "Lightning Spear",
+      "Storm Lance",
+      "Explosive Spear"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "A3",
+     "skills": [
+      "Lightning Spear",
+      "Storm Lance",
+      "Explosive Spear"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "A4",
+     "skills": [
+      "Lightning Spear",
+      "Storm Lance",
+      "Explosive Spear"
+     ]
+    },
+    {
+     "lv": 38,
+     "stage": "Interlude",
+     "skills": [
+      "Lightning Spear",
+      "Storm Lance",
+      "Explosive Spear"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Mapping",
+     "skills": [
+      "Lightning Spear",
+      "Storm Lance",
+      "Explosive Spear"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Spear Throw",
+     "lv": 1
+    },
+    {
+     "name": "Lightning Spear",
+     "lv": 13
+    }
+   ],
+   "ascOrder": [
+    "Predatory Instinct",
+    "Critical Strike",
+    "Penetrate",
+    "Elemental Surge"
+   ],
+   "gear": "창(번개/물리 피해) 최우선.",
+   "note": "0.5 가이드를 1.0 트리에 옮긴 것이라 패시브 일부가 원본과 다릅니다.",
+   "by": "Lazy Exile",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Lazy Exile 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/lazyexile-amazon-league-starter"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "huntress_zoo_spiritwalker",
+   "cls": "Huntress",
+   "ascendancy": "Spirit Walker",
+   "ascendancyKo": "스피릿 워커",
+   "name": "동물 군단 스피릿 워커",
+   "skill": "Tame Beast",
+   "skillKo": "Tame Beast",
+   "difficulty": "mid",
+   "kind": "minion",
+   "tags": [
+    "소환",
+    "동료",
+    "최상위 티어"
+   ],
+   "why": "야생 동물을 길들여 함께 싸우는 빌드. Maxroll 빌드 티어 S.",
+   "popularity": "Mobalytics 즐겨찾기 484 · imortilize",
+   "fav": 484,
+   "pros": [
+    "동료들이 대신 싸워 줘서 안전함",
+    "보스전이 편함"
+   ],
+   "cons": [
+    "2막 전까지는 창으로 직접 싸움",
+    "길들일 동물을 찾아야 함",
+    "1.0에서 동료 부활 시간이 늘어남"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Starter",
+     "skills": [
+      "Spear Throw",
+      "Whirling Slash",
+      "Twister"
+     ]
+    },
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Whirling Slash",
+      "Twister",
+      "Entangle"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Whirling Slash",
+      "Twister",
+      "Entangle"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Whirling Slash",
+      "Twister",
+      "Entangle"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4",
+     "skills": [
+      "Entangle",
+      "Wild Protector",
+      "Tame Beast"
+     ]
+    },
+    {
+     "lv": 44,
+     "stage": "Act 5 + Act 6",
+     "skills": [
+      "Entangle",
+      "Wild Protector",
+      "Tame Beast"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Endgame",
+     "skills": [
+      "Entangle",
+      "Wild Protector",
+      "Tame Beast"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Spear Throw",
+     "lv": 1
+    },
+    {
+     "name": "Whirling Slash",
+     "lv": 1
+    },
+    {
+     "name": "Entangle",
+     "lv": 34
+    }
+   ],
+   "ascOrder": [
+    "Wild Protector",
+    "The Natural Order",
+    "The Mórrigan's Balance"
+   ],
+   "gear": "셉터(정신력) + 창. 정신력이 곧 동료 수입니다.",
+   "note": null,
+   "by": "imortilize",
+   "calc": true,
+   "sources": [
+    {
+     "title": "imortilize 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/companion-huntress-league-starter"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "shadow_trap_infiltrator",
+   "cls": "Shadow",
+   "ascendancy": "Infiltrator",
+   "ascendancyKo": "인필트레이터",
+   "name": "함정 인필트레이터",
+   "skill": "Cluster Trap",
+   "skillKo": "Cluster Trap",
+   "difficulty": "easy",
+   "kind": "spell",
+   "tags": [
+    "함정",
+    "원거리",
+    "신규 직업",
+    "인기 1위급"
+   ],
+   "why": "1.0 신규 직업 섀도우의 1순위 빌드. 함정을 던져 놓으면 알아서 터집니다. 대부분의 티어 리스트에서 S.",
+   "popularity": "Mobalytics 즐겨찾기 1,740 · Fubgun",
+   "fav": 1740,
+   "pros": [
+    "레벨업이 매우 빠르고 안전함",
+    "장비 의존도가 낮음"
+   ],
+   "cons": [
+    "함정을 미리 깔아야 해서 손이 조금 바쁨",
+    "신규 직업이라 가이드가 출시 전 예상 기준"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "lvl 1-5",
+     "skills": [
+      "Ruzhan's Trap",
+      "Viper Strike",
+      "Freezing Trap"
+     ]
+    },
+    {
+     "lv": 6,
+     "stage": "lvl  6-14",
+     "skills": [
+      "Ruzhan's Trap",
+      "Freezing Trap",
+      "Concussive Trap"
+     ]
+    },
+    {
+     "lv": 15,
+     "stage": "lvl  15-30",
+     "skills": [
+      "Ruzhan's Trap",
+      "Freezing Trap",
+      "Concussive Trap"
+     ]
+    },
+    {
+     "lv": 31,
+     "stage": "lvl  31-51",
+     "skills": [
+      "Ruzhan's Trap",
+      "Freezing Trap",
+      "Concussive Trap"
+     ]
+    },
+    {
+     "lv": 52,
+     "stage": "lvl  52+",
+     "skills": [
+      "Ruzhan's Trap",
+      "Cluster Trap",
+      "Freezing Trap"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Ruzhan's Trap",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "Target: The Lord's Labyrinth",
+    "Target: Maligaro's Workshop"
+   ],
+   "gear": "함정 도구(Trap) + 주문 피해 옵션. 생명력·저항.",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "Fubgun",
+   "calc": false,
+   "sources": [
+    {
+     "title": "Fubgun 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "shadow_dagger_assassin",
+   "cls": "Shadow",
+   "ascendancy": "Assassin",
+   "ascendancyKo": "어쌔신",
+   "name": "단검 어쌔신",
+   "skill": "Viper Strike",
+   "skillKo": "Viper Strike",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "단검",
+    "신규 직업"
+   ],
+   "why": "신규 무기 단검으로 독사 일격을 찌르는 빌드. 영상 조회수 10만 이상.",
+   "popularity": "Mobalytics 즐겨찾기 1,400 · GuyThatDies",
+   "fav": 1400,
+   "pros": [
+    "빠르고 화려한 근접",
+    "레벨 1부터 같은 스킬"
+   ],
+   "cons": [
+    "몸이 약함",
+    "어쌔신 전직 평가는 아직 갈림"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Level 1-13 (Act 1)",
+     "skills": [
+      "Shroud",
+      "Herald of Thunder",
+      "Viper Strike"
+     ]
+    },
+    {
+     "lv": 14,
+     "stage": "Level 14-51 (Act 2, 3, 4)",
+     "skills": [
+      "Shroud",
+      "Herald of Thunder",
+      "Viper Strike"
+     ]
+    },
+    {
+     "lv": 52,
+     "stage": "Level 52-65 (Act 5, 6)",
+     "skills": [
+      "Shroud",
+      "Herald of Thunder",
+      "Viper Strike"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Shroud",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "Prospero's Blade",
+    "Reaper's Touch",
+    "Soul Collector"
+   ],
+   "gear": "단검 2개(물리/카오스 피해).",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "GuyThatDies",
+   "calc": false,
+   "sources": [
+    {
+     "title": "GuyThatDies 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "shadow_eclipse_assassin",
+   "cls": "Shadow",
+   "ascendancy": "Assassin",
+   "ascendancyKo": "어쌔신",
+   "name": "일식 어쌔신",
+   "skill": "Blade of Night",
+   "skillKo": "Blade of Night",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "단검",
+    "신규 직업"
+   ],
+   "why": "밤의 칼날과 그림자 습격으로 싸우다 일식(Eclipse)을 계속 유지하는 빌드.",
+   "popularity": "Mobalytics 즐겨찾기 390 · SiahZ",
+   "fav": 390,
+   "pros": [
+    "순간 화력이 높음",
+    "1막부터 초반 엔드게임까지 가이드가 있음"
+   ],
+   "cons": [
+    "버튼이 여러 개",
+    "몸이 약함"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "ACT 1",
+     "skills": [
+      "Viper Strike",
+      "Shroud",
+      "Blade of Night"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "ACT 2",
+     "skills": [
+      "Shroud",
+      "Blade of Night",
+      "Shadow Assault"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "ACT 3",
+     "skills": [
+      "Shroud",
+      "Blade of Night",
+      "Shadow Assault"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "ACT 4 & Beyond",
+     "skills": [
+      "Shroud",
+      "Blade of Night",
+      "Shadow Assault"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Endgame",
+     "skills": [
+      "Shroud",
+      "Blade of Night",
+      "Shadow Assault"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Viper Strike",
+     "lv": 1
+    },
+    {
+     "name": "Shroud",
+     "lv": 13
+    }
+   ],
+   "ascOrder": [
+    "Prospero's Blade",
+    "First Blood"
+   ],
+   "gear": "단검(물리 피해).",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "SiahZ",
+   "calc": false,
+   "sources": [
+    {
+     "title": "SiahZ 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "monk_whirling_martial",
+   "cls": "Monk",
+   "ascendancy": "Martial Artist",
+   "ascendancyKo": "마셜 아티스트",
+   "name": "회전 강습 마셜 아티스트",
+   "skill": "Whirling Assault",
+   "skillKo": "Whirling Assault",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "인기 최상위",
+    "최상위 티어"
+   ],
+   "why": "즐겨찾기 1만 이상인 몽크 대표 빌드. 마셜 아티스트는 세 티어 리스트 모두 S.",
+   "popularity": "Mobalytics 즐겨찾기 11,556 · Ronarray",
+   "fav": 11556,
+   "pros": [
+    "화면 전체를 쓸어 담는 범위",
+    "레벨 1부터 엔드게임까지 가이드가 있음"
+   ],
+   "cons": [
+    "레벨 23 전후와 캠페인 끝에 스킬을 갈아탐",
+    "버튼이 많은 편"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Lvl 1-23",
+     "skills": [
+      "Glacial Cascade",
+      "Frozen Locus",
+      "Quarterstaff Strike"
+     ]
+    },
+    {
+     "lv": 23,
+     "stage": "23+ Unarmed",
+     "skills": [
+      "Storm Wave",
+      "Charged Staff",
+      "Herald of Ash"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3-6",
+     "skills": [
+      "Storm Wave",
+      "Wind Dancer",
+      "Charged Staff"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Campaign End / Early Maps",
+     "skills": [
+      "Whirling Assault",
+      "Charged Staff",
+      "Falling Thunder"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Glacial Cascade",
+     "lv": 1
+    },
+    {
+     "name": "Storm Wave",
+     "lv": 23
+    },
+    {
+     "name": "Whirling Assault",
+     "lv": 60
+    }
+   ],
+   "ascOrder": [
+    "Hollow Focus Technique",
+    "Hollow Resonance Technique",
+    "Way of the Stonefist"
+   ],
+   "gear": "육척봉(원소 피해). 23레벨 이후 한동안은 맨손으로 싸웁니다.",
+   "note": null,
+   "by": "Ronarray",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Ronarray 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/martial-artist-monk-build-league-starter-to-endgame"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "monk_dagger_chayula",
+   "cls": "Monk",
+   "ascendancy": "Acolyte of Chayula",
+   "ascendancyKo": "애컬라이트 오브 차율라",
+   "name": "카오스 단검 차율라",
+   "skill": "Viper Strike",
+   "skillKo": "Viper Strike",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "카오스",
+    "최상위 티어"
+   ],
+   "why": "1.0에서 상향된 차율라 전직 + 신규 단검 스킬. 세 티어 리스트 모두 S.",
+   "popularity": "Mobalytics 즐겨찾기 849 · CaptainLance9",
+   "fav": 849,
+   "pros": [
+    "카오스 피해라 적 저항을 덜 탐",
+    "그림자 분신이 함께 공격"
+   ],
+   "cons": [
+    "가이드가 레벨링 한 단계뿐",
+    "버튼이 많음"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Leveling",
+     "skills": [
+      "Viper Strike",
+      "Blade of Night",
+      "Shroud"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Viper Strike",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "Waking Dream",
+    "Lucid Dreaming",
+    "Threads of Chaos"
+   ],
+   "gear": "단검(카오스/물리 피해).",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "CaptainLance9",
+   "calc": false,
+   "sources": [
+    {
+     "title": "CaptainLance9 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "monk_trapper_chayula",
+   "cls": "Monk",
+   "ascendancy": "Acolyte of Chayula",
+   "ascendancyKo": "애컬라이트 오브 차율라",
+   "name": "카오스 함정 차율라",
+   "skill": "Null Trap",
+   "skillKo": "Null Trap",
+   "difficulty": "mid",
+   "kind": "spell",
+   "tags": [
+    "함정",
+    "카오스",
+    "최상위 티어"
+   ],
+   "why": "함정으로 레벨업하다 레벨 41에 무효 함정(Null Trap)으로 넘어가는 빌드.",
+   "popularity": "Mobalytics 즐겨찾기 735 · Jungroan",
+   "fav": 735,
+   "pros": [
+    "함정이라 안전함",
+    "캠페인 속도가 빠름"
+   ],
+   "cons": [
+    "레벨 41과 60에 스킬·패시브를 바꿈"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "1-13",
+     "skills": [
+      "Shroud",
+      "Viper Strike",
+      "Ethereal Knives"
+     ]
+    },
+    {
+     "lv": 14,
+     "stage": "14-40",
+     "skills": [
+      "Shroud",
+      "Freezing Trap",
+      "Ethereal Knives"
+     ]
+    },
+    {
+     "lv": 41,
+     "stage": "41 (Null Trap Pivot)",
+     "skills": [
+      "Shroud",
+      "Concussive Trap",
+      "Scrap Collector"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "60+ (3 Ascendancy/Flames Pivot)",
+     "skills": [
+      "Shroud",
+      "Concussive Trap",
+      "Scrap Collector"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Shroud",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "Waking Dream",
+    "Lucid Dreaming",
+    "Threads of Chaos"
+   ],
+   "gear": "함정 도구 + 단검.",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "Jungroan",
+   "calc": false,
+   "sources": [
+    {
+     "title": "Jungroan 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/chaos-trapper-chayula-league-starter"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "witch_ed_lich",
+   "cls": "Witch",
+   "ascendancy": "Lich",
+   "ascendancyKo": "리치",
+   "name": "정수 흡수 + 전염 리치",
+   "skill": "Essence Drain",
+   "skillKo": "Essence Drain",
+   "difficulty": "easy",
+   "kind": "spell",
+   "tags": [
+    "주문",
+    "지속 피해",
+    "초보 추천",
+    "인기 최상위"
+   ],
+   "why": "정수 흡수를 쏘고 전염으로 퍼뜨리는 빌드. 거의 모든 추천 목록에 들어가는 가장 안전한 시작 빌드.",
+   "popularity": "Mobalytics 즐겨찾기 7,892 · DEADRABB1T",
+   "fav": 7892,
+   "pros": [
+    "장비가 나빠도 잘 죽임",
+    "한 번 걸어 두면 알아서 퍼짐",
+    "1.0에서 상향"
+   ],
+   "cons": [
+    "피해가 서서히 들어가서 보스는 조금 걸림",
+    "에너지 보호막이 1.0에서 약해짐"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "ACT 1",
+     "skills": [
+      "Unearth",
+      "Contagion",
+      "Entangle"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "ACT 2",
+     "skills": [
+      "Essence Drain",
+      "Contagion",
+      "Bonestorm"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "ACT 3",
+     "skills": [
+      "Essence Drain",
+      "Contagion",
+      "Dark Effigy"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "ACT 4 - Endgame",
+     "skills": [
+      "Essence Drain",
+      "Contagion",
+      "Dark Effigy"
+     ]
+    },
+    {
+     "lv": 65,
+     "stage": "ENDGAME (FULL LIFE)",
+     "skills": [
+      "Essence Drain",
+      "Chaos Bolt",
+      "Contagion"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Unearth",
+     "lv": 1
+    },
+    {
+     "name": "Essence Drain",
+     "lv": 13
+    }
+   ],
+   "ascOrder": [
+    "Soulless Form",
+    "Eternal Life",
+    "Eldritch Empowerment"
+   ],
+   "gear": "지팡이 또는 마법봉 + 집중구(카오스 스킬 레벨).",
+   "note": null,
+   "by": "DEADRABB1T",
+   "calc": true,
+   "sources": [
+    {
+     "title": "DEADRABB1T 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "witch_edc_infernalist",
+   "cls": "Witch",
+   "ascendancy": "Infernalist",
+   "ascendancyKo": "인퍼널리스트",
+   "name": "정수 흡수 인퍼널리스트",
+   "skill": "Essence Drain",
+   "skillKo": "Essence Drain",
+   "difficulty": "easy",
+   "kind": "spell",
+   "tags": [
+    "주문",
+    "지속 피해",
+    "불"
+   ],
+   "why": "유명 제작자 DEADRABB1T가 1.0에서 직접 시작하는 빌드. 정수 흡수 + 전염에 불 스킬을 섞습니다.",
+   "popularity": "Mobalytics 즐겨찾기 305 · DEADRABB1T",
+   "fav": 305,
+   "pros": [
+    "초반부터 강함",
+    "악마 변신으로 화력 보강"
+   ],
+   "cons": [
+    "가이드가 6막까지만 있음",
+    "버튼이 여러 개"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "ACT 1",
+     "skills": [
+      "Unearth",
+      "Contagion",
+      "Volcano"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "ACT 2",
+     "skills": [
+      "Essence Drain",
+      "Contagion",
+      "Withering Presence"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "ACT 4-6",
+     "skills": [
+      "Essence Drain",
+      "Contagion",
+      "Ember Fusillade"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Unearth",
+     "lv": 1
+    },
+    {
+     "name": "Essence Drain",
+     "lv": 13
+    }
+   ],
+   "ascOrder": [
+    "Demonic Possession",
+    "Vassal of K'Tash"
+   ],
+   "gear": "마법봉 + 집중구.",
+   "note": null,
+   "by": "DEADRABB1T",
+   "calc": true,
+   "sources": [
+    {
+     "title": "DEADRABB1T 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/profile/deadrabb1t/builds/1-0-edc-blackflame-infernalist-league-starter-level-1-to-endgame"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "witch_minion_infernalist",
+   "cls": "Witch",
+   "ascendancy": "Infernalist",
+   "ascendancyKo": "인퍼널리스트",
+   "name": "해골 소환 위치",
+   "skill": "Skeletal Arsonist",
+   "skillKo": "Skeletal Arsonist",
+   "difficulty": "easy",
+   "kind": "minion",
+   "tags": [
+    "소환",
+    "초보 추천"
+   ],
+   "why": "해골 방화범과 격노한 영혼을 부리는 소환 빌드. 소환수가 대신 싸워 줍니다.",
+   "popularity": "Mobalytics 즐겨찾기 35 · AaronActionRPG",
+   "fav": 35,
+   "pros": [
+    "가장 편한 플레이",
+    "내가 직접 맞을 일이 적음"
+   ],
+   "cons": [
+    "1.0에서 해골 저격수 등 일부 하향",
+    "전직은 가이드에 표시돼 있지 않음(인퍼널리스트 권장)"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Default",
+     "skills": [
+      "Skeletal Warrior",
+      "Contagion",
+      "Unearth"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Skeletal Warrior",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [],
+   "gear": "셉터(정신력) + 집중구. 소환 스킬 레벨 옵션.",
+   "note": null,
+   "by": "AaronActionRPG",
+   "calc": true,
+   "sources": [
+    {
+     "title": "AaronActionRPG 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/aaron-action-rpg-minion-infernalist-levelling"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "sorc_spark_stormweaver",
+   "cls": "Sorceress",
+   "ascendancy": "Stormweaver",
+   "ascendancyKo": "스톰위버",
+   "name": "스파크 스톰위버",
+   "skill": "Spark",
+   "skillKo": "Spark",
+   "difficulty": "mid",
+   "kind": "spell",
+   "tags": [
+    "주문",
+    "번개",
+    "인기 최상위"
+   ],
+   "why": "즐겨찾기 8천 이상의 소서리스 대표 가이드. 캠페인은 불씨 연사 + 폭풍의 오브, 이후 스파크로 넘어갑니다.",
+   "popularity": "Mobalytics 즐겨찾기 8,371 · animeprincess",
+   "fav": 8371,
+   "pros": [
+    "막마다 나뉜 아주 자세한 가이드",
+    "화면을 번개로 가득 채움"
+   ],
+   "cons": [
+    "1.0에서 스파크·혜성이 하향됨",
+    "몸이 약함"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Spark",
+      "Frost Bomb",
+      "Contagion"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Ember Fusillade",
+      "Orb of Storms",
+      "Flame Wall"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Ember Fusillade",
+      "Orb of Storms",
+      "Flame Wall"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4",
+     "skills": [
+      "Ember Fusillade",
+      "Orb of Storms",
+      "Flame Wall"
+     ]
+    },
+    {
+     "lv": 44,
+     "stage": "Act 5",
+     "skills": [
+      "Ember Fusillade",
+      "Orb of Storms",
+      "Flame Wall"
+     ]
+    },
+    {
+     "lv": 52,
+     "stage": "Act 6",
+     "skills": [
+      "Ember Fusillade",
+      "Orb of Storms",
+      "Flame Wall"
+     ]
+    },
+    {
+     "lv": 65,
+     "stage": "Endgame - Spark Swap",
+     "skills": [
+      "Spark",
+      "Orb of Storms",
+      "Flame Wall"
+     ]
+    },
+    {
+     "lv": 65,
+     "stage": "Endgame - CoA Comet",
+     "skills": [
+      "Spark",
+      "Orb of Storms",
+      "Flame Wall"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Spark",
+     "lv": 1
+    },
+    {
+     "name": "Ember Fusillade",
+     "lv": 13
+    }
+   ],
+   "ascOrder": [
+    "Constant Gale",
+    "Strike Twice",
+    "Shaper of Storms",
+    "Storm's Recollection"
+   ],
+   "gear": "지팡이(주문 스킬 레벨), 에너지 보호막 방어구.",
+   "note": null,
+   "by": "animeprincess",
+   "calc": true,
+   "sources": [
+    {
+     "title": "animeprincess 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "sorc_djinn_varashta",
+   "cls": "Sorceress",
+   "ascendancy": "Disciple of Varashta",
+   "ascendancyKo": "디사이플 오브 바라시타",
+   "name": "진 소환 바라시타",
+   "skill": "Navira, the Last Mirage",
+   "skillKo": "Navira, the Last Mirage",
+   "difficulty": "mid",
+   "kind": "minion",
+   "tags": [
+    "소환",
+    "0.5 가이드"
+   ],
+   "why": "진(정령)과 해골을 부리는 소환 소서리스. 직전 리그 하드코어 1위 전직.",
+   "popularity": "Mobalytics 즐겨찾기 2,184 · MisoxShiru",
+   "fav": 2184,
+   "pros": [
+    "소환수가 대신 싸움",
+    "하드코어에서 검증된 안정성"
+   ],
+   "cons": [
+    "1.0에서 진 화력이 하향됨",
+    "가이드가 0.5.5 기준"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1 & 2 (Pre-Ascend)",
+     "skills": [
+      "Entangle",
+      "Contagion",
+      "Essence Drain"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Kelari, the Tainted Sands",
+      "Skeletal Arsonist",
+      "Skeletal Sniper"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Skeletal Arsonist",
+      "Skeletal Sniper",
+      "Skeletal Frost Mage"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4 to Endgame",
+     "skills": [
+      "Kelari, the Tainted Sands",
+      "Navira, the Last Mirage",
+      "Skeletal Arsonist"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Endgame",
+     "skills": [
+      "Navira, the Last Mirage",
+      "Kelari, the Tainted Sands",
+      "Skeletal Sniper"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Entangle",
+     "lv": 1
+    },
+    {
+     "name": "Kelari, the Tainted Sands",
+     "lv": 13
+    },
+    {
+     "name": "Skeletal Arsonist",
+     "lv": 24
+    },
+    {
+     "name": "Navira, the Last Mirage",
+     "lv": 60
+    }
+   ],
+   "ascOrder": [
+    "Barya of Navira",
+    "Barya of Kelari",
+    "Kelari's Deception",
+    "Navira's Fracturing",
+    "The Fourth Teaching",
+    "Sacred Rituals"
+   ],
+   "gear": "셉터 + 집중구(소환 스킬 레벨).",
+   "note": "0.5.5 가이드를 1.0 트리에 옮긴 것입니다.",
+   "by": "MisoxShiru",
+   "calc": true,
+   "sources": [
+    {
+     "title": "MisoxShiru 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/naviras-fracturing-varashta-league-starter"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "sorc_frost_chrono",
+   "cls": "Sorceress",
+   "ascendancy": "Chronomancer",
+   "ascendancyKo": "크로노맨서",
+   "name": "얼음 폭발 크로노맨서",
+   "skill": "Frost Wall",
+   "skillKo": "Frost Wall",
+   "difficulty": "mid",
+   "kind": "spell",
+   "tags": [
+    "주문",
+    "냉기",
+    "얼리기"
+   ],
+   "why": "얼음 폭발 + 균열로 얼려 터뜨리고 보스는 서리 벽으로 잡는 빌드. Fubgun의 1.0 소서리스 가이드.",
+   "popularity": "Mobalytics 즐겨찾기 231 · Fubgun",
+   "fav": 231,
+   "pros": [
+    "적을 얼려서 안전함",
+    "캠페인이 빠름"
+   ],
+   "cons": [
+    "크로노맨서 전직 평가는 사이트마다 갈림",
+    "3막에서 서리 벽으로 주력이 바뀜"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Volcano",
+      "Essence Drain",
+      "Contagion"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Ice Nova",
+      "Snap",
+      "Ember Fusillade"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3 to Act 6",
+     "skills": [
+      "Frost Wall",
+      "Ice Nova",
+      "Snap"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early maps",
+     "skills": [
+      "Frost Wall",
+      "Ice Nova",
+      "Snap"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Volcano",
+     "lv": 1
+    },
+    {
+     "name": "Ice Nova",
+     "lv": 13
+    },
+    {
+     "name": "Frost Wall",
+     "lv": 24
+    }
+   ],
+   "ascOrder": [
+    "Quicksand Hourglass"
+   ],
+   "gear": "지팡이(냉기 주문 레벨).",
+   "note": null,
+   "by": "Fubgun",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Fubgun 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/sorceress-league-starter-leveling-guide"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "druid_bear_shaman",
+   "cls": "Druid",
+   "ascendancy": "Shaman",
+   "ascendancyKo": "샤먼",
+   "name": "곰 변신 샤먼",
+   "skill": "Maul",
+   "skillKo": "Maul",
+   "difficulty": "easy",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "변신",
+    "인기 최상위"
+   ],
+   "why": "곰으로 변신해 후려치는 빌드. 즐겨찾기 8천 이상.",
+   "popularity": "Mobalytics 즐겨찾기 8,540 · Ronarray",
+   "fav": 8540,
+   "pros": [
+    "튼튼하고 조작이 쉬움",
+    "레벨 1부터 엔드게임까지 가이드가 있음"
+   ],
+   "cons": [
+    "이동이 느린 편",
+    "1.0 트리에서 패시브 몇 개가 바뀜"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1-3",
+     "skills": [
+      "Maul",
+      "Furious Slam",
+      "Volcano"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4 - 6",
+     "skills": [
+      "Maul",
+      "Furious Slam",
+      "Rampage"
+     ]
+    },
+    {
+     "lv": 60,
+     "stage": "Early Endgame",
+     "skills": [
+      "Maul",
+      "Walking Calamity",
+      "Rampage"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Maul",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "Druidic Champion",
+    "Furious Wellspring",
+    "Reactive Growth",
+    "Turning of the Seasons"
+   ],
+   "gear": "부적(Talisman) 무기 최우선.",
+   "note": null,
+   "by": "Ronarray",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Ronarray 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/bear-druid-build-league-starter-to-endgame"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "druid_plant_oracle",
+   "cls": "Druid",
+   "ascendancy": "Oracle",
+   "ascendancyKo": "오라클",
+   "name": "식물 오라클",
+   "skill": "Entangle",
+   "skillKo": "Entangle",
+   "difficulty": "easy",
+   "kind": "spell",
+   "tags": [
+    "주문",
+    "편한 플레이",
+    "초보 추천"
+   ],
+   "why": "덩굴과 식물 주문으로 싸우는 빌드. 유명 제작자 Raxxanterax의 1.0 가이드(즐겨찾기 5천).",
+   "popularity": "Mobalytics 즐겨찾기 5,155 · Raxxanterax",
+   "fav": 5155,
+   "pros": [
+    "편하고 안전함",
+    "1.0에서 상향"
+   ],
+   "cons": [
+    "3막에서 주력이 후려치는 덩굴로 바뀜",
+    "가이드가 캠페인까지만 있음"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "Act 1",
+     "skills": [
+      "Entangle",
+      "Contagion",
+      "Frost Bomb"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "Act 2",
+     "skills": [
+      "Entangle",
+      "Contagion",
+      "Ravenous Swarm"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "Act 3",
+     "skills": [
+      "Entangle",
+      "Thrashing Vines",
+      "Blasphemy"
+     ]
+    },
+    {
+     "lv": 34,
+     "stage": "Act 4+",
+     "skills": [
+      "Entangle",
+      "Thunderstorm",
+      "Ravenous Swarm"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Entangle",
+     "lv": 1
+    }
+   ],
+   "ascOrder": [
+    "The Lesser Harm",
+    "Forced Outcome"
+   ],
+   "gear": "지팡이, 이후 마법봉 + 집중구.",
+   "note": null,
+   "by": "Raxxanterax",
+   "calc": true,
+   "sources": [
+    {
+     "title": "Raxxanterax 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/plant-oracle-druid-leveling-build-guide"
+    }
+   ],
+   "rank": 2
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "id": "ranger_poison_pathfinder",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Lightning Arrow",
+     "slug": "lightning-arrow",
+     "supports": [
+      "Rapid Attacks I",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Lightning Rod",
+     "slug": "lightning-rod",
+     "supports": [
+      "Multishot I"
+     ]
+    },
+    {
+     "skill": "Plague Bearer",
+     "slug": "plague-bearer",
+     "supports": [
+      "Magnified Area I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Poisonburst Arrow",
+     "slug": "poisonburst-arrow",
+     "supports": [
+      "Escalating Poison",
+      "Deadly Poison I"
+     ]
+    },
+    {
+     "skill": "Toxic Growth",
+     "slug": "toxic-growth",
+     "supports": [
+      "Escalating Poison",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Plague Bearer",
+     "slug": "plague-bearer",
+     "supports": [
+      "Magnified Area I",
+      "Bursting Plague"
+     ]
+    },
+    {
+     "skill": "Vine Arrow",
+     "slug": "vine-arrow",
+     "supports": [
+      "Multishot I",
+      "Deadly Poison I"
+     ]
+    },
+    {
+     "skill": "Gas Arrow",
+     "slug": "gas-arrow",
+     "supports": [
+      "Deadly Poison I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Poisonburst Arrow",
+     "slug": "poisonburst-arrow",
+     "supports": [
+      "Escalating Poison",
+      "Deadly Poison I",
+      "Fork"
+     ]
+    },
+    {
+     "skill": "Toxic Growth",
+     "slug": "toxic-growth",
+     "supports": [
+      "Concentrated Area",
+      "Deadly Poison I",
+      "Escalating Poison"
+     ]
+    },
+    {
+     "skill": "Gas Arrow",
+     "slug": "gas-arrow",
+     "supports": [
+      "Persistent Ground II",
+      "Deadly Poison I"
+     ]
+    },
+    {
+     "skill": "Vine Arrow",
+     "slug": "vine-arrow",
+     "supports": [
+      "Multishot II",
+      "Deadly Poison I",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Plague Bearer",
+     "slug": "plague-bearer",
+     "supports": [
+      "Magnified Area I",
+      "Bursting Plague"
+     ]
+    },
+    {
+     "skill": "Herald of Plague",
+     "slug": "herald-of-plague",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 4+",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Poisonburst Arrow",
+     "slug": "poisonburst-arrow",
+     "supports": [
+      "Deadly Poison II",
+      "Fork",
+      "Bursting Plague",
+      "Heft"
+     ]
+    },
+    {
+     "skill": "Toxic Growth",
+     "slug": "toxic-growth",
+     "supports": [
+      "Concentrated Area",
+      "Deadly Poison II",
+      "Escalating Poison"
+     ]
+    },
+    {
+     "skill": "Gas Arrow",
+     "slug": "gas-arrow",
+     "supports": [
+      "Persistent Ground II",
+      "Deadly Poison II"
+     ]
+    },
+    {
+     "skill": "Vine Arrow",
+     "slug": "vine-arrow",
+     "supports": [
+      "Multishot II",
+      "Deadly Poison I",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Plague Bearer",
+     "slug": "plague-bearer",
+     "supports": [
+      "Magnified Area I",
+      "Bursting Plague"
+     ]
+    },
+    {
+     "skill": "Herald of Plague",
+     "slug": "herald-of-plague",
+     "supports": []
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Blind I",
+      "Maim"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Early Endgame",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Poisonburst Arrow",
+     "slug": "poisonburst-arrow",
+     "supports": [
+      "Deadly Poison II",
+      "Bursting Plague",
+      "Fork",
+      "Heft"
+     ]
+    },
+    {
+     "skill": "Toxic Growth",
+     "slug": "toxic-growth",
+     "supports": [
+      "Long Fuse II",
+      "Concentrated Area",
+      "Deadly Poison II",
+      "Escalating Poison"
+     ]
+    },
+    {
+     "skill": "Gas Arrow",
+     "slug": "gas-arrow",
+     "supports": [
+      "Deadly Poison II",
+      "Persistent Ground III",
+      "Encroaching Ground",
+      "Heft"
+     ]
+    },
+    {
+     "skill": "Stormcaller Arrow",
+     "slug": "stormcaller-arrow",
+     "supports": [
+      "Shock",
+      "Lasting Shock",
+      "Overcharge",
+      "Commiserate"
+     ]
+    },
+    {
+     "skill": "Vine Arrow",
+     "slug": "vine-arrow",
+     "supports": [
+      "Deadly Poison II",
+      "Prolonged Duration II",
+      "Multishot II"
+     ]
+    },
+    {
+     "skill": "Herald of Plague",
+     "slug": "herald-of-plague",
+     "supports": [
+      "Chaos Mastery"
+     ]
+    },
+    {
+     "skill": "Plague Bearer",
+     "slug": "plague-bearer",
+     "supports": [
+      "Magnified Area II",
+      "Bursting Plague",
+      "Astral Projection"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Blind II",
+      "Maim"
+     ]
+    },
+    {
+     "skill": "Ghost Dance",
+     "slug": "ghost-dance",
+     "supports": [
+      "Compressed Duration II",
+      "Clarity I"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "28050": "dex",
+  "60505": "dex",
+  "65009": "dex",
+  "21746": "dex",
+  "29517": "dex",
+  "32701": "dex",
+  "35901": "dex",
+  "63888": "dex",
+  "32183": "dex",
+  "33463": "dex",
+  "49996": "dex",
+  "12253": "dex",
+  "14262": "dex",
+  "14267": "dex",
+  "14658": "dex",
+  "26598": "dex",
+  "41017": "dex",
+  "48773": "dex",
+  "24647": "str",
+  "41877": "str",
+  "43691": "str",
+  "56045": "str",
+  "61196": "str"
+ }
+}

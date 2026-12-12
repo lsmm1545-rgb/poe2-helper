@@ -1,0 +1,6 @@
+python/
+pob2/
+data/
+config.json
+__pycache__/
+*.pyc

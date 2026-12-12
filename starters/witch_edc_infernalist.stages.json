@@ -1,0 +1,221 @@
+{
+ "id": "witch_edc_infernalist",
+ "stages": [
+  {
+   "stage": "ACT 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Unearth",
+     "slug": "unearth",
+     "supports": []
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Volcano",
+     "slug": "volcano",
+     "supports": [
+      "Burgeon I"
+     ]
+    },
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Swift Affliction I",
+      "Chain I"
+     ]
+    },
+    {
+     "skill": "Withering Presence",
+     "slug": "withering-presence",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Concentrated Area",
+      "Controlled Destruction"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "ACT 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Swift Affliction I",
+      "Chain II",
+      "Zenith I"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Withering Presence",
+     "slug": "withering-presence",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Controlled Destruction",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Living Bomb",
+     "slug": "living-bomb",
+     "supports": [
+      "Concentrated Area",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance I"
+     ]
+    },
+    {
+     "skill": "Demon Form",
+     "slug": "demon-form",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ACT 4-6",
+   "lv": 34,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Essence Drain",
+     "slug": "essence-drain",
+     "supports": [
+      "Swift Affliction II",
+      "Chain II",
+      "Zenith II"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area II",
+      "Chaotic Freeze"
+     ]
+    },
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Controlled Destruction",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Living Bomb",
+     "slug": "living-bomb",
+     "supports": [
+      "Concentrated Area",
+      "Fire Attunement"
+     ]
+    },
+    {
+     "skill": "Dark Effigy",
+     "slug": "dark-effigy",
+     "supports": [
+      "Overabundance I",
+      "Urgent Totems I",
+      "Controlled Destruction"
+     ]
+    },
+    {
+     "skill": "Despair",
+     "slug": "despair",
+     "supports": [
+      "Decaying Hex",
+      "Cursed Ground"
+     ]
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "supports": [
+      "Temporal Chains",
+      "Slow Potency"
+     ]
+    },
+    {
+     "skill": "Demon Magus",
+     "slug": "demon-magus",
+     "supports": []
+    },
+    {
+     "skill": "Soul Extraction",
+     "slug": "soul-extraction",
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "56935": "any",
+  "57710": "any",
+  "8616": "any",
+  "46819": "any",
+  "14543": "any",
+  "49512": "any",
+  "15885": "any",
+  "47555": "any",
+  "53697": "any",
+  "3041": "any",
+  "40783": "any",
+  "11672": "any",
+  "47177": "any",
+  "5314": "any",
+  "29009": "any",
+  "59362": "any",
+  "62677": "any",
+  "3251": "any",
+  "48736": "any",
+  "61403": "any",
+  "14446": "any",
+  "11679": "any"
+ }
+}

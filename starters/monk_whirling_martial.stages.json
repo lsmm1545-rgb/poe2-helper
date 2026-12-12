@@ -1,0 +1,315 @@
+{
+ "id": "monk_whirling_martial",
+ "stages": [
+  {
+   "stage": "Lvl 1-23",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Glacial Cascade",
+     "slug": "glacial-cascade",
+     "supports": [
+      "Concentrated Area",
+      "Cold Attunement",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Frozen Locus",
+     "slug": "frozen-locus",
+     "supports": [
+      "Ice Bite I",
+      "Cold Attunement"
+     ]
+    },
+    {
+     "skill": "Quarterstaff Strike",
+     "slug": "quarterstaff-strike",
+     "supports": []
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": []
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "23+ Unarmed",
+   "lv": 23,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Storm Wave",
+     "slug": "storm-wave",
+     "supports": [
+      "Rage I",
+      "Lightning Attunement",
+      "Upheaval I"
+     ]
+    },
+    {
+     "skill": "Charged Staff",
+     "slug": "charged-staff",
+     "supports": [
+      "Prolonged Duration I",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Killing Palm",
+     "slug": "killing-palm",
+     "supports": [
+      "Thrill Of The Kill",
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Falling Thunder",
+     "slug": "falling-thunder",
+     "supports": [
+      "Lightning Attunement",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Rend",
+     "slug": "rend",
+     "supports": [
+      "Prolonged Duration I",
+      "Heightened Charges"
+     ]
+    },
+    {
+     "skill": "Devour",
+     "slug": "devour",
+     "supports": []
+    },
+    {
+     "skill": "Siphoning Strike",
+     "slug": "siphoning-strike",
+     "supports": []
+    },
+    {
+     "skill": "Hollow Focus",
+     "slug": "hollow-focus",
+     "supports": [
+      "Magnified Area II",
+      "Cooldown Recovery II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3-6 ",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Storm Wave",
+     "slug": "storm-wave",
+     "supports": [
+      "Elemental Armament II",
+      "Lightning Attunement",
+      "Rage II",
+      "Upheaval II"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Maim",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Charged Staff",
+     "slug": "charged-staff",
+     "supports": [
+      "Prolonged Duration I",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Killing Palm",
+     "slug": "killing-palm",
+     "supports": [
+      "Charge Profusion II",
+      "Blazing Critical",
+      "Thrill Of The Kill"
+     ]
+    },
+    {
+     "skill": "Falling Thunder",
+     "slug": "falling-thunder",
+     "supports": [
+      "Lightning Attunement",
+      "Elemental Armament II",
+      "Perpetual Charge"
+     ]
+    },
+    {
+     "skill": "Rend",
+     "slug": "rend",
+     "supports": [
+      "Prolonged Duration I",
+      "Heightened Charges"
+     ]
+    },
+    {
+     "skill": "Devour",
+     "slug": "devour",
+     "supports": []
+    },
+    {
+     "skill": "Hollow Focus",
+     "slug": "hollow-focus",
+     "supports": [
+      "Magnified Area II",
+      "Cooldown Recovery II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Campaign End / Early Maps",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Whirling Assault",
+     "slug": "whirling-assault",
+     "supports": [
+      "Rage III",
+      "Ancestral Call II",
+      "Pinpoint Critical",
+      "Efficiency II",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Charged Staff",
+     "slug": "charged-staff",
+     "supports": [
+      "Prolonged Duration II",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Falling Thunder",
+     "slug": "falling-thunder",
+     "supports": [
+      "Culmination II",
+      "Fist Of War III",
+      "Nova Projectiles I",
+      "Ricochet II"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Magnified Area II",
+      "Maim"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": []
+    },
+    {
+     "skill": "Tempest Bell",
+     "slug": "tempest-bell",
+     "supports": [
+      "Magnified Area II",
+      "Ancestral Call II",
+      "Close Combat II",
+      "Durability"
+     ]
+    },
+    {
+     "skill": "Killing Palm",
+     "slug": "killing-palm",
+     "supports": [
+      "Charge Profusion II",
+      "Blazing Critical",
+      "Thrill Of The Kill"
+     ]
+    },
+    {
+     "skill": "Rend",
+     "slug": "rend",
+     "supports": [
+      "Prolonged Duration II",
+      "Heightened Charges"
+     ]
+    },
+    {
+     "skill": "Devour",
+     "slug": "devour",
+     "supports": []
+    },
+    {
+     "skill": "Hollow Focus",
+     "slug": "hollow-focus",
+     "supports": [
+      "Magnified Area II",
+      "Cooldown Recovery II",
+      "Close Combat II",
+      "Blind II"
+     ]
+    },
+    {
+     "skill": "Hollow Resonance",
+     "slug": "hollow-resonance",
+     "supports": [
+      "Magnified Area II",
+      "Cooldown Recovery II",
+      "Blind II",
+      "Stun II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "24958": "dex",
+  "41877": "dex",
+  "16387": "any",
+  "14658": "any"
+ }
+}

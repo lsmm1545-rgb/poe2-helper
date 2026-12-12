@@ -1,0 +1,110 @@
+{
+ "id": "monk_dagger_chayula",
+ "stages": [
+  {
+   "stage": "Leveling",
+   "lv": 1,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "supports": [
+      "Lightning Attunement",
+      "Innervate"
+     ]
+    },
+    {
+     "skill": "Blade of Night",
+     "slug": "blade-of-night",
+     "supports": [
+      "Magnified Area I",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": [
+      "Conceal",
+      "Second Wind I"
+     ]
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "supports": [
+      "Retreat I",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Jagged Edge",
+     "slug": "jagged-edge",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Shadow Assault",
+     "slug": "shadow-assault",
+     "supports": [
+      "Crescendo I",
+      "Lightning Attunement",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "Whispers of the Damned",
+     "slug": "whispers-of-the-damned",
+     "supports": [
+      "Tireless",
+      "Echoing Cry"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Voltaic Mark",
+      "Eternal Mark"
+     ]
+    },
+    {
+     "skill": "Into the Breach",
+     "slug": "into-the-breach",
+     "supports": [
+      "Abundant Remnants I",
+      "Remnant Potency I",
+      "Harmonic Remnants I"
+     ]
+    },
+    {
+     "skill": "Grim Bargain",
+     "slug": "grim-bargain",
+     "supports": []
+    },
+    {
+     "skill": "Nightmare",
+     "slug": "nightmare",
+     "supports": [
+      "Close Combat I",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Eclipse",
+     "slug": "eclipse",
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "17088": "any",
+  "16387": "any",
+  "51741": "any",
+  "16705": "any",
+  "42379": "any"
+ }
+}

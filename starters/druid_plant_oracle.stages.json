@@ -1,0 +1,224 @@
+{
+ "id": "druid_plant_oracle",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Brutality I",
+      "Unleash 2"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Swift Affliction I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Volcano",
+     "slug": "volcano",
+     "supports": [
+      "Burgeon I",
+      "Controlled Destruction"
+     ]
+    },
+    {
+     "skill": "Ravenous Swarm",
+     "slug": "ravenous-swarm",
+     "supports": [
+      "Corrosion",
+      "Escalating Poison"
+     ]
+    },
+    {
+     "skill": "Bonestorm",
+     "slug": "bonestorm",
+     "supports": [
+      "Burgeon I",
+      "Controlled Destruction"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Zenith I",
+      "Unleash 2"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Unleash 2",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Ravenous Swarm",
+     "slug": "ravenous-swarm",
+     "supports": [
+      "Corrosion",
+      "Escalating Poison"
+     ]
+    },
+    {
+     "skill": "Bonestorm",
+     "slug": "bonestorm",
+     "supports": [
+      "Burgeon I",
+      "Controlled Destruction"
+     ]
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": [
+      "Magnified Area I",
+      "Shock"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Zenith II",
+      "Accelerated Growth",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Thrashing Vines",
+     "slug": "thrashing-vines",
+     "supports": [
+      "Accelerated Growth",
+      "Concentrated Area",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "supports": [
+      "Temporal Chains"
+     ]
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": [
+      "Magnified Area I",
+      "Shock"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4+",
+   "lv": 34,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Zenith II",
+      "Accelerated Growth",
+      "Rapid Casting II",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": [
+      "Magnified Area II",
+      "Shock"
+     ]
+    },
+    {
+     "skill": "Ravenous Swarm",
+     "slug": "ravenous-swarm",
+     "supports": [
+      "Corrosion",
+      "Escalating Poison"
+     ]
+    },
+    {
+     "skill": "Thrashing Vines",
+     "slug": "thrashing-vines",
+     "supports": [
+      "Concentrated Area",
+      "Accelerated Growth II",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "supports": [
+      "Repulsion",
+      "Magnified Area II",
+      "Pin I"
+     ]
+    },
+    {
+     "skill": "Cast on Critical",
+     "slug": "cast-on-critical",
+     "supports": [
+      "Thunderstorm",
+      "Shock",
+      "Magnified Area II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "32194": "int",
+  "49357": "int",
+  "38856": "str",
+  "50423": "dex",
+  "46358": "int",
+  "1433": "int",
+  "11248": "any",
+  "21568": "any",
+  "11741": "any",
+  "39131": "any",
+  "30979": "int",
+  "44733": "str",
+  "15782": "int",
+  "46628": "int",
+  "34840": "int",
+  "29148": "int",
+  "11679": "int",
+  "61042": "int"
+ }
+}

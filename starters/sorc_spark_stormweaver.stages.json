@@ -1,0 +1,666 @@
+{
+ "id": "sorc_spark_stormweaver",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Spark",
+     "slug": "spark",
+     "supports": [
+      "Unleash 2",
+      "Controlled Destruction",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "supports": [
+      "Rapid Casting I",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Prolonged Duration I",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance I",
+      "Unleash 2"
+     ]
+    },
+    {
+     "skill": "Mana Remnants",
+     "slug": "mana-remnants",
+     "supports": [
+      "Harmonic Remnants I"
+     ]
+    },
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Compressed Duration I",
+      "Swift Affliction I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Compressed Duration I",
+      "Swift Affliction I",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance I",
+      "Unleash 2",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Prolonged Duration I",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Rapid Casting I",
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Mana Remnants",
+     "slug": "mana-remnants",
+     "supports": [
+      "Harmonic Remnants II"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Focused Curse",
+      "Expanse"
+     ]
+    },
+    {
+     "skill": "Mana Tempest",
+     "slug": "mana-tempest",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Compressed Duration II",
+      "Swift Affliction II",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance I",
+      "Unleash 2",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Prolonged Duration II",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Rapid Casting I",
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Mana Remnants",
+     "slug": "mana-remnants",
+     "supports": [
+      "Harmonic Remnants II"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Focused Curse",
+      "Expanse"
+     ]
+    },
+    {
+     "skill": "Mana Tempest",
+     "slug": "mana-tempest",
+     "supports": [
+      "Efficiency I"
+     ]
+    },
+    {
+     "skill": "Arctic Armour",
+     "slug": "arctic-armour",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 4",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Compressed Duration II",
+      "Swift Affliction II",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance II",
+      "Unleash 2",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Prolonged Duration II",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Rapid Casting II",
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Mana Remnants",
+     "slug": "mana-remnants",
+     "supports": [
+      "Harmonic Remnants II"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Focused Curse",
+      "Expanse"
+     ]
+    },
+    {
+     "skill": "Mana Tempest",
+     "slug": "mana-tempest",
+     "supports": [
+      "Efficiency II",
+      "Mobility"
+     ]
+    },
+    {
+     "skill": "Arctic Armour",
+     "slug": "arctic-armour",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 5",
+   "lv": 44,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Compressed Duration II",
+      "Swift Affliction II",
+      "Rapid Casting I"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance II",
+      "Unleash 2",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Prolonged Duration II",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Rapid Casting II",
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Mana Remnants",
+     "slug": "mana-remnants",
+     "supports": [
+      "Harmonic Remnants II"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Focused Curse",
+      "Expanse"
+     ]
+    },
+    {
+     "skill": "Mana Tempest",
+     "slug": "mana-tempest",
+     "supports": [
+      "Efficiency II",
+      "Mobility"
+     ]
+    },
+    {
+     "skill": "Arctic Armour",
+     "slug": "arctic-armour",
+     "supports": []
+    },
+    {
+     "skill": "Firestorm",
+     "slug": "firestorm",
+     "supports": [
+      "Rising Tempest",
+      "Controlled Destruction",
+      "Considered Casting",
+      "Deliberation"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 6",
+   "lv": 52,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "supports": [
+      "Compressed Duration II",
+      "Swift Affliction II",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance II",
+      "Unleash 2",
+      "Considered Casting",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Prolonged Duration II",
+      "Rapid Casting II"
+     ]
+    },
+    {
+     "skill": "Mana Tempest",
+     "slug": "mana-tempest",
+     "supports": [
+      "Efficiency II",
+      "Mobility"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Rapid Casting II",
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Focused Curse",
+      "Expanse"
+     ]
+    },
+    {
+     "skill": "Mana Remnants",
+     "slug": "mana-remnants",
+     "supports": [
+      "Harmonic Remnants II",
+      "Remnant Potency I"
+     ]
+    },
+    {
+     "skill": "Siphon Elements",
+     "slug": "siphon-elements",
+     "supports": [
+      "Harmonic Remnants II",
+      "Clarity I"
+     ]
+    },
+    {
+     "skill": "Arctic Armour",
+     "slug": "arctic-armour",
+     "supports": []
+    },
+    {
+     "skill": "Firestorm",
+     "slug": "firestorm",
+     "supports": [
+      "Rising Tempest",
+      "Controlled Destruction",
+      "Considered Casting",
+      "Deliberation"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Endgame - Spark Swap",
+   "lv": 65,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Spark",
+     "slug": "spark",
+     "supports": [
+      "Projectile Acceleration I",
+      "Controlled Destruction",
+      "Rapid Casting II",
+      "Lightning Mastery",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance II",
+      "Unleash 2",
+      "Considered Casting",
+      "Efficiency II",
+      "Lightning Mastery"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Prolonged Duration II",
+      "Rapid Casting II",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Mana Tempest",
+     "slug": "mana-tempest",
+     "supports": [
+      "Efficiency II",
+      "Mobility"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Rapid Casting II",
+      "Potent Exposure",
+      "Spell Cascade"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Focused Curse",
+      "Expanse",
+      "Prolonged Duration II",
+      "Heightened Curse"
+     ]
+    },
+    {
+     "skill": "Mana Remnants",
+     "slug": "mana-remnants",
+     "supports": [
+      "Harmonic Remnants II",
+      "Remnant Potency I"
+     ]
+    },
+    {
+     "skill": "Siphon Elements",
+     "slug": "siphon-elements",
+     "supports": [
+      "Harmonic Remnants II"
+     ]
+    },
+    {
+     "skill": "Firestorm",
+     "slug": "firestorm",
+     "supports": [
+      "Rising Tempest",
+      "Controlled Destruction",
+      "Considered Casting",
+      "Deliberation"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Endgame - CoA Comet",
+   "lv": 65,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Spark",
+     "slug": "spark",
+     "supports": [
+      "Controlled Destruction",
+      "Rapid Casting II",
+      "Lightning Mastery",
+      "Vilentas Propulsion",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "supports": [
+      "Overabundance II",
+      "Unleash 2",
+      "Considered Casting",
+      "Efficiency II",
+      "Lightning Mastery"
+     ]
+    },
+    {
+     "skill": "Flame Wall",
+     "slug": "flame-wall",
+     "supports": [
+      "Prolonged Duration II",
+      "Rapid Casting II",
+      "Efficiency II"
+     ]
+    },
+    {
+     "skill": "Mana Tempest",
+     "slug": "mana-tempest",
+     "supports": [
+      "Efficiency II",
+      "Mobility"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Rapid Casting II",
+      "Potent Exposure",
+      "Spell Cascade"
+     ]
+    },
+    {
+     "skill": "Elemental Weakness",
+     "slug": "elemental-weakness",
+     "supports": [
+      "Focused Curse",
+      "Expanse",
+      "Prolonged Duration II",
+      "Heightened Curse"
+     ]
+    },
+    {
+     "skill": "Mana Remnants",
+     "slug": "mana-remnants",
+     "supports": [
+      "Harmonic Remnants II",
+      "Remnant Potency I"
+     ]
+    },
+    {
+     "skill": "Siphon Elements",
+     "slug": "siphon-elements",
+     "supports": [
+      "Harmonic Remnants II"
+     ]
+    },
+    {
+     "skill": "Firestorm",
+     "slug": "firestorm",
+     "supports": [
+      "Rising Tempest",
+      "Controlled Destruction",
+      "Considered Casting",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Cast on Elemental Ailment",
+     "slug": "cast-on-elemental-ailment",
+     "supports": [
+      "Comet",
+      "Controlled Destruction",
+      "Efficiency II",
+      "Elemental Focus",
+      "Boundless Energy II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "56935": "dex",
+  "57710": "dex",
+  "40783": "int",
+  "8616": "int",
+  "11679": "int",
+  "15885": "int",
+  "30979": "int",
+  "44733": "int",
+  "46819": "int",
+  "49512": "int",
+  "14543": "int",
+  "29148": "str",
+  "1433": "int",
+  "34840": "int",
+  "11672": "str",
+  "46034": "str",
+  "47177": "str",
+  "8569": "int",
+  "3025": "int",
+  "23382": "int",
+  "31950": "int",
+  "38732": "int",
+  "50104": "int",
+  "59093": "int",
+  "17672": "int",
+  "35896": "int",
+  "5314": "int",
+  "29009": "int",
+  "59362": "int",
+  "45885": "int",
+  "54521": "int",
+  "47168": "int",
+  "44495": "int",
+  "3251": "int",
+  "10131": "int",
+  "14446": "int",
+  "46554": "int",
+  "61403": "int",
+  "62677": "int",
+  "48736": "int"
+ }
+}

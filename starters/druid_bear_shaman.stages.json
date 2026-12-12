@@ -1,0 +1,238 @@
+{
+ "id": "druid_bear_shaman",
+ "stages": [
+  {
+   "stage": "Act 1-3",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Maul",
+     "slug": "maul",
+     "supports": [
+      "Rapid Attacks I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Furious Slam",
+     "slug": "furious-slam",
+     "supports": [
+      "Fist Of War I",
+      "Cold Attunement"
+     ]
+    },
+    {
+     "skill": "Volcano",
+     "slug": "volcano",
+     "supports": [
+      "Overabundance I",
+      "Considered Casting"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Overabundance I",
+      "Urgent Totems I"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash",
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Rapid Attacks I",
+      "Mark For Death"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4 - 6",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Maul",
+     "slug": "maul",
+     "supports": [
+      "Rapid Attacks II",
+      "Cold Attunement",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Furious Slam",
+     "slug": "furious-slam",
+     "supports": [
+      "Rapid Attacks II",
+      "Fist Of War II",
+      "Cold Attunement"
+     ]
+    },
+    {
+     "skill": "Rampage",
+     "slug": "rampage",
+     "supports": [
+      "Momentum",
+      "Efficiency II",
+      "Cold Attunement",
+      "Aftershock II"
+     ]
+    },
+    {
+     "skill": "Ferocious Roar",
+     "slug": "ferocious-roar",
+     "supports": [
+      "Infernal Cry",
+      "Tireless",
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Overabundance I",
+      "Urgent Totems I",
+      "Font Of Blood"
+     ]
+    },
+    {
+     "skill": "Herald of Ash",
+     "slug": "herald-of-ash-2",
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Charge Regulation",
+     "slug": "charge-regulation",
+     "supports": []
+    },
+    {
+     "skill": "Pounce",
+     "slug": "pounce",
+     "supports": [
+      "Rapid Attacks I",
+      "Mark For Death"
+     ]
+    },
+    {
+     "skill": "Walking Calamity",
+     "slug": "walking-calamity",
+     "supports": [
+      "Elemental Armament II",
+      "Prolonged Duration II",
+      "Concentrated Area"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Early Endgame",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Maul",
+     "slug": "maul",
+     "supports": [
+      "Rapid Attacks II",
+      "Mana Leech",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Walking Calamity",
+     "slug": "walking-calamity",
+     "supports": [
+      "Elemental Armament II",
+      "Prolonged Duration II",
+      "Elemental Focus",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Rampage",
+     "slug": "rampage",
+     "supports": [
+      "Momentum",
+      "Efficiency II",
+      "Cold Attunement",
+      "Burgeon II",
+      "Aftershock II"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice-2",
+     "supports": [
+      "Magnified Area II",
+      "Cannibalism I",
+      "Clarity II"
+     ]
+    },
+    {
+     "skill": "Ferocious Roar",
+     "slug": "ferocious-roar",
+     "supports": [
+      "Infernal Cry",
+      "Tireless",
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Furious Slam",
+     "slug": "furious-slam",
+     "supports": [
+      "Fist Of War II",
+      "Cold Attunement",
+      "Close Combat II",
+      "Rapid Attacks II",
+      "Aftershock II"
+     ]
+    },
+    {
+     "skill": "Shockwave Totem",
+     "slug": "shockwave-totem",
+     "supports": [
+      "Overabundance II",
+      "Urgent Totems II",
+      "Rapid Attacks II",
+      "Prolonged Duration II",
+      "Chaos Attunement"
+     ]
+    },
+    {
+     "skill": "Charge Regulation",
+     "slug": "charge-regulation",
+     "supports": []
+    },
+    {
+     "skill": "Lunar Assault",
+     "slug": "lunar-assault",
+     "supports": [
+      "Bhatairs Vengeance",
+      "Prolonged Duration II",
+      "Freeze",
+      "Elemental Armament II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "16845": "any",
+  "20874": "any",
+  "21762": "any"
+ }
+}

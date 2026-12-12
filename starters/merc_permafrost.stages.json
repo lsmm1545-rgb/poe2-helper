@@ -1,0 +1,479 @@
+{
+ "id": "merc_permafrost",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Elemental Armament I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": []
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Cold Attunement",
+      "Ice Bite I",
+      "Freeze"
+     ]
+    },
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Elemental Armament II",
+      "Short Fuse I"
+     ]
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "supports": [
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area I",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": []
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Cold Attunement",
+      "Ice Bite II",
+      "Freeze"
+     ]
+    },
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Elemental Armament II",
+      "Short Fuse I",
+      "Multishot II"
+     ]
+    },
+    {
+     "skill": "Oil Grenade",
+     "slug": "oil-grenade",
+     "supports": [
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Shard Scavenger",
+     "slug": "shard-scavenger",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration II",
+      "Eternal Mark"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Cold Attunement",
+      "Ice Bite II",
+      "Freeze"
+     ]
+    },
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Close Combat I",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Elemental Armament II",
+      "Short Fuse I",
+      "Multishot II"
+     ]
+    },
+    {
+     "skill": "Oil Grenade",
+     "slug": "oil-grenade",
+     "supports": [
+      "Potent Exposure"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": [
+      "Prolonged Duration II",
+      "Blazing Critical"
+     ]
+    },
+    {
+     "skill": "Shard Scavenger",
+     "slug": "shard-scavenger",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration II",
+      "Eternal Mark"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 5+6",
+   "lv": 44,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Close Combat II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Cold Attunement",
+      "Ice Bite II",
+      "Freeze",
+      "Elemental Armament II"
+     ]
+    },
+    {
+     "skill": "Plasma Blast",
+     "slug": "plasma-blast",
+     "supports": [
+      "Volt",
+      "Elemental Armament II",
+      "Close Combat II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Elemental Armament II",
+      "Short Fuse I",
+      "Multishot II",
+      "Deliberation"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Longshot II"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration II",
+      "Eternal Mark",
+      "Charged Mark"
+     ]
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": [
+      "Prolonged Duration II",
+      "Blazing Critical",
+      "Magnified Area II",
+      "Lightning Mastery"
+     ]
+    },
+    {
+     "skill": "Oil Grenade",
+     "slug": "oil-grenade",
+     "supports": [
+      "Potent Exposure",
+      "Encroaching Ground",
+      "Persistent Ground II",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Shard Scavenger",
+     "slug": "shard-scavenger",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Overwhelming Presence",
+     "slug": "overwhelming-presence",
+     "supports": [
+      "Precision I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Maps",
+   "lv": 65,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Fragmentation Rounds",
+     "slug": "fragmentation-rounds",
+     "supports": [
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Close Combat II",
+      "Deliberation",
+      "Cold Penetration"
+     ]
+    },
+    {
+     "skill": "Permafrost Bolts",
+     "slug": "permafrost-bolts",
+     "supports": [
+      "Cold Attunement",
+      "Ice Bite II",
+      "Freeze",
+      "Elemental Armament II",
+      "Close Combat II"
+     ]
+    },
+    {
+     "skill": "Plasma Blast",
+     "slug": "plasma-blast",
+     "supports": [
+      "Volt",
+      "Elemental Armament II",
+      "Close Combat II",
+      "Deliberation",
+      "Lightning Penetration"
+     ]
+    },
+    {
+     "skill": "Explosive Grenade",
+     "slug": "explosive-grenade",
+     "supports": [
+      "Elemental Armament II",
+      "Short Fuse I",
+      "Multishot II",
+      "Deliberation",
+      "Elemental Focus"
+     ]
+    },
+    {
+     "skill": "Herald of Ice",
+     "slug": "herald-of-ice",
+     "supports": [
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Longshot II",
+      "Cold Penetration"
+     ]
+    },
+    {
+     "skill": "Freezing Mark",
+     "slug": "freezing-mark",
+     "supports": [
+      "Prolonged Duration II",
+      "Eternal Mark",
+      "Charged Mark"
+     ]
+    },
+    {
+     "skill": "Thunderstorm",
+     "slug": "thunderstorm",
+     "supports": [
+      "Prolonged Duration II",
+      "Blazing Critical",
+      "Magnified Area II",
+      "Lightning Mastery"
+     ]
+    },
+    {
+     "skill": "Oil Grenade",
+     "slug": "oil-grenade",
+     "supports": [
+      "Potent Exposure",
+      "Encroaching Ground",
+      "Persistent Ground II",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Shard Scavenger",
+     "slug": "shard-scavenger",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Overwhelming Presence",
+     "slug": "overwhelming-presence",
+     "supports": [
+      "Precision I"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "49657": "int",
+  "63526": "int",
+  "28370": "str",
+  "48635": "dex",
+  "21755": "int",
+  "21274": "int",
+  "39298": "int",
+  "38814": "str",
+  "17118": "dex",
+  "18923": "dex",
+  "24922": "str",
+  "54282": "any",
+  "52125": "any",
+  "2847": "any",
+  "55802": "any",
+  "58814": "any",
+  "17702": "any",
+  "51048": "any",
+  "48116": "any",
+  "2582": "any",
+  "27705": "any",
+  "58109": "any"
+ }
+}

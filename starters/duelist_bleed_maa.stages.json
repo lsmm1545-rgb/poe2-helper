@@ -1,0 +1,334 @@
+{
+ "id": "duelist_bleed_maa",
+ "stages": [
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Bloodied Blade",
+     "slug": "bloodied-blade",
+     "supports": [
+      "Rapid Attacks I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Engage",
+     "slug": "engage",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Parry",
+     "slug": "parry",
+     "supports": []
+    },
+    {
+     "skill": "Perforate",
+     "slug": "perforate",
+     "supports": [
+      "Crescendo I",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Rending Dash",
+     "slug": "rending-dash",
+     "supports": [
+      "Concentrated Area",
+      "Cooldown Recovery I"
+     ]
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Herald of Blood",
+     "slug": "herald-of-blood",
+     "supports": [
+      "Magnified Area I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Bloodied Blade",
+     "slug": "bloodied-blade",
+     "supports": [
+      "Magnified Area I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Engage",
+     "slug": "engage",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Parry",
+     "slug": "parry",
+     "supports": []
+    },
+    {
+     "skill": "Perforate",
+     "slug": "perforate",
+     "supports": [
+      "Crescendo I",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Rending Dash",
+     "slug": "rending-dash",
+     "supports": [
+      "Concentrated Area",
+      "Cooldown Recovery I"
+     ]
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Rapid Attacks I",
+      "Burgeon I"
+     ]
+    },
+    {
+     "skill": "Herald of Blood",
+     "slug": "herald-of-blood",
+     "supports": [
+      "Magnified Area I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Bloodied Blade",
+     "slug": "bloodied-blade",
+     "supports": [
+      "Magnified Area I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Engage",
+     "slug": "engage",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Perforate",
+     "slug": "perforate",
+     "supports": [
+      "Crescendo I",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Rending Dash",
+     "slug": "rending-dash",
+     "supports": [
+      "Concentrated Area",
+      "Cooldown Recovery I"
+     ]
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Rapid Attacks I",
+      "Burgeon I"
+     ]
+    },
+    {
+     "skill": "Echoing Strikes",
+     "slug": "echoing-strikes",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Herald of Blood",
+     "slug": "herald-of-blood",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "War Banner",
+     "slug": "war-banner",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Blood Rage",
+     "slug": "blood-rage",
+     "supports": [
+      "Cooldown Recovery I",
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Blade Conduit",
+     "slug": "blade-conduit",
+     "supports": [
+      "Rapid Attacks I",
+      "Prolonged Duration I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4",
+   "lv": 34,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Bloodied Blade",
+     "slug": "bloodied-blade",
+     "supports": [
+      "Magnified Area I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Engage",
+     "slug": "engage",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Perforate",
+     "slug": "perforate",
+     "supports": [
+      "Crescendo I",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Rending Dash",
+     "slug": "rending-dash",
+     "supports": [
+      "Concentrated Area",
+      "Cooldown Recovery I"
+     ]
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless"
+     ]
+    },
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Rapid Attacks I",
+      "Burgeon I"
+     ]
+    },
+    {
+     "skill": "Echoing Strikes",
+     "slug": "echoing-strikes",
+     "supports": [
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Herald of Blood",
+     "slug": "herald-of-blood",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "War Banner",
+     "slug": "war-banner",
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    },
+    {
+     "skill": "Blood Rage",
+     "slug": "blood-rage",
+     "supports": [
+      "Cooldown Recovery I",
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Blade Conduit",
+     "slug": "blade-conduit",
+     "supports": [
+      "Rapid Attacks I",
+      "Prolonged Duration I"
+     ]
+    },
+    {
+     "skill": "Worldcutter",
+     "slug": "worldcutter",
+     "supports": [
+      "Burgeon II",
+      "Fist Of War II"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "49657": "str",
+  "63526": "dex",
+  "28370": "str",
+  "7628": "str",
+  "41646": "str",
+  "48670": "str",
+  "13241": "str",
+  "51921": "str",
+  "36629": "str",
+  "16725": "str",
+  "51299": "str",
+  "35265": "str",
+  "31903": "str",
+  "37258": "str",
+  "28175": "str",
+  "64471": "str",
+  "8493": "str"
+ }
+}

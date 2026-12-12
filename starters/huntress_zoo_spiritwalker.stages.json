@@ -1,0 +1,553 @@
+{
+ "id": "huntress_zoo_spiritwalker",
+ "stages": [
+  {
+   "stage": "Starter",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Spear Throw",
+     "slug": "spear-throw",
+     "supports": []
+    },
+    {
+     "skill": "Whirling Slash",
+     "slug": "whirling-slash",
+     "supports": [
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Twister",
+     "slug": "twister",
+     "supports": [
+      "Retreat I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Cull The Weak",
+     "slug": "cull-the-weak",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Whirling Slash",
+     "slug": "whirling-slash",
+     "supports": [
+      "Rapid Attacks I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Twister",
+     "slug": "twister",
+     "supports": [
+      "Retreat I",
+      "Concentrated Area"
+     ]
+    },
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Upheaval I",
+      "Slow Potency"
+     ]
+    },
+    {
+     "skill": "Cull The Weak",
+     "slug": "cull-the-weak",
+     "supports": [
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Lightning Attunement",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Prolonged Duration I",
+      "Perpetual Charge"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Whirling Slash",
+     "slug": "whirling-slash",
+     "supports": [
+      "Rapid Attacks I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Twister",
+     "slug": "twister",
+     "supports": [
+      "Retreat I",
+      "Concentrated Area",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Upheaval I",
+      "Slow Potency"
+     ]
+    },
+    {
+     "skill": "Cull The Weak",
+     "slug": "cull-the-weak",
+     "supports": [
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Herald of Thunder",
+     "slug": "herald-of-thunder",
+     "supports": [
+      "Lightning Attunement",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Perpetual Charge",
+      "Heightened Charges"
+     ]
+    },
+    {
+     "skill": "Wild Protector",
+     "slug": "wild-protector",
+     "supports": [
+      "Brutality II",
+      "Overreach"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Elemental Army",
+      "Meat Shield I",
+      "Loyalty"
+     ]
+    },
+    {
+     "skill": "Discipline",
+     "slug": "discipline",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "Act 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Whirling Slash",
+     "slug": "whirling-slash",
+     "supports": [
+      "Rapid Attacks I",
+      "Rage I"
+     ]
+    },
+    {
+     "skill": "Twister",
+     "slug": "twister",
+     "supports": [
+      "Retreat II",
+      "Concentrated Area",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Upheaval I",
+      "Slow Potency"
+     ]
+    },
+    {
+     "skill": "Cull The Weak",
+     "slug": "cull-the-weak",
+     "supports": [
+      "Charge Profusion I"
+     ]
+    },
+    {
+     "skill": "Barrage",
+     "slug": "barrage",
+     "supports": [
+      "Perpetual Charge",
+      "Heightened Charges"
+     ]
+    },
+    {
+     "skill": "Wild Protector",
+     "slug": "wild-protector",
+     "supports": [
+      "Brutality II",
+      "Overreach",
+      "Elemental Army"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Brutality II",
+      "Rage I",
+      "Elemental Army"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Meat Shield II",
+      "Elemental Army",
+      "Loyalty"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Discipline",
+     "slug": "discipline",
+     "supports": [
+      "Upwelling I",
+      "Vitality I"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 4",
+   "lv": 34,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Upheaval I",
+      "Slow Potency"
+     ]
+    },
+    {
+     "skill": "Wild Protector",
+     "slug": "wild-protector",
+     "supports": [
+      "Feeding Frenzy II",
+      "Hulking Minions",
+      "Rage II"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Feeding Frenzy I",
+      "Rage II",
+      "Armour Demolisher II",
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Meat Shield II",
+      "Loyalty",
+      "Life Leech II"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Discipline",
+     "slug": "discipline",
+     "supports": [
+      "Upwelling I",
+      "Vitality I"
+     ]
+    },
+    {
+     "skill": "Ball Lightning",
+     "slug": "ball-lightning",
+     "supports": [
+      "Rapid Casting I",
+      "Mobility",
+      "Projectile Acceleration I"
+     ]
+    },
+    {
+     "skill": "Lightning Warp",
+     "slug": "lightning-warp",
+     "supports": [
+      "Magnified Area II",
+      "Persistent Ground II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Act 5 + Act 6",
+   "lv": 44,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Upheaval I",
+      "Slow Potency"
+     ]
+    },
+    {
+     "skill": "Wild Protector",
+     "slug": "wild-protector",
+     "supports": [
+      "Feeding Frenzy II",
+      "Hulking Minions",
+      "Rage III"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Feeding Frenzy II",
+      "Rage III",
+      "Armour Demolisher II",
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Meat Shield II",
+      "Loyalty",
+      "Life Leech II"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "skill": "Malice",
+     "slug": "malice",
+     "supports": [
+      "Upwelling I",
+      "Vitality I"
+     ]
+    },
+    {
+     "skill": "Ball Lightning",
+     "slug": "ball-lightning",
+     "supports": [
+      "Rapid Casting I",
+      "Mobility",
+      "Projectile Acceleration I"
+     ]
+    },
+    {
+     "skill": "Lightning Warp",
+     "slug": "lightning-warp",
+     "supports": [
+      "Magnified Area II",
+      "Prolonged Duration II",
+      "Persistent Ground II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Early Endgame",
+   "lv": 60,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Entangle",
+     "slug": "entangle",
+     "supports": [
+      "Upheaval I",
+      "Slow Potency",
+      "Magnified Area II",
+      "Blind I"
+     ]
+    },
+    {
+     "skill": "Wild Protector",
+     "slug": "wild-protector",
+     "supports": [
+      "Feeding Frenzy II",
+      "Hulking Minions",
+      "Rage III",
+      "Rapid Attacks II"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Feeding Frenzy II",
+      "Rage III",
+      "Armour Demolisher II",
+      "Rapid Attacks II",
+      "Minion Mastery"
+     ]
+    },
+    {
+     "skill": "Tame Beast",
+     "slug": "tame-beast",
+     "supports": [
+      "Meat Shield II",
+      "Loyalty",
+      "Rage III",
+      "Minion Mastery"
+     ]
+    },
+    {
+     "skill": "Skeletal Cleric",
+     "slug": "skeletal-cleric",
+     "supports": [
+      "Meat Shield II",
+      "Rapid Casting II",
+      "Last Gasp",
+      "Minion Mastery"
+     ]
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "supports": [
+      "Blind I",
+      "Pin I",
+      "Maim",
+      "Magnified Area II"
+     ]
+    },
+    {
+     "skill": "Malice",
+     "slug": "malice",
+     "supports": [
+      "Upwelling I",
+      "Healing Runes",
+      "Vitality I"
+     ]
+    },
+    {
+     "skill": "Ball Lightning",
+     "slug": "ball-lightning",
+     "supports": [
+      "Rapid Casting I",
+      "Mobility",
+      "Projectile Acceleration I"
+     ]
+    },
+    {
+     "skill": "Lightning Warp",
+     "slug": "lightning-warp",
+     "supports": [
+      "Magnified Area II",
+      "Prolonged Duration II",
+      "Persistent Ground II"
+     ]
+    },
+    {
+     "skill": "Voltaic Mark",
+     "slug": "voltaic-mark",
+     "supports": [
+      "Eternal Mark",
+      "Cooldown Recovery II",
+      "Mark For Death II",
+      "Second Wind III",
+      "Charged Mark"
+     ]
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "60505": "dex",
+  "28050": "int",
+  "63888": "int",
+  "35901": "int",
+  "42118": "dex",
+  "12890": "dex",
+  "2408": "dex",
+  "11825": "int",
+  "54984": "int",
+  "34015": "int",
+  "24287": "int",
+  "48116": "int",
+  "2582": "dex",
+  "27705": "dex",
+  "65009": "dex",
+  "29517": "dex",
+  "32701": "dex",
+  "21746": "dex",
+  "27500": "dex",
+  "24786": "int",
+  "30657": "dex",
+  "38463": "dex",
+  "17702": "dex",
+  "51048": "dex",
+  "34201": "dex",
+  "24922": "dex",
+  "18923": "dex",
+  "17118": "dex",
+  "20952": "dex",
+  "21280": "int"
+ }
+}

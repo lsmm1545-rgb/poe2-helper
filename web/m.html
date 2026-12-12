@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoE2 도우미</title>
+<style>
+body{margin:0;background:#0f0c09;color:#e8dcc4;font:16px/1.5 "Malgun Gothic",system-ui,sans-serif;padding:14px}
+h1{font-size:24px;margin:0;color:#e6c47e}
+.sub{color:#9a8c72;font-size:14px;margin:2px 0 12px}
+.box{background:#1a150f;border:1px solid #3a2f1e;border-radius:10px;padding:10px 12px;margin-bottom:10px}
+.box b{color:#c9a45c;display:block;font-size:13px;margin-bottom:3px}
+.warn{border-color:#8a3a2a;color:#ff8a70}
+.up{color:#7cbf6a}.down{color:#ff8a70}.mut{color:#9a8c72}
+img{max-width:100%;border-radius:8px}
+.stat{font-size:17px;letter-spacing:.3px}
+</style></head><body>
+<h1 id="name">연결 중...</h1><div class="sub" id="sub"></div>
+<div id="out"></div>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function tick(){
+  try{
+    const d=(await (await fetch('/api/zone')).json()).data, z=d.current, x=d.extra||{};
+    let st=null; try{ st=(await (await fetch('/api/char/stats')).json()).data; }catch(e){}
+    const i=z&&z.info||{};
+    document.getElementById('name').textContent = z?(z.local||(i.known?i.baseName:z.id)):'지역 대기 중';
+    const sub=[]; if(d.char&&d.char.name) sub.push(d.char.name+(d.char.level?' Lv'+d.char.level:''));
+    if(z){ if(i.known&&i.act) sub.push(i.isMap?'맵':i.act+'막'); sub.push('지역 레벨 '+z.level); }
+    if(x.timer&&x.timer.play) sub.push('⏱ '+x.timer.play+(x.timer.act?' · '+x.timer.act:''));
+    document.getElementById('sub').textContent=sub.join(' · ');
+    let h='';
+    if(x.warn&&x.warn.length) h+=`<div class="box warn"><b>⚠ 위험</b>${x.warn.map(w=>esc(w.msg)).join('<br>')}</div>`;
+    if(x.item) h+=`<div class="box"><b>방금 복사한 아이템</b><span class="${x.item.sev}">${esc(x.item.text)}</span>${x.item.sub?'<br>'+esc(x.item.sub):''}${x.item.name?'<br><span class="mut">'+esc(x.item.name)+'</span>':''}</div>`;
+    if(st&&st.stats){ const s=st.stats; h+=`<div class="box stat"><b>내 캐릭터 (빌드 기준)</b>화 ${Math.round(s.FireResist)}% · 냉 ${Math.round(s.ColdResist)}% · 번 ${Math.round(s.LightningResist)}% · 카 ${Math.round(s.ChaosResist)}%<br><span class="mut">힘 ${Math.round(s.Str)} · 민 ${Math.round(s.Dex)} · 지 ${Math.round(s.Int)}</span></div>`; }
+    if(z){
+      const rw=(i.rewards||[]); if(rw.length) h+=`<div class="box"><b>이 지역 퀘스트 보상</b>${rw.map(r=>`${d.done&&d.done[r.id]?'☑':'☐'} ${esc(r.statKo||(r.optionsKo||[]).join(' / ')||r.stat||'')} <span class="mut">${esc(r.info||'')}</span>`).join('<br>')}</div>`;
+      if(i.bosses&&i.bosses.length) h+=`<div class="box"><b>보스</b>${i.bosses.map(esc).join(', ')}</div>`;
+      if(z.image) h+=`<div class="box"><b>저장한 지도</b><img src="/zoneimg?key=${encodeURIComponent(z.key)}"></div>`;
+      if(i.monsters&&i.monsters.length) h+=`<div class="box"><b>몬스터</b><span class="mut">${i.monsters.slice(0,12).map(esc).join(', ')}</span></div>`;
+    }
+    document.getElementById('out').innerHTML=h;
+  }catch(e){ document.getElementById('name').textContent='도우미에 연결할 수 없습니다'; }
+}
+tick(); setInterval(tick, 2000);
+</script></body></html>
