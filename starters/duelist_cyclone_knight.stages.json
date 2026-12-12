@@ -42,7 +42,15 @@
      "slug": "infernal-cry",
      "supports": []
     }
-   ]
+   ],
+   "main": "Charged Slash",
+   "equip": {
+    "set1": {
+     "name": "Bastard Sword",
+     "kind": "two-hand-sword",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 2",
@@ -107,7 +115,15 @@
       "Encroaching Ground"
      ]
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "set1": {
+     "name": "Bastard Sword",
+     "kind": "two-hand-sword",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 3",
@@ -183,7 +199,15 @@
       "Brutality II"
      ]
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "set1": {
+     "name": "Bastard Sword",
+     "kind": "two-hand-sword",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Cyclone setup",
@@ -217,7 +241,15 @@
      "slug": "bloodied-blade",
      "supports": []
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "set1": {
+     "name": "Ultra Greatsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

@@ -54,7 +54,85 @@
       "Zenith I"
      ]
     }
-   ]
+   ],
+   "main": "Essence Drain",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Long Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Silk Slippers",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Jewelled Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Beaded Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Withered Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "set2": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Antler Focus",
+     "kind": "",
+     "unique": false
+    },
+    "mainHand": {
+     "name": "Chiming Staff",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 2",
@@ -99,7 +177,85 @@
      "slug": "unearth",
      "supports": []
     }
-   ]
+   ],
+   "main": "Essence Drain",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Long Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Silk Slippers",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Jewelled Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Beaded Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Withered Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "set2": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Antler Focus",
+     "kind": "",
+     "unique": false
+    },
+    "mainHand": {
+     "name": "Chiming Staff",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 3",
@@ -169,7 +325,85 @@
      "slug": "soul-extraction",
      "supports": []
     }
-   ]
+   ],
+   "main": "Essence Drain",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Long Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Silk Slippers",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Jewelled Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Beaded Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Withered Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "set2": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Antler Focus",
+     "kind": "",
+     "unique": false
+    },
+    "mainHand": {
+     "name": "Chiming Staff",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 4 - Endgame",
@@ -226,7 +460,85 @@
      "slug": "soul-extraction",
      "supports": []
     }
-   ]
+   ],
+   "main": "Essence Drain",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Long Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Silk Slippers",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Jewelled Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Beaded Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Withered Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "set2": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Antler Focus",
+     "kind": "",
+     "unique": false
+    },
+    "mainHand": {
+     "name": "Chiming Staff",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ENDGAME (FULL LIFE)",
@@ -317,7 +629,90 @@
       "Prolonged Duration II"
      ]
     }
-   ]
+   ],
+   "main": "Essence Drain",
+   "equip": {
+    "amulet": {
+     "name": "Solar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Ingenuity",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Sacramental Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Dunerunner Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Nascent Hope",
+     "kind": "utilityflask",
+     "unique": true
+    },
+    "charm2": {
+     "name": "The Fall of the Axe",
+     "kind": "utilityflask",
+     "unique": true
+    },
+    "charm3": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gold Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Atziri's Disdain",
+     "kind": "helmet",
+     "unique": true
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Withered Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "set2": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Tasalian Focus",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

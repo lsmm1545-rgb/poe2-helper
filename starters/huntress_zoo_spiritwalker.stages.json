@@ -31,7 +31,75 @@
      "slug": "cull-the-weak",
      "supports": []
     }
-   ]
+   ],
+   "main": "Spear Throw",
+   "equip": {
+    "amulet": {
+     "name": "Crimson Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Quilted Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Rawhide Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Lesser Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Lesser Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Suede Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Shabby Hood",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Hardwood Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Wooden Buckler",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 1",
@@ -85,7 +153,80 @@
       "Perpetual Charge"
      ]
     }
-   ]
+   ],
+   "main": "Whirling Slash",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Quilted Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Laced Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Lesser Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Lesser Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Firm Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Shabby Hood",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Hunting Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Hardwood Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Wooden Buckler",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -169,7 +310,85 @@
      "slug": "discipline",
      "supports": []
     }
-   ]
+   ],
+   "main": "Tame Beast",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Quilted Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Laced Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Lesser Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Lesser Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Firm Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Shabby Hood",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "War Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Hardwood Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Stoic Sceptre",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -258,7 +477,85 @@
       "Vitality I"
      ]
     }
-   ]
+   ],
+   "main": "Tame Beast",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Studded Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Lesser Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Lesser Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Lace Hood",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Forked Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Hardwood Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Stoic Sceptre",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4",
@@ -333,7 +630,80 @@
       "Persistent Ground II"
      ]
     }
-   ]
+   ],
+   "main": "Tame Beast",
+   "equip": {
+    "amulet": {
+     "name": "Solar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Studded Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Lesser Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Lesser Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Lace Hood",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Forked Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Stoic Sceptre",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 5 + Act 6",
@@ -409,7 +779,80 @@
       "Persistent Ground II"
      ]
     }
-   ]
+   ],
+   "main": "Tame Beast",
+   "equip": {
+    "amulet": {
+     "name": "Solar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Studded Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Lesser Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Lesser Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Lace Hood",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Branched Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Omen Sceptre",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Early Endgame",
@@ -515,7 +958,80 @@
       "Charged Mark"
      ]
     }
-   ]
+   ],
+   "main": "Tame Beast",
+   "equip": {
+    "amulet": {
+     "name": "Solar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Slipstrike Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Runeforged Cinched Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Lesser Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Lesser Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Antidote Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Staunching Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Polished Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Freebooter Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Guardian Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Omen Sceptre",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

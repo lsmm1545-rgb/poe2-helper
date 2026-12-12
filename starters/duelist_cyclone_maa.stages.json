@@ -48,7 +48,75 @@
      "slug": "parry-2",
      "supports": []
     }
-   ]
+   ],
+   "main": "Bloodied Blade",
+   "equip": {
+    "amulet": {
+     "name": "Azure Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Rusted Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Padded Leggings",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Medium Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Brimmed Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Corroded Longsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "set2": {
+     "name": "Glass Shank",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Lvl 23-46",
@@ -91,7 +159,75 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "amulet": {
+     "name": "Azure Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Rusted Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Padded Leggings",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Medium Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Brimmed Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Corroded Longsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "set2": {
+     "name": "Glass Shank",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Lvl 46-65",
@@ -159,7 +295,75 @@
       "Charge Profusion I"
      ]
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "amulet": {
+     "name": "Azure Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Rusted Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Padded Leggings",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Medium Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Brimmed Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Corroded Longsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "set2": {
+     "name": "Glass Shank",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

@@ -28,7 +28,60 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Lightning Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hermit Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Frayed Shoes",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Hewn Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Crude Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Broadhead Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -74,7 +127,55 @@
       "Deadly Poison I"
      ]
     }
-   ]
+   ],
+   "main": "Poisonburst Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hermit Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Frayed Shoes",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Hewn Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Recurve Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -129,7 +230,55 @@
      "slug": "herald-of-plague",
      "supports": []
     }
-   ]
+   ],
+   "main": "Poisonburst Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hermit Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Hunting Shoes",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Hewn Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Zealot Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4+",
@@ -193,7 +342,55 @@
       "Maim"
      ]
     }
-   ]
+   ],
+   "main": "Poisonburst Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hermit Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Treerunner Shoes",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Hewn Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Tribal Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Early Endgame",
@@ -281,7 +478,85 @@
       "Clarity I"
      ]
     }
-   ]
+   ],
+   "main": "Poisonburst Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Lunar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Ryslatha's Coil",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Sleek Jacket",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Bladed Shoes",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sanguis Heroum",
+     "kind": "utilityflask",
+     "unique": true
+    },
+    "charm2": {
+     "name": "Golden Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm3": {
+     "name": "Nascent Hope",
+     "kind": "utilityflask",
+     "unique": true
+    },
+    "gloves": {
+     "name": "Grand Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Kamasan Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Warmonger Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Slivertongue",
+     "kind": "bow",
+     "unique": true
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

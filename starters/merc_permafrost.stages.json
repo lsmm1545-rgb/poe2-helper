@@ -41,7 +41,30 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Fragmentation Rounds",
+   "equip": {
+    "boots": {
+     "name": "Rawhide Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Sturdy Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -98,7 +121,35 @@
      "slug": "freezing-mark",
      "supports": []
     }
-   ]
+   ],
+   "main": "Fragmentation Rounds",
+   "equip": {
+    "boots": {
+     "name": "Rawhide Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Varnished Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -170,7 +221,35 @@
       "Eternal Mark"
      ]
     }
-   ]
+   ],
+   "main": "Fragmentation Rounds",
+   "equip": {
+    "boots": {
+     "name": "Rawhide Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Construct Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4",
@@ -244,7 +323,45 @@
       "Eternal Mark"
      ]
     }
-   ]
+   ],
+   "main": "Fragmentation Rounds",
+   "equip": {
+    "body": {
+     "name": "Juggernaut Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Rawhide Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Commander Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Construct Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 5+6",
@@ -344,7 +461,45 @@
       "Precision I"
      ]
     }
-   ]
+   ],
+   "main": "Fragmentation Rounds",
+   "equip": {
+    "body": {
+     "name": "Juggernaut Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Rawhide Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Commander Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Construct Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Maps",
@@ -449,7 +604,20 @@
       "Precision I"
      ]
     }
-   ]
+   ],
+   "main": "Fragmentation Rounds",
+   "equip": {
+    "leftRing": {
+     "name": "Unset Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Desolate Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

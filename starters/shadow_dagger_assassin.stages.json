@@ -50,7 +50,65 @@
      "slug": "pestilent-volley",
      "supports": []
     }
-   ]
+   ],
+   "main": "Viper Strike",
+   "equip": {
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "boots": {
+     "name": "Rough Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Rusted Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Crone Knife",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Crone Knife",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Level 14-51 (Act 2, 3, 4)",
@@ -112,7 +170,80 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Viper Strike",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Threaded Shoes",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Linen Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Hooded Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Skinning Knife",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Skinning Knife",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Level 52-65 (Act 5, 6)",
@@ -174,7 +305,80 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Viper Strike",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Threaded Shoes",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Linen Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Hooded Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Skinning Knife",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Skinning Knife",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

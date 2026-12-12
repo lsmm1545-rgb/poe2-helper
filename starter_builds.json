@@ -446,18 +446,18 @@
      "lv": 13,
      "stage": "ACT 2",
      "skills": [
+      "Cyclone",
       "Charged Slash",
-      "Sand Scour",
-      "Cyclone"
+      "Sand Scour"
      ]
     },
     {
      "lv": 24,
      "stage": "ACT 3",
      "skills": [
+      "Cyclone",
       "Charged Slash",
-      "Sand Scour",
-      "Cyclone"
+      "Sand Scour"
      ]
     },
     {
@@ -477,7 +477,7 @@
     },
     {
      "name": "Cyclone",
-     "lv": 37
+     "lv": 13
     }
    ],
    "ascOrder": [
@@ -1561,17 +1561,17 @@
      "lv": 1,
      "stage": "lvl 1-5",
      "skills": [
+      "Freezing Trap",
       "Shrapnel Trap",
-      "Viper Strike",
-      "Freezing Trap"
+      "Viper Strike"
      ]
     },
     {
      "lv": 6,
      "stage": "lvl  6-14",
      "skills": [
-      "Shrapnel Trap",
       "Freezing Trap",
+      "Shrapnel Trap",
       "Concussive Trap"
      ]
     },
@@ -1579,8 +1579,8 @@
      "lv": 15,
      "stage": "lvl  15-30",
      "skills": [
-      "Shrapnel Trap",
       "Freezing Trap",
+      "Shrapnel Trap",
       "Concussive Trap"
      ]
     },
@@ -1588,8 +1588,8 @@
      "lv": 31,
      "stage": "lvl  31-51",
      "skills": [
-      "Shrapnel Trap",
       "Freezing Trap",
+      "Shrapnel Trap",
       "Concussive Trap"
      ]
     },
@@ -1597,16 +1597,20 @@
      "lv": 52,
      "stage": "lvl  52+",
      "skills": [
-      "Shrapnel Trap",
       "Cluster Trap",
+      "Shrapnel Trap",
       "Freezing Trap"
      ]
     }
    ],
    "levelingSkills": [
     {
-     "name": "Shrapnel Trap",
+     "name": "Freezing Trap",
      "lv": 1
+    },
+    {
+     "name": "Cluster Trap",
+     "lv": 52
     }
    ],
    "ascOrder": [

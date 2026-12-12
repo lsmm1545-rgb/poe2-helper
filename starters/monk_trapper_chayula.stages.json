@@ -51,7 +51,20 @@
      "slug": "scrap-collector",
      "supports": []
     }
-   ]
+   ],
+   "main": "Shroud",
+   "equip": {
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "set2": {
+     "name": "Glass Shank",
+     "kind": "dagger",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "14-40",
@@ -133,7 +146,20 @@
      "slug": "ghost-dance",
      "supports": []
     }
-   ]
+   ],
+   "main": "Shroud",
+   "equip": {
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "set2": {
+     "name": "Glass Shank",
+     "kind": "dagger",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "41 (Null Trap Pivot)",
@@ -203,7 +229,20 @@
       "Prolonged Duration I"
      ]
     }
-   ]
+   ],
+   "main": "Null Trap",
+   "equip": {
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "set2": {
+     "name": "Glass Shank",
+     "kind": "dagger",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "60+ (3 Ascendancy/Flames Pivot)",
@@ -294,7 +333,20 @@
       "Prolonged Duration II"
      ]
     }
-   ]
+   ],
+   "main": "Null Trap",
+   "equip": {
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "set2": {
+     "name": "Glass Shank",
+     "kind": "dagger",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

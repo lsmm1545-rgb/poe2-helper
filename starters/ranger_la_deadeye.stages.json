@@ -51,7 +51,65 @@
       "Chain I"
      ]
     }
-   ]
+   ],
+   "main": "Lightning Arrow",
+   "equip": {
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "boots": {
+     "name": "Straw Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Face Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Warden Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Fire Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl 15-27",
@@ -110,7 +168,75 @@
       "Chain I"
      ]
     }
-   ]
+   ],
+   "main": "Lightning Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Straw Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Giant Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Giant Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Face Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Recurve Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Fire Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl 28-40",
@@ -173,7 +299,75 @@
       "Prolonged Duration I"
      ]
     }
-   ]
+   ],
+   "main": "Lightning Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hunting Coat",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Straw Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Colossal Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Colossal Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Felt Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Dualstring Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Fire Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl 40-52",
@@ -238,7 +432,75 @@
       "Cooldown Recovery I"
      ]
     }
-   ]
+   ],
+   "main": "Lightning Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Mail Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hunting Coat",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Straw Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Felt Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Artillery Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Fire Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl 53+",
@@ -312,7 +574,75 @@
       "Cooldown Recovery I"
      ]
     }
-   ]
+   ],
+   "main": "Lightning Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Mail Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hunting Coat",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Straw Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Transcendent Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Transcendent Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Felt Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Artillery Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Primed Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

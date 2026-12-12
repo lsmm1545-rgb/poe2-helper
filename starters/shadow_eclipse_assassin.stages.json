@@ -48,7 +48,65 @@
      "slug": "herald-of-thunder",
      "supports": []
     }
-   ]
+   ],
+   "main": "Blade of Night",
+   "equip": {
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Pelt Mantle",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Iron Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Wicker Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Simple Dagger",
+     "kind": "dagger",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Simple Dagger",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 2",
@@ -102,7 +160,75 @@
       "Elemental Armament I"
      ]
     }
-   ]
+   ],
+   "main": "Blade of Night",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Shaman Mantle",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Trimmed Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Colossal Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Colossal Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Aged Cuffs",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Spired Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Moon Dagger",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Moon Dagger",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 3",
@@ -159,7 +285,75 @@
      "slug": "duplicity",
      "supports": []
     }
-   ]
+   ],
+   "main": "Blade of Night",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Knight Armour",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Covered Sabatons",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Plate Gauntlets",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Closed Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Obsidian Dagger",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Obsidian Dagger",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 4 & Beyond",
@@ -223,7 +417,75 @@
      "slug": "eclipse",
      "supports": []
     }
-   ]
+   ],
+   "main": "Blade of Night",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Knight Armour",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Covered Sabatons",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Plate Gauntlets",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Closed Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Obsidian Dagger",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Obsidian Dagger",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Early Endgame",
@@ -287,7 +549,75 @@
      "slug": "eclipse",
      "supports": []
     }
-   ]
+   ],
+   "main": "Blade of Night",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Knight Armour",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Covered Sabatons",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Plate Gauntlets",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Closed Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Obsidian Dagger",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Obsidian Dagger",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

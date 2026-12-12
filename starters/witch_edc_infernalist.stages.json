@@ -56,7 +56,70 @@
       "Overabundance I"
      ]
     }
-   ]
+   ],
+   "main": "Essence Drain",
+   "equip": {
+    "amulet": {
+     "name": "Azure Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Golden Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Straw Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Rope Cuffs",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Twig Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Lazuli Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Withered Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Lazuli Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 2",
@@ -115,7 +178,75 @@
      "slug": "demon-form",
      "supports": []
     }
-   ]
+   ],
+   "main": "Essence Drain",
+   "equip": {
+    "amulet": {
+     "name": "Azure Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Silk Slippers",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Jewelled Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Wicker Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Withered Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 4-6",
@@ -191,7 +322,75 @@
      "slug": "soul-extraction",
      "supports": []
     }
-   ]
+   ],
+   "main": "Essence Drain",
+   "equip": {
+    "amulet": {
+     "name": "Azure Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Silk Slippers",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Jewelled Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Gold Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Withered Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

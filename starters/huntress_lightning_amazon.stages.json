@@ -62,7 +62,30 @@
      "slug": "disengage",
      "supports": []
     }
-   ]
+   ],
+   "main": "Lightning Spear",
+   "equip": {
+    "boots": {
+     "name": "Laced Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "set1": {
+     "name": "Hunting Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Changeling Talisman",
+     "kind": "talisman",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "A2",
@@ -132,7 +155,40 @@
      "slug": "disengage",
      "supports": []
     }
-   ]
+   ],
+   "main": "Lightning Spear",
+   "equip": {
+    "boots": {
+     "name": "Laced Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Forked Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Changeling Talisman",
+     "kind": "talisman",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "A3",
@@ -211,7 +267,40 @@
      "slug": "disengage",
      "supports": []
     }
-   ]
+   ],
+   "main": "Lightning Spear",
+   "equip": {
+    "boots": {
+     "name": "Laced Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Broad Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Changeling Talisman",
+     "kind": "talisman",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "A4",
@@ -291,7 +380,50 @@
      "slug": "disengage",
      "supports": []
     }
-   ]
+   ],
+   "main": "Lightning Spear",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "body": {
+     "name": "Clandestine Jacket",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Laced Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Seaglass Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Changeling Talisman",
+     "kind": "talisman",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Interlude",
@@ -371,7 +503,55 @@
      "slug": "disengage",
      "supports": []
     }
-   ]
+   ],
+   "main": "Lightning Spear",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "body": {
+     "name": "Clandestine Jacket",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Laced Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Seaglass Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Changeling Talisman",
+     "kind": "talisman",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "mainHand": {
+     "name": "Changeling Talisman",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Early Mapping",
@@ -460,7 +640,50 @@
       "Precision II"
      ]
     }
-   ]
+   ],
+   "main": "Lightning Spear",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "body": {
+     "name": "Enfolding Dawn",
+     "kind": "body-armour",
+     "unique": true
+    },
+    "boots": {
+     "name": "Laced Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Torn Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Akoyan Spear",
+     "kind": "spear",
+     "unique": false
+    },
+    "set2": {
+     "name": "Amor Mandragora",
+     "kind": "talisman",
+     "unique": true
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

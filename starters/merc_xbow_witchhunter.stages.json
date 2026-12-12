@@ -55,7 +55,65 @@
      "slug": "sorcery-ward",
      "supports": []
     }
-   ]
+   ],
+   "main": "Shockburst Rounds",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Rough Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Soldier Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Sturdy Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Sturdy Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -115,7 +173,65 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Shockburst Rounds",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Rough Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Soldier Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Alloy Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Alloy Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -178,7 +294,70 @@
       "Magnified Area II"
      ]
     }
-   ]
+   ],
+   "main": "Shockburst Rounds",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Rough Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Silver Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Soldier Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Construct Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Construct Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4-6",
@@ -244,7 +423,70 @@
       "Magnified Area II"
      ]
     }
-   ]
+   ],
+   "main": "Shockburst Rounds",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Rough Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Silver Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Feathered Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Soldier Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Bleak Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Bleak Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Early Maps",
@@ -338,7 +580,80 @@
       "Fire Mastery"
      ]
     }
-   ]
+   ],
+   "main": "Shockburst Rounds",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Darkness Enthroned (gloves)",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Corsair Coat",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Drakeskin Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Silver Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm3": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Leopold's Applause",
+     "kind": "gloves",
+     "unique": true
+    },
+    "helmet": {
+     "name": "Freebooter Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Desolate Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Desolate Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

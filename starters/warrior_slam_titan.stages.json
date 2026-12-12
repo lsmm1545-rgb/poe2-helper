@@ -54,7 +54,55 @@
       "Mark Of Siphoning"
      ]
     }
-   ]
+   ],
+   "main": "Mace Strike",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Heavy Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Glorious Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Vaal Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Vaal Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Rusted Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Felled Greatclub",
+     "kind": "two-hand-mace",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -125,7 +173,55 @@
       "Mark Of Siphoning"
      ]
     }
-   ]
+   ],
+   "main": "Mace Strike",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Heavy Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Glorious Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Vaal Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Vaal Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Rusted Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Studded Greatclub",
+     "kind": "two-hand-mace",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -212,7 +308,55 @@
       "Mark Of Siphoning"
      ]
     }
-   ]
+   ],
+   "main": "Stampede",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Heavy Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Glorious Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Vaal Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Vaal Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Rusted Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Temple Maul",
+     "kind": "two-hand-mace",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4+",
@@ -312,7 +456,55 @@
      "slug": "scavenged-plating",
      "supports": []
     }
-   ]
+   ],
+   "main": "Stampede",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Heavy Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Glorious Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Vaal Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Vaal Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Rusted Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Snakewood Greathammer",
+     "kind": "two-hand-mace",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Early Endgame",
@@ -415,7 +607,75 @@
       "Close Combat II"
      ]
     }
-   ]
+   ],
+   "main": "Stampede",
+   "equip": {
+    "amulet": {
+     "name": "Jade Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Ornate Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Bulwark Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "For Utopia",
+     "kind": "utilityflask",
+     "unique": true
+    },
+    "charm2": {
+     "name": "Silver Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm3": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Vaal Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Paragon Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Massive Greathammer",
+     "kind": "two-hand-mace",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

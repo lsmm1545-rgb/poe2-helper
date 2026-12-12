@@ -51,7 +51,70 @@
       "Controlled Destruction"
      ]
     }
-   ]
+   ],
+   "main": "Entangle",
+   "equip": {
+    "amulet": {
+     "name": "Azure Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Linen Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Pelt Mantle",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Padded Leggings",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Rope Cuffs",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Horned Crown",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Voltaic Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -98,7 +161,75 @@
       "Shock"
      ]
     }
-   ]
+   ],
+   "main": "Entangle",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Shaman Mantle",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Secured Leggings",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Colossal Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Colossal Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Aged Cuffs",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Martyr Crown",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Pearl Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Voltaic Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Pearl Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -138,7 +269,75 @@
       "Shock"
      ]
     }
-   ]
+   ],
+   "main": "Entangle",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Sacrificial Mantle",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Pelt Leggings",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Goldcast Cuffs",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Heavy Crown",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Pearl Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Voltaic Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Pearl Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4+",
@@ -198,7 +397,75 @@
       "Magnified Area II"
      ]
     }
-   ]
+   ],
+   "main": "Entangle",
+   "equip": {
+    "amulet": {
+     "name": "Lunar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Heartcarver Mantle",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Bastion Sabatons",
+     "kind": "boots",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm3": {
+     "name": "Staunching Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Ornate Cuffs",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Inquisitor Crown",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Bone Wand",
+     "kind": "wand",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Cultist Focus",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

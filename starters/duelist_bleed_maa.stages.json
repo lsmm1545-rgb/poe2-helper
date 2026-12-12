@@ -56,7 +56,55 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Bloodied Blade",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Iron Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Soldier Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Blessed Claymore",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -121,7 +169,55 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Steel Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Trimmed Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bolstered Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Spired Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Rippled Greatsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -211,7 +307,55 @@
       "Prolonged Duration I"
      ]
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Full Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Stone Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Moulded Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Elite Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Stone Greatsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4",
@@ -309,7 +453,60 @@
       "Fist Of War II"
      ]
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Juggernaut Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Reefsteel Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Detailed Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Commander Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Keen Greatsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "set2": {
+     "name": "Obsidian Greatsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

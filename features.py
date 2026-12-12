@@ -1317,11 +1317,61 @@ def _guide_stages(plan):
         i = info.get(n) or {}
         proper = i.get("name") or n
         return {"name": proper, "ko": _skill_ko(proper), "color": i.get("color") or "w", "known": bool(i.get("found"))}
+    items = sorted({it["name"] for s_ in st for it in (s_.get("equip") or {}).values()})
+    konames.want([n for n in items if not gamedata.name_ko(n)])
+    kind = plan.get("kind")
+    if not kind and plan.get("starter"):
+        try:
+            kind = _starter(plan["starter"].get("id")).get("kind")
+        except Exception:
+            kind = None
+
+    def want(slot, it):                 # by item class when there is advice for it, else by slot (set1 -> set, leftRing -> ring)
+        ik = (it.get("kind") or "").replace("-", "")
+        w = SLOT_WANT.get(ik) or SLOT_WANT.get(slot.rstrip("0123456789").replace("left", "").replace("right", "").lower()) or {}
+        return w.get(kind or "attack") or w.get("*")
     out = []
     for s_ in st:
+        main = s_.get("main")
+        main = (info.get(main) or {}).get("name") or main
+        eq = {slot: dict(it, ko=gamedata.name_ko(it["name"]) or konames.get(it["name"]) or it["name"], want=want(slot, it))
+              for slot, it in (s_.get("equip") or {}).items()}
         out.append({"stage": _stage_ko(s_["stage"]), "stageEn": s_["stage"], "lv": s_["lv"], "final": s_.get("final", False),
+                    "main": main, "equip": eq,
                     "gems": [dict(gem(g["skill"]), supports=[gem(x) for x in g["supports"]]) for g in s_["gems"]]})
     return out
+
+
+# What to look for on each slot when the guide names only the base item (general advice by build kind).
+_RES = "원소 저항(불·냉기·번개 각각 75%가 최대)"
+SLOT_WANT = {
+    "set": {"attack": "물리 피해 % · 추가 물리 피해 · 공격 속도 · 치명타 확률 (무기는 피해가 제일 중요)",
+            "spell": "스킬 젬 레벨 +1 · 주문 피해 % · 시전 속도 (스킬 레벨이 제일 중요)",
+            "minion": "소환수 스킬 젬 레벨 +1 · 정신력(Spirit) · 소환수 피해 %",
+            "*": "주력 스킬 피해를 올리는 옵션 (물리/원소 피해, 스킬 레벨)"},
+    "mainhand": {"*": "주력 스킬 피해를 올리는 옵션 (무기 피해 또는 스킬 젬 레벨)"},
+    "offhand": {"*": "방패: 방어도·막기 + 생명력 · 집중구/화살통: 스킬 피해 옵션"},
+    "helmet": {"*": "최대 생명력 · " + _RES + " · 방어도/회피/에너지 보호막"},
+    "body": {"*": "최대 생명력 · 방어도/회피/에너지 보호막 % · " + _RES},
+    "gloves": {"attack": "최대 생명력 · " + _RES + " · 공격 속도 · 추가 물리 피해",
+               "*": "최대 생명력 · " + _RES + " · 방어 옵션"},
+    "boots": {"*": "이동 속도 (가장 중요, 30%면 좋음) · 최대 생명력 · " + _RES},
+    "belt": {"*": "최대 생명력 · " + _RES + " · 플라스크 회복/충전"},
+    "amulet": {"attack": "능력치(힘·민첩·지능) · 최대 생명력 · 명중 · 치명타",
+               "spell": "능력치 · 최대 생명력 · 스킬 젬 레벨 +1(좋은 것) · 마나 재생",
+               "*": "능력치(힘·민첩·지능) · 최대 생명력 · " + _RES},
+    "ring": {"attack": "최대 생명력 · " + _RES + " · 추가 물리 피해 · 명중 · 능력치",
+             "*": "최대 생명력 · " + _RES + " · 마나 · 능력치"},
+    "traptool": {"*": "덫 스킬 젬 레벨 +1 · 덫 피해 % · 덫 투척 속도·재사용 대기시간 회복 (스킬 레벨이 제일 중요)"},
+    "bow": {"*": "물리 피해 % · 추가 원소/물리 피해 · 공격 속도 · 치명타 · 활 스킬 젬 레벨 +1"},
+    "crossbow": {"*": "물리 피해 % · 추가 피해 · 공격 속도 · 재장전 속도 · 석궁 스킬 젬 레벨 +1"},
+    "quiver": {"*": "추가 피해 · 공격 속도 · 생명력 · 투사체 속도"},
+    "shield": {"*": "막기 확률 · 방어도/회피 · 최대 생명력 · " + _RES},
+    "buckler": {"*": "막기 확률 · 회피 · 최대 생명력 · " + _RES},
+    "focus": {"*": "에너지 보호막 · 주문 피해 % · 시전 속도 · " + _RES},
+    "flask": {"*": "생명력/마나 플라스크는 레벨에 맞게 더 큰 것으로 교체 · 회복 속도·충전 옵션"},
+    "charm": {"*": "부적: 자주 당하는 상태 이상(동결·감전·출혈 등)을 막는 것 (액트 2 보상 이후 칸이 생김)"},
+}
 
 
 def guide_view(req):
@@ -1355,7 +1405,11 @@ def guide_view(req):
              for s_ in raw_steps]
     st = plan.get("starter") or {}
     asc_name = plan.get("ascendancy")
-    return {"plan": True, "level": CTX["char"].get("level"), "char": CTX["char"].get("name"),
+    try:
+        gear_note = _starter(st["id"]).get("gear") if st.get("id") else None
+    except Exception:
+        gear_note = None
+    return {"plan": True, "gearNote": gear_note, "level": CTX["char"].get("level"), "char": CTX["char"].get("name"),
             "className": plan.get("className"), "classKo": CLASS_KO.get(plan.get("className"), plan.get("className")),
             "ascendancy": asc_name, "ascendancyKo": konames.get(asc_name) or asc_name, "treeVersion": plan.get("treeVersion"),
             "name": st.get("name") or _skill_ko(plan.get("skill") or ""), "by": st.get("by"), "url": st.get("url"),

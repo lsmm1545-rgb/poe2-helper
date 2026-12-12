@@ -97,7 +97,75 @@
      "slug": "eclipse",
      "supports": []
     }
-   ]
+   ],
+   "main": "Viper Strike",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Chain Mail",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Mail Sabatons",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Medium Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Medium Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Brimmed Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Crone Knife",
+     "kind": "dagger",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Crone Knife",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

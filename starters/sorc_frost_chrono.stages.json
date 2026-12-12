@@ -56,7 +56,70 @@
       "Zenith I"
      ]
     }
-   ]
+   ],
+   "main": "Volcano",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Laced Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Transcendent Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stitched Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Vermeil Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Pearl Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -117,7 +180,70 @@
       "Prolonged Duration I"
      ]
     }
-   ]
+   ],
+   "main": "Ice Nova",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Laced Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Transcendent Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stitched Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Vermeil Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Pearl Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3 to Act 6",
@@ -187,7 +313,70 @@
       "Magnified Area II"
      ]
     }
-   ]
+   ],
+   "main": "Frost Wall",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Laced Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Transcendent Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stitched Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Vermeil Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Pearl Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Early maps",
@@ -277,7 +466,70 @@
      "slug": "shroud",
      "supports": []
     }
-   ]
+   ],
+   "main": "Frost Wall",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Hexer's Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Laced Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Transcendent Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stitched Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Vermeil Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Pearl Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

@@ -63,7 +63,60 @@
      "slug": "whispers-of-the-damned",
      "supports": []
     }
-   ]
+   ],
+   "main": "Sword Slash",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Wide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Iron Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Soldier Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Blessed Claymore",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "set2": {
+     "name": "Leather Buckler",
+     "kind": "buckler",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Level 23 - Maps (Swords)",
@@ -152,7 +205,70 @@
      "slug": "companion-0",
      "supports": []
     }
-   ]
+   ],
+   "main": "Cyclone",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Vaal Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Birth of Fury",
+     "kind": "boots",
+     "unique": true
+    },
+    "charm1": {
+     "name": "Silver Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm3": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Moulded Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Warrior Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Stone Greatsword",
+     "kind": "two-hand-sword",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

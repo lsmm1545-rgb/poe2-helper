@@ -39,7 +39,80 @@
      "slug": "electrocuting-arrow",
      "supports": []
     }
-   ]
+   ],
+   "main": "Lightning Arrow",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Leather Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Felt Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Warden Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Changeling Talisman",
+     "kind": "talisman",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Broadhead Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "15-21/act 2",
@@ -89,7 +162,80 @@
       "Freeze"
      ]
     }
-   ]
+   ],
+   "main": "Ice Shot",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Leather Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Giant Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Felt Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Recurve Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Changeling Talisman",
+     "kind": "talisman",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Broadhead Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl 22-30",
@@ -148,7 +294,75 @@
      "slug": "frost-bomb",
      "supports": []
     }
-   ]
+   ],
+   "main": "Ice Shot",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Leather Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Giant Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Felt Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Recurve Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Broadhead Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl 31-41",
@@ -218,7 +432,75 @@
      "slug": "combat-frenzy",
      "supports": []
     }
-   ]
+   ],
+   "main": "Ice Shot",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Corsair Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Woven Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Cultist Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Broadhead Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl 42-59",
@@ -303,7 +585,75 @@
       "Rapid Attacks II"
      ]
     }
-   ]
+   ],
+   "main": "Ice Shot",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Corsair Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Felt Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Artillery Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Primed Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl 60+",
@@ -388,7 +738,75 @@
       "Rapid Attacks II"
      ]
     }
-   ]
+   ],
+   "main": "Ice Shot",
+   "equip": {
+    "amulet": {
+     "name": "Lapis Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Corsair Vest",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Bound Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Felt Cap",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Artillery Bow",
+     "kind": "bow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Primed Quiver",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

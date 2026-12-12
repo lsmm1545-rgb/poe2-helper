@@ -61,7 +61,75 @@
       "Swift Affliction I"
      ]
     }
-   ]
+   ],
+   "main": "Spark",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Birthright Buckle",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Elementalist Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Luminous Pace",
+     "kind": "boots",
+     "unique": true
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Pauascale Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Jungle Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Glowswarm",
+     "kind": "ring",
+     "unique": true
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -122,7 +190,75 @@
      "slug": "mana-tempest",
      "supports": []
     }
-   ]
+   ],
+   "main": "Ember Fusillade",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Birthright Buckle",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Elementalist Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Luminous Pace",
+     "kind": "boots",
+     "unique": true
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Pauascale Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Jungle Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Glowswarm",
+     "kind": "ring",
+     "unique": true
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -190,7 +326,75 @@
      "slug": "arctic-armour",
      "supports": []
     }
-   ]
+   ],
+   "main": "Ember Fusillade",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Birthright Buckle",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Elementalist Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Dunerunner Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Pauascale Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Jungle Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Glowswarm",
+     "kind": "ring",
+     "unique": true
+    }
+   }
   },
   {
    "stage": "Act 4",
@@ -259,7 +463,75 @@
      "slug": "arctic-armour",
      "supports": []
     }
-   ]
+   ],
+   "main": "Ember Fusillade",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Birthright Buckle",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Elementalist Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Dunerunner Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Pauascale Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Jungle Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Glowswarm",
+     "kind": "ring",
+     "unique": true
+    }
+   }
   },
   {
    "stage": "Act 5",
@@ -338,7 +610,75 @@
       "Deliberation"
      ]
     }
-   ]
+   ],
+   "main": "Ember Fusillade",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Birthright Buckle",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Elementalist Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Dunerunner Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Pauascale Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Jungle Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Glowswarm",
+     "kind": "ring",
+     "unique": true
+    }
+   }
   },
   {
    "stage": "Act 6",
@@ -427,7 +767,75 @@
       "Deliberation"
      ]
     }
-   ]
+   ],
+   "main": "Ember Fusillade",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Birthright Buckle",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Elementalist Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Dunerunner Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Pauascale Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Jungle Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Glowswarm",
+     "kind": "ring",
+     "unique": true
+    }
+   }
   },
   {
    "stage": "Endgame - Spark Swap",
@@ -517,7 +925,80 @@
       "Deliberation"
      ]
     }
-   ]
+   ],
+   "main": "Spark",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Birthright Buckle",
+     "kind": "belt",
+     "unique": true
+    },
+    "body": {
+     "name": "Elementalist Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Dunerunner Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Pauascale Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Jungle Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "set2": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Glowswarm",
+     "kind": "ring",
+     "unique": true
+    }
+   }
   },
   {
    "stage": "Endgame - CoA Comet",
@@ -618,7 +1099,85 @@
       "Boundless Energy II"
      ]
     }
-   ]
+   ],
+   "main": "Spark",
+   "equip": {
+    "amulet": {
+     "name": "Yoke of Suffering",
+     "kind": "amulet",
+     "unique": true
+    },
+    "belt": {
+     "name": "Fine Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Elementalist Robe",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Dunerunner Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm3": {
+     "name": "The Black Cat",
+     "kind": "utilityflask",
+     "unique": true
+    },
+    "gloves": {
+     "name": "Pauascale Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Jungle Tiara",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Call of the Brotherhood",
+     "kind": "ring",
+     "unique": true
+    },
+    "set1": {
+     "name": "Gelid Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "set2": {
+     "name": "Chiming Staff",
+     "kind": "staff",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ventor's Gamble",
+     "kind": "ring",
+     "unique": true
+    }
+   }
   }
  ],
  "attr": {

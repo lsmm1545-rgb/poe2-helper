@@ -87,7 +87,75 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Skeletal Arsonist",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Enfolding Dawn",
+     "kind": "body-armour",
+     "unique": true
+    },
+    "boots": {
+     "name": "Lattice Sandals",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Grand Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Grand Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stitched Gloves",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Runeforged Twig Circlet",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Golden Hoop",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Rattling Sceptre",
+     "kind": "sceptre",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Golden Hoop",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Runeforged Twig Focus",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

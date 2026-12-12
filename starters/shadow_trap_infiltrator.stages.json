@@ -40,7 +40,70 @@
      "slug": "shroud",
      "supports": []
     }
-   ]
+   ],
+   "main": "Freezing Trap",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Wide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Face Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl  6-14",
@@ -96,7 +159,70 @@
      "slug": "herald-of-ice",
      "supports": []
     }
-   ]
+   ],
+   "main": "Freezing Trap",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Wide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Face Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl  15-30",
@@ -165,7 +291,70 @@
       "Prolonged Duration I"
      ]
     }
-   ]
+   ],
+   "main": "Freezing Trap",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Wide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Face Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl  31-51",
@@ -249,7 +438,70 @@
       "Harmonic Remnants II"
      ]
     }
-   ]
+   ],
+   "main": "Freezing Trap",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Wide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Face Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "lvl  52+",
@@ -333,7 +585,70 @@
       "Knockback"
      ]
     }
-   ]
+   ],
+   "main": "Cluster Trap",
+   "equip": {
+    "amulet": {
+     "name": "Stellar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Wide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Marabout Garb",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Embossed Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Gauze Wraps",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Face Mask",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Clay Trap",
+     "kind": "traptool",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

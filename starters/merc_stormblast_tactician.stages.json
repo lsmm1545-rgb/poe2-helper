@@ -37,7 +37,30 @@
       "Elemental Armament I"
      ]
     }
-   ]
+   ],
+   "main": "Fragmentation Rounds",
+   "equip": {
+    "gloves": {
+     "name": "Firm Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Sturdy Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2",
@@ -90,7 +113,35 @@
       "Prolonged Duration I"
      ]
     }
-   ]
+   ],
+   "main": "Fragmentation Rounds",
+   "equip": {
+    "boots": {
+     "name": "Iron Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Firm Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Varnished Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -156,7 +207,80 @@
       "Prolonged Duration I"
      ]
     }
-   ]
+   ],
+   "main": "Stormblast Bolts",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Raider Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Trimmed Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Giant Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Rope Cuffs",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Cultist Crown",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Topaz Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Bombard Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Bombard Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4",
@@ -225,7 +349,75 @@
       "Prolonged Duration I"
      ]
     }
-   ]
+   ],
+   "main": "Stormblast Bolts",
+   "equip": {
+    "amulet": {
+     "name": "Amber Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Knight Armour",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Trimmed Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Transcendent Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Transcendent Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Sectioned Bracers",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Shielded Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Blackfire Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 5-6",
@@ -298,7 +490,75 @@
      "slug": "berserk",
      "supports": []
     }
-   ]
+   ],
+   "main": "Stormblast Bolts",
+   "equip": {
+    "amulet": {
+     "name": "Bloodstone Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Double Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Enfolding Dawn",
+     "kind": "body-armour",
+     "unique": true
+    },
+    "boots": {
+     "name": "Studded Boots",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Transcendent Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Transcendent Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Painter's Servant",
+     "kind": "gloves",
+     "unique": true
+    },
+    "helmet": {
+     "name": "Shielded Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Prismatic Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Bleak Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

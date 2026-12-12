@@ -59,6 +59,33 @@ button.on{border-color:var(--gold);color:var(--gold2)}
 .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);padding:8px 12px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
 
+/* tabs over the left window */
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tabs button{flex:1;padding:7px 0;font-weight:700}
+/* equipment window, laid out like the game's inventory */
+.inv{display:grid;justify-content:center;gap:8px;padding:14px 10px 10px;
+  grid-template-columns:96px 58px 112px 58px 96px;
+  grid-template-areas:"wpn . helm . off" "wpn ringl body amu off" "wpn . body ringr off" "glv glv belt boot boot" "fl1 ch ch ch fl2";
+  background:radial-gradient(ellipse at center,#221d15,#0f0d0a 75%)}
+.eq{position:relative;border:1px solid #4a3d29;border-radius:4px;background:linear-gradient(#17140f,#0c0b09);box-shadow:inset 0 0 12px #000;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5px 4px;cursor:pointer;min-height:56px}
+.eq:hover,.eq.sel{border-color:var(--gold)}
+.eq .sl{font-size:10px;color:var(--muted);position:absolute;top:3px;left:0;right:0}
+.eq .it{font-size:12px;line-height:1.25;color:#cfc6b4;margin-top:10px;word-break:keep-all}
+.eq .it.u{color:#d9893c}
+.eq .en{font-size:9.5px;color:#6f6656;margin-top:2px;word-break:break-all}
+.eq.none .it{color:#4d4537}
+.eq.new{box-shadow:inset 0 0 12px #000,0 0 0 1px #4d7a39,0 0 10px #4d7a39}
+.eq .ico{font-size:20px;opacity:.75;margin-top:8px}
+.eq .ws{font-size:10px;color:var(--muted);margin-top:4px}
+.eqinfo{margin:10px 12px;padding:10px 12px;border:1px solid #3a3022;border-radius:4px;background:#14110d;font-size:13px;line-height:1.6}
+.eqinfo b{color:var(--gold2)}
+.eqlist{margin:6px 12px 12px;font-size:12.5px}
+.eqlist div{padding:5px 0;border-bottom:1px solid #221d16;display:grid;grid-template-columns:78px 1fr;gap:8px}
+.eqlist .k{color:var(--muted)}
+.eqlist .u{color:#d9893c}
+.eqlist .w{color:#8d8270;font-size:11.5px}
+
 /* passive tree */
 #treewrap{position:relative;overflow:hidden;background:#05060a}
 #tree{width:100%;height:100%;display:block;cursor:grab}
@@ -122,8 +149,18 @@ function setLv(v, fromUser){
   LV = Math.max(1, Math.min(maxLv, v|0));
   $('#lv').value = LV; $('#lvnum').textContent = 'Lv ' + LV;
   if(fromUser && follow){ follow = false; $('#follow').classList.remove('on'); }
-  renderSkills(); drawTree(); renderSteps();
+  renderLeft(); drawTree(); renderSteps();
 }
+let TAB = 'skill', EQSEL = 'set1';
+function renderLeft(){ if(TAB === 'gear') renderGear(); else renderSkills(); }
+function tabsHtml(){
+  return `<div class="tabs"><button data-tab="skill" class="${TAB === 'skill' ? 'on' : ''}">스킬</button>` +
+         `<button data-tab="gear" class="${TAB === 'gear' ? 'on' : ''}">장비</button></div>`;
+}
+$('#skills').addEventListener('click', e => {
+  const t = e.target.closest('[data-tab]'); if(t){ TAB = t.dataset.tab; renderLeft(); return; }
+  const s = e.target.closest('[data-slot]'); if(s){ EQSEL = s.dataset.slot; renderGear(); }
+});
 $('#lv').addEventListener('input', e => setLv(+e.target.value, true));
 $('#follow').onclick = () => { follow = !follow; $('#follow').classList.toggle('on', follow); if(follow && G && G.level) setLv(G.level); };
 document.addEventListener('keydown', e => {
@@ -148,13 +185,14 @@ function renderSkills(){
   const prev = idx > 0 ? G.stages[idx - 1] : null;
   const prevSkills = new Map((prev ? prev.gems : []).map(g => [gemKey(g), g]));
   const nextSt = G.stages[idx + 1];
-  let h = '<div class="win"><div class="title">스킬</div>';
+  let h = tabsHtml() + '<div class="win"><div class="title">스킬</div>';
   h += `<div class="stagebar">지금 단계: <b>${esc(st.stage)}</b> (Lv ${st.lv}부터)` + (G.stages.length > 1 ? ` · ${idx + 1}/${G.stages.length}단계` : '') + '</div>';
   st.gems.forEach((g, i) => {
     const old = prevSkills.get(gemKey(g));
     const oldSup = new Set(old ? old.supports.map(gemKey) : []);
     const isNew = prev && !old;
-    const isMain = G.skill && gemKey(g) === G.skill.toLowerCase();
+    const mainName = st.main || G.skill;   // the skill this stage is played with
+    const isMain = mainName && gemKey(g) === mainName.toLowerCase();
     h += '<div class="row"><div class="head">';
     h += `<div class="gem s c-${g.color}" style="width:30px;height:30px;font-size:12px">${esc(initial(g))}</div>`;
     h += `<span class="nm">${esc(g.ko)}</span>` + (g.ko !== g.name ? ` <span class="sub" style="color:var(--muted);font-size:11px">${esc(g.name)}</span>` : '');
@@ -194,6 +232,75 @@ function renderSkills(){
     h += '<div class="nextbox">마지막 단계입니다. 이 구성이 완성형이에요.</div>';
   }
   if(G.calc === false) h += '<div class="nextbox">이 빌드의 주력 스킬은 계산 엔진(PoB2)에 아직 없어 DPS는 계산하지 않습니다. 젬 구성과 패시브 순서 안내는 그대로 쓸 수 있어요.</div>';
+  box.innerHTML = h;
+}
+
+// ---------------------------------------------------------------- equipment window
+const SLOT_KO = {set1:'무기', set2:'무기 II', mainHand:'무기', offHand:'보조 손', helmet:'투구', body:'갑옷', gloves:'장갑',
+  boots:'장화', belt:'허리띠', amulet:'목걸이', leftRing:'반지', rightRing:'반지', flask1:'생명력 플라스크', flask2:'마나 플라스크',
+  charm1:'부적', charm2:'부적', charm3:'부적'};
+const SLOT_ICO = {set1:'⚔', set2:'⚔', mainHand:'⚔', offHand:'🛡', helmet:'⛑', body:'🥋', gloves:'🧤', boots:'👢', belt:'━',
+  amulet:'📿', leftRing:'💍', rightRing:'💍', flask1:'🧪', flask2:'🧪', charm1:'✦', charm2:'✦', charm3:'✦'};
+const ORDER = ['set1','mainHand','set2','offHand','helmet','body','gloves','boots','belt','amulet','leftRing','rightRing','flask1','flask2','charm1','charm2','charm3'];
+
+function renderGear(){
+  const box = $('#skills');
+  if(!G || !G.plan) return;
+  const [st, idx] = stageAt(LV);
+  const prev = idx > 0 ? G.stages[idx - 1] : null;
+  const E = st.equip || {}, P = (prev && prev.equip) || {};
+  const changed = k => prev && E[k] && (!P[k] || P[k].name !== E[k].name);
+  const wk = E.set1 ? 'set1' : 'mainHand';
+  if(!E[EQSEL]) EQSEL = ORDER.find(k => E[k]) || 'set1';
+  const cell = (area, key, extra) => {
+    const it = E[key];
+    const cls = 'eq' + (it ? '' : ' none') + (changed(key) ? ' new' : '') + (EQSEL === key ? ' sel' : '');
+    let h = `<div class="${cls}" style="grid-area:${area}" data-slot="${key}"><div class="sl">${SLOT_KO[key] || key}</div>`;
+    if(it){
+      h += `<div class="it${it.unique ? ' u' : ''}">${esc(it.ko)}</div>`;
+      if(it.ko !== it.name) h += `<div class="en">${esc(it.name)}</div>`;
+    } else h += `<div class="ico">${SLOT_ICO[key] || ''}</div><div class="it">자유</div>`;
+    return h + (extra || '') + '</div>';
+  };
+  const charms = ['charm1','charm2','charm3'].filter(k => E[k]);
+  let h = tabsHtml() + '<div class="win"><div class="title">장비</div>';
+  h += `<div class="stagebar">지금 단계: <b>${esc(st.stage)}</b> (Lv ${st.lv}부터)` + (G.stages.length > 1 ? ` · ${idx + 1}/${G.stages.length}단계` : '') + '</div>';
+  if(!Object.keys(E).length){
+    h += '<div class="eqinfo">이 가이드는 장비를 정해 두지 않았어요. 아래의 일반 추천을 참고하세요.</div>';
+  }
+  h += '<div class="inv">';
+  h += cell('wpn', wk, E.set2 ? `<div class="ws">II: ${esc(E.set2.ko)}</div>` : '');
+  h += cell('off', 'offHand');
+  h += cell('helm', 'helmet') + cell('body', 'body') + cell('belt', 'belt');
+  h += cell('ringl', 'leftRing') + cell('amu', 'amulet') + cell('ringr', 'rightRing');
+  h += cell('glv', 'gloves') + cell('boot', 'boots');
+  h += cell('fl1', 'flask1') + cell('fl2', 'flask2');
+  h += charms.length ? cell('ch', charms[0], charms.length > 1 ? `<div class="ws">+ ${charms.slice(1).map(k => esc(E[k].ko)).join(', ')}</div>` : '')
+                     : cell('ch', 'charm1');
+  h += '</div>';
+  // the picked slot
+  const it = E[EQSEL];
+  h += '<div class="eqinfo">';
+  if(it){
+    h += `<b>${SLOT_KO[EQSEL] || EQSEL}</b> · <span style="${it.unique ? 'color:#d9893c' : ''}">${esc(it.ko)}</span>` +
+         (it.ko !== it.name ? ` <span style="color:var(--muted)">(${esc(it.name)})</span>` : '') +
+         (it.unique ? ' · <b style="color:#d9893c">고유 아이템</b>' : ' · 이 바닥(베이스) 아이템에 좋은 옵션이 붙은 것') +
+         (changed(EQSEL) ? ' · <span style="color:#b7f0a1">이 단계에서 바꾸기</span>' : '');
+    if(it.want) h += `<br>찾을 옵션: ${esc(it.want)}`;
+  } else h += '칸을 누르면 추천 아이템과 찾을 옵션이 나와요.';
+  h += '</div>';
+  if(G.gearNote) h += `<div class="eqinfo"><b>가이드 장비 요약</b><br>${esc(G.gearNote)}</div>`;
+  // every slot as a list
+  const keys = ORDER.filter(k => E[k] && !(k === 'mainHand' && E.set1));
+  if(keys.length){
+    h += '<div class="eqlist">' + keys.map(k => {
+      const x = E[k];
+      return `<div><span class="k">${SLOT_KO[k]}</span><span><span class="${x.unique ? 'u' : ''}">${esc(x.ko)}</span>` +
+        (changed(k) ? ' <span style="color:#b7f0a1">· 바꾸기</span>' : '') + (x.want ? `<br><span class="w">${esc(x.want)}</span>` : '') + '</span></div>';
+    }).join('') + '</div>';
+  }
+  h += '</div>';
+  h += '<div class="nextbox">가이드에 적힌 아이템 이름은 <b>바닥(베이스) 아이템</b>입니다. 같은 베이스가 아니어도 됩니다. 「찾을 옵션」이 잘 붙은 장비면 충분해요. 초록 테두리는 이 단계에서 바뀐 칸입니다.</div>';
   box.innerHTML = h;
 }
 

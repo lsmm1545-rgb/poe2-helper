@@ -57,7 +57,15 @@
       "Magnified Area I"
      ]
     }
-   ]
+   ],
+   "main": "Boneshatter",
+   "equip": {
+    "set1": {
+     "name": "Forge Maul",
+     "kind": "two-hand-mace",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2 Before lvl 22 - Rolling slam/Boneshatter",
@@ -115,7 +123,15 @@
       "Urgent Totems I"
      ]
     }
-   ]
+   ],
+   "main": "Rolling Slam",
+   "equip": {
+    "set1": {
+     "name": "Studded Greatclub",
+     "kind": "two-hand-mace",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 2 - Shield Wall Swap",
@@ -168,7 +184,35 @@
       "Rapid Attacks I"
      ]
     }
-   ]
+   ],
+   "main": "Shield Wall",
+   "equip": {
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Warpick",
+     "kind": "one-hand-mace",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Effigial Tower Shield",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 3",
@@ -236,7 +280,35 @@
       "Rapid Attacks I"
      ]
     }
-   ]
+   ],
+   "main": "Shield Wall",
+   "equip": {
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Warpick",
+     "kind": "one-hand-mace",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Heraldric Tower Shield",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 4",
@@ -306,7 +378,35 @@
       "Rapid Attacks I"
      ]
     }
-   ]
+   ],
+   "main": "Shield Wall",
+   "equip": {
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Warpick",
+     "kind": "one-hand-mace",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Crucible Tower Shield",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Act 5+6",
@@ -381,7 +481,35 @@
       "Rage III"
      ]
     }
-   ]
+   ],
+   "main": "Shield Wall",
+   "equip": {
+    "body": {
+     "name": "Iron Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Riveted Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Warpick",
+     "kind": "one-hand-mace",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Crucible Tower Shield",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Maps",
@@ -466,7 +594,65 @@
       "Efficiency II"
      ]
     }
-   ]
+   ],
+   "main": "Shield Wall",
+   "equip": {
+    "amulet": {
+     "name": "Gold Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Warlord Cuirass",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Vaal Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Ngamahu's Chosen",
+     "kind": "utilityflask",
+     "unique": true
+    },
+    "gloves": {
+     "name": "Massive Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Thrillsteel",
+     "kind": "helmet",
+     "unique": true
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Warpick",
+     "kind": "one-hand-mace",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "offHand": {
+     "name": "Vaal Tower Shield",
+     "kind": "",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {

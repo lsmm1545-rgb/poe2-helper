@@ -47,7 +47,75 @@
      "slug": "pounce",
      "supports": []
     }
-   ]
+   ],
+   "main": "Explosive Grenade",
+   "equip": {
+    "belt": {
+     "name": "Rawhide Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Chain Mail",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Braced Sabatons",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Greater Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Greater Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Stocky Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Rusted Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Tense Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "set2": {
+     "name": "Changeling Talisman",
+     "kind": "talisman",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Iron Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "mainHand": {
+     "name": "Changeling Talisman",
+     "kind": "",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 2",
@@ -103,7 +171,75 @@
      "slug": "virtuous-barrier",
      "supports": []
     }
-   ]
+   ],
+   "main": "Explosive Grenade",
+   "equip": {
+    "amulet": {
+     "name": "Jade Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Raider Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Bronze Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Giant Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Giant Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Sapphire Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Topaz Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Tempered Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Wrapped Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Varnished Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "ACT 3/4",
@@ -170,7 +306,75 @@
      "slug": "attrition",
      "supports": []
     }
-   ]
+   ],
+   "main": "Explosive Grenade",
+   "equip": {
+    "amulet": {
+     "name": "Jade Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Explorer Armour",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Bronze Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Silver Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Tempered Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Elite Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Bombard Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Interludes",
@@ -249,7 +453,75 @@
      "slug": "attrition",
      "supports": []
     }
-   ]
+   ],
+   "main": "Explosive Grenade",
+   "equip": {
+    "amulet": {
+     "name": "Jade Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Explorer Armour",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Bronze Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Gargantuan Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Gargantuan Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Silver Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Tempered Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Elite Greathelm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Cannonade Crossbow",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Sapphire Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   },
   {
    "stage": "Early Endgame",
@@ -328,7 +600,80 @@
      "slug": "virtuous-barrier",
      "supports": []
     }
-   ]
+   ],
+   "main": "Explosive Grenade",
+   "equip": {
+    "amulet": {
+     "name": "Solar Amulet",
+     "kind": "amulet",
+     "unique": false
+    },
+    "belt": {
+     "name": "Plate Belt",
+     "kind": "belt",
+     "unique": false
+    },
+    "body": {
+     "name": "Ornate Plate",
+     "kind": "body-armour",
+     "unique": false
+    },
+    "boots": {
+     "name": "Bulwark Greaves",
+     "kind": "boots",
+     "unique": false
+    },
+    "flask1": {
+     "name": "Ultimate Life Flask",
+     "kind": "lifeflask",
+     "unique": false
+    },
+    "flask2": {
+     "name": "Ultimate Mana Flask",
+     "kind": "manaflask",
+     "unique": false
+    },
+    "charm1": {
+     "name": "Stone Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm2": {
+     "name": "Silver Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "charm3": {
+     "name": "Thawing Charm",
+     "kind": "utilityflask",
+     "unique": false
+    },
+    "gloves": {
+     "name": "Ancient Mitts",
+     "kind": "gloves",
+     "unique": false
+    },
+    "helmet": {
+     "name": "Gladiatorial Helm",
+     "kind": "helmet",
+     "unique": false
+    },
+    "leftRing": {
+     "name": "Ruby Ring",
+     "kind": "ring",
+     "unique": false
+    },
+    "set1": {
+     "name": "Trarthan Cannon",
+     "kind": "crossbow",
+     "unique": false
+    },
+    "rightRing": {
+     "name": "Amethyst Ring",
+     "kind": "ring",
+     "unique": false
+    }
+   }
   }
  ],
  "attr": {
