@@ -9,10 +9,10 @@
   "chat.py": "2d00d77835f3cdc2a798904075ebea7fbe4cedfc1a7a411771ba937d607a4126",
   "engine/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "engine/boot.lua": "6d8340961f91c1a81eb4e235c2b4b7ca8601c313af2f97b0ed183e6a21981642",
-  "engine/bridge.lua": "80711cdad708b1fe1ec767dfdb29e0aef13c930531af6fea0cb419d80471878d",
+  "engine/bridge.lua": "51eb6e9b81111b2418c9b27c835f0ac685440bd4f37228f1e8d14ea705077740",
   "engine/engine.py": "557ab67574aa64950d31b3a33ff71726c12e4952ecc32f6fcc67858453db9daa",
   "engine/luart.py": "204a7f37b9fa2d277a83f017644aa3e7054275c62edce5e5b646b814b32dc236",
-  "features.py": "bfe780e31313e296af15cf7e3570fd809548de1d56aeb8ed219f589093fa897f",
+  "features.py": "b6b64c4363d2aea2980a8c06f904b23eebe823c5fd4eda8719af3c579e97cdac",
   "gamedata.py": "9c97af59368933053d5e93a17db80b82fcc91d4a7692dd5985a95505c013be41",
   "glass.py": "4a72f3d53847530c6ff6b0216170b536de8238fa6e75a783febf18ff46cbb6c3",
   "keyhook.py": "65dd9c82a682d8456c8e38ef21b8316ac2f065c6840faf04aafe48a1ebb89231",
@@ -119,6 +119,6 @@
   "web/overlay.html": "9397a1bc2d52d6526937db1bd80d770df96f22a019e0140c6fdfd22d95d8b849",
   "zonewatch.py": "29460c089f8010d6cd81c4d4bc4621db1869e6394cf2efaf6029de4e593d52b3"
  },
- "version": 7,
- "note": "가이드 화면에 장비 탭(소지품창 모양, 단계별 추천 장비·찾을 옵션) 추가 · 함정 빌드 레벨링 주력을 동결의 덫으로 수정"
+ "version": 8,
+ "note": "덫 도구(점토 덫·단지 덫 등) 아이템을 Ctrl+C로 평가·장비 등록할 수 있게 수정"
 }

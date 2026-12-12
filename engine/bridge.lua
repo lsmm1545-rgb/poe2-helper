@@ -225,7 +225,39 @@ local function newItem(raw)
 	return new("Item"):Item(raw)
 end
 
+-- Base files PoB2 ships but does not load yet (1.0 trap tools: "Clay Trap", "Urn Trap", ...). Loaded once here the
+-- way Modules/Data.lua loads the others, so items on those bases can be read (pob2/ itself is not changed).
+local EXTRA_BASES = { "traptool" }
+local extraBasesDone = false
+local function loadExtraBases()
+	if extraBasesDone then return end
+	extraBasesDone = true
+	for _, file in ipairs(EXTRA_BASES) do
+		local ok, loader = pcall(LoadModule, "Data/Bases/" .. file)
+		if ok and type(loader) == "function" then
+			local added = { }
+			pcall(loader, added)
+			for id, base in pairs(added) do
+				if not data.itemBases[id] then
+					data.itemBases[id] = base
+					base.id = id
+					base.implicitLines = { }
+					for line in (base.implicit or ""):gmatch("[^\n]+") do
+						table.insert(base.implicitLines, line)
+					end
+					data.itemBasesByName[base.name] = data.itemBasesByName[base.name] or { }
+					table.insert(data.itemBasesByName[base.name], base)
+					local t = base.type .. (base.subType and (": " .. base.subType) or "")
+					data.itemBaseLists[t] = data.itemBaseLists[t] or { }
+					table.insert(data.itemBaseLists[t], { label = base.name, name = base.name, id = id, base = base })
+				end
+			end
+		end
+	end
+end
+
 local function parseItem(text)
+	loadExtraBases()
 	text = text:gsub("\r\n", "\n")
 	local ok, item = pcall(function() return newItem(text) end)
 	if not ok or not item or not item.base then

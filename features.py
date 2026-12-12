@@ -106,7 +106,7 @@ def evaluate(text, auto=False):
         with open(_path("item_last.txt"), "w", encoding="utf-8") as f:
             f.write(text)
         tr = gamedata.item_to_en(text)
-        res.update(ko=tr.get("ko") or tr.get("name"), unknown=tr.get("unknown") or [])
+        res.update(ko=" ".join(str(tr.get("ko") or tr.get("name") or "").split()), unknown=tr.get("unknown") or [])
         if tr.get("currency"):
             p = gamedata.price_of(tr["currency"], league())
             res.update(kind="currency", price=p, name=tr["name"])
