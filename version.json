@@ -3,7 +3,7 @@
   "HOW-TO-USE.txt": "473f2336661d651bef7e89f7a7dd0f14a33997a746e6672f7cb7b23c7a4ff4dc",
   "README.txt": "b1353cbdfed63a74ee6fd315e1e70372382b243af8d4c300d83f91bb97a61e27",
   "Start.bat": "d586a53a4951a26b5ca97e77746b208f920352de4444a025bc7749abbb5640ca",
-  "app.py": "819ec49165d69fbe0ab36f32b04e72bc398def5875104307291347c9edbedcf7",
+  "app.py": "0677301644990d059a8afc16c0d86efb1fe2fd40c55e77ceee91cc73a647aced",
   "campaign.py": "6c900bb542bfbd03dc5602c35e1b6d30ba164513a1047366c03f18317adfb554",
   "charocr.py": "bd8462721fb65afc862b43ba2f2834a27d07f95e0bea0e899b6418282fa0c5cd",
   "chat.py": "2d00d77835f3cdc2a798904075ebea7fbe4cedfc1a7a411771ba937d607a4126",
@@ -21,7 +21,7 @@
   "launcher.py": "aec5fa190463c28662460d1ee3fae327cab9e1898e963eace061120cead3a2ac",
   "mapclean.py": "0924ce09aae9e8dc3c93995cb658a1a60cb18dd3bb92c4b3cd641c1db2193f7f",
   "overlay_win.py": "511219f2ceef068c90c4ceedc458773b28e4b55144acc12e91c39ce71879eb3b",
-  "starter_builds.json": "01199005d9e8b1ba90818fdfbf85eb8989b55b4c12c4ab612deccb1961415539",
+  "starter_builds.json": "d7a05a65b99b1cfcf5dd9cdb90f6db3711976a12dfee2ffd1d811b830ae152f5",
   "starters/druid_bear_shaman.plan.json": "5123f62608c7cc9d244abf0d23f3a8d31b1d620c0a496aeeb20a12fceca18e63",
   "starters/druid_bear_shaman.stages.json": "53c22f21a1602a52c3071726248c69cc590ca28b226c284fa3f173ed64c163a9",
   "starters/druid_bear_shaman.txt": "1733c88d3baf0b92f5e3eb658541bf007e30224713a247f52eb3c272ad698e7f",
@@ -31,6 +31,9 @@
   "starters/duelist_bleed_maa.plan.json": "403d98490bc4dddedd14190f09c3de73ebd3aa3818dff1cf4f747a0a8df53591",
   "starters/duelist_bleed_maa.stages.json": "40ec9897f7e3207550a3d10296a2ce95843e253f925cedf22487badf2ca42e7f",
   "starters/duelist_bleed_maa.txt": "5a73535d26c43c1b20b36971cbe96021642ab5950d96902901e99b0d9ba23c3b",
+  "starters/duelist_cyclone_knight.plan.json": "3735a0a05b56413c65323417ac7d50315063225b3ac7351aa94e2e8a5079b1e2",
+  "starters/duelist_cyclone_knight.stages.json": "e8aee61369af4d7dcd06b8f414d1f05926810a114d538f25e49391965397618b",
+  "starters/duelist_cyclone_knight.txt": "dfc06557b16ab4d5ea9b4dfba4e4b93d8a8ec89d0fd08e1d4b2bca2830aa914d",
   "starters/duelist_cyclone_maa.plan.json": "9e1df9c2720b4252503aa390c943fc193a07fa726b6e617426a9fadc7def3637",
   "starters/duelist_cyclone_maa.stages.json": "e02433ea5f6d59f81cdbe6f6b33ced853fa9e86438d202029060b2fa756a40cf",
   "starters/duelist_cyclone_maa.txt": "9be4e09821ce0387ee759ee1ca48addbff59f5ef5fc9a5675584bc07817a0ad4",
@@ -114,8 +117,8 @@
   "web/index.html": "e4515069bee2af4b502d9442af72fa2222b913e920f178a61cd2e95666635495",
   "web/m.html": "8b6d2fa57fa3859f98c48f68b3758f2b0f710cbd5db1539011e265df8a5614dc",
   "web/overlay.html": "9397a1bc2d52d6526937db1bd80d770df96f22a019e0140c6fdfd22d95d8b849",
-  "zonewatch.py": "ef6795441b66fe469bb3b6c073f8495e8665e52474013c8143ba6604a03c0ba0"
+  "zonewatch.py": "29460c089f8010d6cd81c4d4bc4621db1869e6394cf2efaf6029de4e593d52b3"
  },
- "version": 4,
- "note": "특성 노드: 직업 능력치 기준으로 힘/민첩/지능 하나를 정해 안내"
+ "version": 5,
+ "note": "새 추천 빌드: 회오리바람 나이트(듀얼리스트) · 파티원 레벨업을 내 캐릭터로 착각하던 문제 수정"
 }

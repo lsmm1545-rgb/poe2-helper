@@ -263,9 +263,24 @@ def on_zone(area_id, level, when):
 
 CHAR = {"name": None, "cls": None, "level": None}
 PENDING_REWARDS = []  # "획득했습니다" lines waiting for the engine (zone info) to be ready
+SEEN = {}             # name -> {"cls", "level"}: every character whose level line was read
+OTHERS = set()        # party members (the log names them when they enter/leave the area)
 
 
 def on_event(kind, d, live):
+    if kind == "other":
+        OTHERS.add(d["name"])
+        SEEN.pop(d["name"], None)
+        if CHAR["name"] == d["name"]:      # it was a party member's line: go back to the player's own character
+            own = next(iter(reversed(SEEN.items())), None)
+            CHAR.update({"name": own[0], "cls": own[1]["cls"], "level": own[1]["level"]} if own
+                        else {"name": None, "cls": None, "level": None})
+        return
+    if d.get("name") in OTHERS:
+        return
+    if kind == "level" and d.get("name"):
+        prev = SEEN.pop(d["name"], None) or {}
+        SEEN[d["name"]] = {"cls": d.get("cls") or prev.get("cls"), "level": d["level"]}
     if kind == "passive":
         features.on_passive(d)
         return

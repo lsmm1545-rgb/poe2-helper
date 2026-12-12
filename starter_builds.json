@@ -404,6 +404,101 @@
    "rank": 1
   },
   {
+   "id": "duelist_cyclone_knight",
+   "cls": "Duelist",
+   "ascendancy": "Knight",
+   "ascendancyKo": "나이트",
+   "name": "회오리바람 나이트",
+   "skill": "Cyclone",
+   "skillKo": "Cyclone",
+   "difficulty": "mid",
+   "kind": "attack",
+   "tags": [
+    "근접",
+    "빙글빙글",
+    "깃발",
+    "신규 직업"
+   ],
+   "why": "양손검을 들고 회오리바람으로 도는 나이트. 전쟁 깃발로 버프를 깔고 회오리바람을 누르고 있으면 됩니다. 유명 스트리머 Woolie의 가이드(검증됨 표시).",
+   "popularity": "Mobalytics 즐겨찾기 227 · Woolie",
+   "fav": 227,
+   "pros": [
+    "나이트 전직(깃발 강화·명예 서약)이 회오리바람과 잘 맞음",
+    "가이드가 1막·2막·3막·완성 단계로 나뉘어 따라가기 쉬움",
+    "양손검 하나만 좋으면 됨"
+   ],
+   "cons": [
+    "보스 잡을 때는 깃발·칼날 통로·메아리 타격을 먼저 깔아야 해서 버튼이 좀 있음",
+    "회오리바람은 2막부터(1막은 충전 베기·모래 휩쓸기로 진행)",
+    "출시 직후 가이드라 바뀔 수 있음"
+   ],
+   "leveling": [
+    {
+     "lv": 1,
+     "stage": "ACT 1",
+     "skills": [
+      "Charged Slash",
+      "Sand Scour",
+      "War Banner"
+     ]
+    },
+    {
+     "lv": 13,
+     "stage": "ACT 2",
+     "skills": [
+      "Charged Slash",
+      "Sand Scour",
+      "Cyclone"
+     ]
+    },
+    {
+     "lv": 24,
+     "stage": "ACT 3",
+     "skills": [
+      "Charged Slash",
+      "Sand Scour",
+      "Cyclone"
+     ]
+    },
+    {
+     "lv": 37,
+     "stage": "Cyclone setup",
+     "skills": [
+      "Cyclone",
+      "War Banner",
+      "Blade Conduit"
+     ]
+    }
+   ],
+   "levelingSkills": [
+    {
+     "name": "Charged Slash",
+     "lv": 1
+    },
+    {
+     "name": "Cyclone",
+     "lv": 37
+    }
+   ],
+   "ascOrder": [
+    "Bannerlord",
+    "Honourbound",
+    "Oathsworn",
+    "Glorious Entrance"
+   ],
+   "gear": "양손검(물리 피해·공격 속도) 최우선. 두 번째 무기 칸에 단검을 들면 장막(이동 스킬)을 씁니다. 방어구는 방어도/회피 + 생명력 + 저항.",
+   "note": "이 빌드의 주력 스킬은 1.0에서 새로 나온 것이라 계산 엔진(PoB2 0.25)에 아직 없습니다. 패시브 순서와 젬 구성 안내는 되지만 DPS 숫자는 PoB가 업데이트된 뒤에 나옵니다.",
+   "by": "Woolie",
+   "calc": false,
+   "sources": [
+    {
+     "title": "Woolie 가이드 (Mobalytics)",
+     "url": "https://mobalytics.gg/poe-2/builds/woolie-cyclone-duelist"
+    }
+   ],
+   "rank": 2
+  },
+  {
    "id": "duelist_bleed_maa",
    "cls": "Duelist",
    "ascendancy": "Master at Arms",
@@ -486,7 +581,7 @@
      "url": "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist"
     }
    ],
-   "rank": 2
+   "rank": 3
   },
   {
    "id": "merc_stormblast_tactician",

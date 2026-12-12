@@ -13,6 +13,9 @@ AREA_RE = re.compile(rb'Generating level (\d+) area "([^"]+)"')
 #   ": 캐릭터이름 님이 [Resistances|냉기] 저항 +10%을(를) 획득했습니다."   <- a quest reward was received
 LEVEL_PAT = r'\] : ([^\s(]+)(?:\(([^)\r\n]*)\))? 님이 (\d+)레벨이 되었습니다'
 GOT_PAT = r'\] : ([^\s(]+) 님이 ([^\r\n]+?)을\(를\) 획득했습니다'
+# Party members' level-ups are written too ("동료(듀얼리스트) 님이 15레벨이 되었습니다."). Only other players get
+# "님이 지역에 들어왔습니다 / 지역에서 나갔습니다" lines, so a name seen there is not the player's own character.
+OTHER_RE = re.compile(r'\] : ([^\s(]+) 님이 지역에(?:서 나갔| 들어왔)습니다'.encode('utf-8'))
 EVENT_RE = re.compile(('Generating level (\\d+) area "([^"]+)"|\\[SCENE\\] Set Source \\[([^\\]\\r\\n]*)\\]|'
                        + LEVEL_PAT + '|' + GOT_PAT).encode('utf-8'))
 # Main log first: the Kakao Games (Korea) client writes KakaoClient.txt; LatestClient.txt only holds
@@ -126,13 +129,21 @@ class ZoneWatcher:
         self.start()
 
     def _emit(self, data, live):
+        others = self.__dict__.setdefault("others", set())   # other players' names (party members)
+        for m in OTHER_RE.finditer(data):
+            n = m.group(1).decode("utf-8", "replace")
+            if n not in others:
+                others.add(n)
+                if self.on_event:
+                    self.on_event("other", {"name": n}, live)
+        mine = lambda b: b.decode("utf-8", "replace") not in others
         if self.on_event:   # passive points allocated in game (the log names the node)
             for m in PASSIVE_RE.finditer(data):
                 self.on_event("passive", {"id": m.group(2).decode("utf-8", "replace"),
                                           "node": m.group(3).decode("utf-8", "replace").strip(),
                                           "remove": bool(m.group(1))}, live)
             # quest passive points: the line names no character, so it goes to the last one that levelled
-            levels = [(m.start(), m.group(4)) for m in EVENT_RE.finditer(data) if m.group(6) is not None]
+            levels = [(m.start(), m.group(4)) for m in EVENT_RE.finditer(data) if m.group(6) is not None and mine(m.group(4))]
             areas = [(m.start(), m.group(2)) for m in EVENT_RE.finditer(data) if m.group(2) is not None]
             for m in POINTS_RE.finditer(data):
                 who = getattr(self, "_last_char", None)
@@ -154,12 +165,12 @@ class ZoneWatcher:
                 self._named = False
                 self.on_zone(m.group(2).decode("utf-8", "replace"), int(m.group(1)), time.time() if live else None)
             elif m.group(6) is not None:
-                if self.on_event:
+                if self.on_event and mine(m.group(4)):
                     self.on_event("level", {"name": m.group(4).decode("utf-8", "replace"),
                                             "cls": (m.group(5) or b"").decode("utf-8", "replace"),
                                             "level": int(m.group(6))}, live)
             elif m.group(8) is not None:
-                if self.on_event:
+                if self.on_event and mine(m.group(7)):
                     self.on_event("got", {"name": m.group(7).decode("utf-8", "replace"),
                                           "text": m.group(8).decode("utf-8", "replace").strip()}, live)
             elif m.group(3) is not None and self.on_scene and not getattr(self, "_named", True):

@@ -1,0 +1,233 @@
+{
+ "id": "duelist_cyclone_knight",
+ "stages": [
+  {
+   "stage": "ACT 1",
+   "lv": 1,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Charged Slash",
+     "slug": "charged-slash",
+     "supports": [
+      "Rage I",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Sand Scour",
+     "slug": "sand-scour",
+     "supports": [
+      "Rapid Attacks I",
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "War Banner",
+     "slug": "war-banner",
+     "supports": []
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": []
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": []
+    }
+   ]
+  },
+  {
+   "stage": "ACT 2",
+   "lv": 13,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Charged Slash",
+     "slug": "charged-slash",
+     "supports": [
+      "Rage I",
+      "Lightning Attunement"
+     ]
+    },
+    {
+     "skill": "Sand Scour",
+     "slug": "sand-scour",
+     "supports": [
+      "Rapid Attacks I",
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Momentum",
+      "Gouge",
+      "Brutality II"
+     ]
+    },
+    {
+     "skill": "War Banner",
+     "slug": "war-banner",
+     "supports": []
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless",
+      "Brutality II"
+     ]
+    },
+    {
+     "skill": "Infernal Cry",
+     "slug": "infernal-cry",
+     "supports": [
+      "Raging Cry"
+     ]
+    },
+    {
+     "skill": "Vaal Standard",
+     "slug": "vaal-standard",
+     "supports": [
+      "Magnified Area I",
+      "Encroaching Ground"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "ACT 3",
+   "lv": 24,
+   "final": false,
+   "gems": [
+    {
+     "skill": "Charged Slash",
+     "slug": "charged-slash",
+     "supports": [
+      "Lightning Attunement",
+      "Elemental Armament II",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Sand Scour",
+     "slug": "sand-scour",
+     "supports": [
+      "Rapid Attacks I",
+      "Vampirism"
+     ]
+    },
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Momentum",
+      "Gouge",
+      "Close Combat I"
+     ]
+    },
+    {
+     "skill": "War Banner",
+     "slug": "war-banner",
+     "supports": []
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "supports": []
+    },
+    {
+     "skill": "Intimidate",
+     "slug": "intimidate",
+     "supports": [
+      "Tireless",
+      "Brutality II"
+     ]
+    },
+    {
+     "skill": "Blade Conduit",
+     "slug": "blade-conduit",
+     "supports": [
+      "Innervate",
+      "Rapid Attacks I"
+     ]
+    },
+    {
+     "skill": "Vaal Standard",
+     "slug": "vaal-standard",
+     "supports": [
+      "Magnified Area I",
+      "Encroaching Ground"
+     ]
+    },
+    {
+     "skill": "Honourbound Blade",
+     "slug": "honourbound-blade",
+     "supports": [
+      "Pin",
+      "Breaking Pin",
+      "Brutality II"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "Cyclone setup",
+   "lv": 37,
+   "final": true,
+   "gems": [
+    {
+     "skill": "Cyclone",
+     "slug": "cyclone",
+     "supports": [
+      "Gouge"
+     ]
+    },
+    {
+     "skill": "War Banner",
+     "slug": "war-banner",
+     "supports": []
+    },
+    {
+     "skill": "Blade Conduit",
+     "slug": "blade-conduit",
+     "supports": []
+    },
+    {
+     "skill": "Echoing Strikes",
+     "slug": "echoing-strikes",
+     "supports": []
+    },
+    {
+     "skill": "Bloodied Blade",
+     "slug": "bloodied-blade",
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "attr": {
+  "64471": "str",
+  "28175": "str",
+  "21762": "str",
+  "56608": "str",
+  "54282": "str",
+  "52125": "str",
+  "2847": "str",
+  "54099": "str"
+ }
+}
