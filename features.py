@@ -6,6 +6,7 @@ import ctypes, json, os, re, sys, threading, time
 
 import gamedata
 import konames
+import pricecheck
 
 CTX = {}       # engine(), char, zone, area_info(), char_stats(), data_dir, load_config(), save_config()
 ITEMS = []     # newest first: results of the last copied items
@@ -92,7 +93,10 @@ def _clip_loop():
                 continue
             text = _clip_text()
             if text and len(text) < 6000 and gamedata.looks_like_item(text):
-                evaluate(text, auto=True)
+                r = evaluate(text, auto=True)
+                # price window: every copied item except currency and gear being registered
+                if r.get("kind") not in ("currency", "equip") and CTX["load_config"]().get("price_popup") is not False:
+                    pricecheck.start(text, league())
         except Exception:
             pass
 
@@ -1598,6 +1602,19 @@ def handle(name, req):
         return {"watch": cfg["item_watch"]}
     if name == "prices":
         return gamedata.price_table(league(), req.get("q") or "")
+    if name == "price_state":
+        return pricecheck.state()
+    if name == "price_search":
+        return pricecheck.research(int(req.get("seq") or 0), req["opts"], league())
+    if name == "price_check":          # an item text pasted on the helper's page
+        pricecheck.start(req.get("text") or "", league())
+        return pricecheck.state()
+    if name == "price_popup":
+        cfg = CTX["load_config"]()
+        if "on" in req:
+            cfg["price_popup"] = bool(req.get("on"))
+            CTX["save_config"](cfg)
+        return {"on": cfg.get("price_popup") is not False}
     if name == "leagues":
         return {"leagues": gamedata.leagues(), "current": league()}
     if name == "league":

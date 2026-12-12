@@ -3,7 +3,7 @@
   "HOW-TO-USE.txt": "473f2336661d651bef7e89f7a7dd0f14a33997a746e6672f7cb7b23c7a4ff4dc",
   "README.txt": "b1353cbdfed63a74ee6fd315e1e70372382b243af8d4c300d83f91bb97a61e27",
   "Start.bat": "d586a53a4951a26b5ca97e77746b208f920352de4444a025bc7749abbb5640ca",
-  "app.py": "0677301644990d059a8afc16c0d86efb1fe2fd40c55e77ceee91cc73a647aced",
+  "app.py": "08498510b0fb91738961cec655a1ef3573e65d79d9fd1cbf2fe05dc1a7d3668f",
   "campaign.py": "6c900bb542bfbd03dc5602c35e1b6d30ba164513a1047366c03f18317adfb554",
   "charocr.py": "bd8462721fb65afc862b43ba2f2834a27d07f95e0bea0e899b6418282fa0c5cd",
   "chat.py": "2d00d77835f3cdc2a798904075ebea7fbe4cedfc1a7a411771ba937d607a4126",
@@ -12,7 +12,7 @@
   "engine/bridge.lua": "a3702d6aa35592dde567bacb19cd6af3f43502ca81624680d53feef2656f28d4",
   "engine/engine.py": "557ab67574aa64950d31b3a33ff71726c12e4952ecc32f6fcc67858453db9daa",
   "engine/luart.py": "204a7f37b9fa2d277a83f017644aa3e7054275c62edce5e5b646b814b32dc236",
-  "features.py": "df3683c3b6bdd4aa0ebcf35f94c95d26dd4458fe1ea284098d5ecb0f5414b4be",
+  "features.py": "4bdac6fb0da53f5f91ef6e4c33aa8234e909a0131af84e7432fb7e0e574b82ea",
   "gamedata.py": "9c97af59368933053d5e93a17db80b82fcc91d4a7692dd5985a95505c013be41",
   "glass.py": "4a72f3d53847530c6ff6b0216170b536de8238fa6e75a783febf18ff46cbb6c3",
   "keyhook.py": "65dd9c82a682d8456c8e38ef21b8316ac2f065c6840faf04aafe48a1ebb89231",
@@ -21,6 +21,8 @@
   "launcher.py": "aec5fa190463c28662460d1ee3fae327cab9e1898e963eace061120cead3a2ac",
   "mapclean.py": "0924ce09aae9e8dc3c93995cb658a1a60cb18dd3bb92c4b3cd641c1db2193f7f",
   "overlay_win.py": "511219f2ceef068c90c4ceedc458773b28e4b55144acc12e91c39ce71879eb3b",
+  "price_win.py": "1f83156668f9430b69f1e14acaa15be9159fdb5e8017844bae9b5af942a076e7",
+  "pricecheck.py": "3310fd102db8d07ac3d34fb3ca320e1c02af31487f201478dfbdf9a675e6a33f",
   "starter_builds.json": "71d0329183c37b51ef0d40ede338ba1fb874c3b813a20d48e46caaa243c6f075",
   "starters/druid_bear_shaman.plan.json": "5123f62608c7cc9d244abf0d23f3a8d31b1d620c0a496aeeb20a12fceca18e63",
   "starters/druid_bear_shaman.stages.json": "74f2dedce530bdc44b342cb62b656e49baca3eac2f5c563207cb6a2377b6643b",
@@ -114,11 +116,11 @@
   "tray.py": "8f45ef03ba3504d705037b3a06d4d1f01163ce8f0f70af07bb668d44509a39bf",
   "updates.py": "b31c490d1ad9f91e5e87c8684f41464a043604c14a96b6bd763b848c4855481d",
   "web/guide.html": "c9ee6e50990cfcc816722f0f6080d074abaecee7dcb481291052fc483b73d293",
-  "web/index.html": "e4515069bee2af4b502d9442af72fa2222b913e920f178a61cd2e95666635495",
+  "web/index.html": "5d156d5b105745e189b8bfadc1541ef7ca2420b79ed3ab81038acab66ed66a04",
   "web/m.html": "8b6d2fa57fa3859f98c48f68b3758f2b0f710cbd5db1539011e265df8a5614dc",
   "web/overlay.html": "9397a1bc2d52d6526937db1bd80d770df96f22a019e0140c6fdfd22d95d8b849",
   "zonewatch.py": "29460c089f8010d6cd81c4d4bc4621db1869e6394cf2efaf6029de4e593d52b3"
  },
- "version": 9,
- "note": "장비 탭에 내 등록 장비 표시 · 가이드와 비교해 아쉬운 점(생명력·저항·이동 속도·레벨) 코멘트"
+ "version": 10,
+ "note": "Ctrl+C 시세 창 추가: 카카오 거래소 매물(가격·레벨·품질·판매자·올린 지)과 옵션별 최소·최대로 다시 검색"
 }

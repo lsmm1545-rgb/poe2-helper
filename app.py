@@ -512,6 +512,20 @@ def open_statbar():
     STATBAR_PROC = subprocess.Popen([_pythonw(), os.path.join(APP_DIR, "statbar_win.py"), str(PORT)], cwd=APP_DIR)
 
 
+PRICE_PROC = None
+
+
+def open_pricewin():
+    """Price window (price_win.py): hidden until an item is copied in game, then shows its trade-site prices."""
+    global PRICE_PROC
+    if PRICE_PROC and PRICE_PROC.poll() is None:
+        PRICE_PROC.terminate()
+    try:
+        PRICE_PROC = subprocess.Popen([_pythonw(), os.path.join(APP_DIR, "price_win.py"), str(PORT)], cwd=APP_DIR)
+    except OSError as ex:
+        log("price window: " + str(ex))
+
+
 def _elevated(pid=None):
     """Whether a process (default: this one) runs with administrator rights. None when it cannot be told."""
     import ctypes
@@ -558,7 +572,7 @@ def rights_watch():
 
 def quit_app():
     """End the helper together with the map overlay and the stat bar."""
-    for proc in (OVERLAY_PROC, STATBAR_PROC):
+    for proc in (OVERLAY_PROC, STATBAR_PROC, PRICE_PROC):
         if proc and proc.poll() is None:
             proc.terminate()
     tray.remove()
@@ -573,6 +587,8 @@ def restart_app():
         if proc and proc.poll() is None:
             args.append(flag)
             proc.terminate()
+    if PRICE_PROC and PRICE_PROC.poll() is None:
+        PRICE_PROC.terminate()
     # The new copy runs on its own, without a console (pythonw) and detached, so it does not depend on the
     # start.bat window: closing that window, or that window having already gone, cannot stop it.
     flags = 0x00000008 | 0x00000200 if sys.platform == "win32" else 0      # DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP
@@ -922,6 +938,8 @@ def main():
         threading.Timer(1.5, open_overlay).start()
     if "--statbar" in sys.argv:
         threading.Timer(1.5, open_statbar).start()
+    if sys.platform == "win32":
+        threading.Timer(2.0, open_pricewin).start()     # stays hidden until an item is copied
     if "--no-browser" not in sys.argv:
         threading.Timer(0.8, open_window, args=(url,)).start()
     try:

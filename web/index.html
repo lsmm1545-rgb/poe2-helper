@@ -367,6 +367,7 @@ details.fold>summary{color:var(--text)}
   <p class="desc">게임에서 아이템에 마우스를 올리고 <b>Ctrl+C</b>만 누르세요. 지금 장비보다 좋은지 <b>▲ / ▼</b>로 바로 알려 줍니다. (한글 아이템 그대로 됩니다)</p>
   <div class="card row">
     <label class="chk"><input type="checkbox" id="itemWatch" onchange="xapi('item_watch',{on:this.checked})"> Ctrl+C 하면 자동으로 확인</label>
+    <label class="chk"><input type="checkbox" id="pricePopup" onchange="xapi('price_popup',{on:this.checked})"> 시세 창도 띄우기 (카카오 거래소 매물)</label>
     <span class="mut" id="itemDataState"></span>
   </div>
   <div id="itemList"></div>
@@ -942,6 +943,7 @@ function itemCard(r){
 let itemSeen=0;
 async function loadItems(){ const d=await xapi('items'); if(!d) return;
   $('#itemWatch').checked=d.watch;
+  if(!window._ppDone){ window._ppDone=1; xapi('price_popup',{}).then(p=>{ if(p) $('#pricePopup').checked=p.on; }).catch(()=>{}); }
   $('#itemDataState').textContent = d.ready?'한글 데이터 준비됨':(d.error?('데이터 내려받기 실패: '+d.error):'한글 데이터 내려받는 중...');
   const t=d.items.length?d.items[0].t:0; if(t!==itemSeen||!$('#itemList').innerHTML){ itemSeen=t;
     $('#itemList').innerHTML = d.items.length?d.items.map(itemCard).join(''):'<div class="card mut">아직 평가한 아이템이 없습니다. 게임에서 아이템 위에 마우스를 두고 Ctrl+C를 눌러 보세요.</div>'; } }
